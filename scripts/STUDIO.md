@@ -54,6 +54,14 @@ Then author the lesson, following the existing patterns:
   - **Teach navigation know-how first**: page selector, granularity + time range
     driving all widgets, refresh/download — as step 1, then a wrap step mapping
     which page serves which job.
+  - **Say how to get there, for EVERY page/feature mentioned** (Mihir, 2026-12-02):
+    step 1 shows the sidebar (menu icon, top left) and lists its entries; then
+    the first step on each page gives its path in BOTH body and voice, all 4
+    languages — one short clause like "From the sidebar, open **Dashboard**",
+    "sidebar → **Inventory**", "sidebar → **<plant>** → **<plant> Analytics**".
+    Use the exact menu labels from the recording's nav-drawer frame. Pages only
+    named from the menu (Maintenance, Task List…) still get their path. Don't
+    repeat the path on every widget step of the same page.
   - **Use REAL frames from the recordings as screenshots** (`mode: 'detail'`,
     copy chosen frames to `public/screenshots/<lessonId>/`, 1280px wide) so the
     client sees their own screens; in `overview` reserve interactive widget

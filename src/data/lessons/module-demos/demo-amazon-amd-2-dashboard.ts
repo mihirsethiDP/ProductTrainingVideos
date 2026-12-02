@@ -413,8 +413,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'Navigate', title: 'Every Amazon site, one menu',
-          body: "The <strong>menu icon</strong> opens the side navigation: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, and one entry per site — <strong>Amazon Lucknow</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> and <strong>MBOX</strong> — each opening to its <strong>Analytics</strong> and <strong>Maintenance</strong> pages. A search box sits on top.",
-          voice: "The menu opens every page — the dashboard, inventory, tickets, ScadaView, and an entry for each Amazon site, including AMD-2 and its analytics.",
+          body: "Tap the <strong>menu icon</strong> at the top left to open the <strong>sidebar</strong>: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, and one entry per site — <strong>Amazon Lucknow</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> and <strong>MBOX</strong> — each opening to its <strong>Analytics</strong> and <strong>Maintenance</strong> pages. A search box sits on top.",
+          voice: "Tap the menu icon at the top left to open the sidebar: dashboard, inventory, tickets, ScadaView, and an entry for each Amazon site. Expand AMD-2 for its analytics and maintenance.",
         },
         {
           label: 'Controls', title: 'The controls that drive every page',
@@ -423,8 +423,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Map', title: 'All your sites on a map',
-          body: "The <strong>Dashboard</strong> opens on <strong>Map Widget and Tickets</strong>. The map pins every Amazon site with its reading — set here to <strong>Turbidity</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. Beside it, <strong>Manual Tickets</strong> lists each issue with its plant and type, like <em>Chlorine contact tank levels are high</em> at Amazon DEL-5.",
-          voice: "The dashboard opens on a map of every Amazon site, coloured by turbidity, next to the manual tickets raised across them.",
+          body: "From the sidebar, open <strong>Dashboard</strong> — it opens on <strong>Map Widget and Tickets</strong>. The map pins every Amazon site with its reading — set here to <strong>Turbidity</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. Beside it, <strong>Manual Tickets</strong> lists each issue with its plant and type, like <em>Chlorine contact tank levels are high</em> at Amazon DEL-5.",
+          voice: "From the sidebar, open the dashboard. It opens on a map of every Amazon site, coloured by turbidity, next to the manual tickets raised across them.",
         },
         {
           label: 'Efficiency', title: 'Plant efficiency, side by side',
@@ -463,8 +463,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Inventory', title: 'One store per site',
-          body: "<strong>Inventory</strong> has a tab for each store and each site. Under <strong>Amazon AMD-2</strong> it lists the chemicals — <strong>Urea</strong>, <strong>Chlorine Balance</strong>, <strong>Poly</strong>, <strong>PAC</strong>, <strong>Hypo</strong>, <strong>HCL</strong>, <strong>Caustic</strong> — and consumables like the pH and TDS kits and V-belt, each with <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption. A warning icon flags items to check.",
-          voice: "Inventory has a tab for each store and site. AMD-2 lists its chemicals and consumables, with stock and actual against expected use.",
+          body: "From the sidebar, open <strong>Inventory</strong>. <strong>Inventory</strong> has a tab for each store and each site. Under <strong>Amazon AMD-2</strong> it lists the chemicals — <strong>Urea</strong>, <strong>Chlorine Balance</strong>, <strong>Poly</strong>, <strong>PAC</strong>, <strong>Hypo</strong>, <strong>HCL</strong>, <strong>Caustic</strong> — and consumables like the pH and TDS kits and V-belt, each with <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption. A warning icon flags items to check.",
+          voice: "From the sidebar, open inventory. Inventory has a tab for each store and site. AMD-2 lists its chemicals and consumables, with stock and actual against expected use.",
         },
         {
           label: 'Chemical logs', title: 'Every chemical movement',
@@ -473,8 +473,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Tickets', title: 'Tickets, counted and sorted',
-          body: "<strong>Tickets</strong> counts <strong>47 open</strong> (2 critical, 41 overdue, 40 escalated) and <strong>192 closed</strong>, split by category — Process, Electrical, Lab and more. Each ticket shows its tags (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), created time, category and plant — like <em>UF membrane is choked</em> at Amazon Lucknow. <strong>Create New Ticket</strong> sits top right.",
-          voice: "Tickets counts open and closed issues across every site by category. Each one shows its tags, its plant and its escalation level.",
+          body: "From the sidebar, open <strong>Tickets</strong>. <strong>Tickets</strong> counts <strong>47 open</strong> (2 critical, 41 overdue, 40 escalated) and <strong>192 closed</strong>, split by category — Process, Electrical, Lab and more. Each ticket shows its tags (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), created time, category and plant — like <em>UF membrane is choked</em> at Amazon Lucknow. <strong>Create New Ticket</strong> sits top right.",
+          voice: "From the sidebar, open tickets. Tickets counts open and closed issues across every site by category. Each one shows its tags, its plant and its escalation level.",
         },
         {
           label: 'Ticket', title: 'The full story of a ticket',
@@ -483,8 +483,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ScadaView', title: 'Your sites, live',
-          body: "<strong>ScadaView – Amazon Workspace</strong> shows <strong>Amazon Lucknow</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> and <strong>DED</strong> on one <strong>LIVE</strong> canvas. Pick a time and press <strong>play</strong> to replay it; click a site to open its process.",
-          voice: "ScadaView puts your Amazon sites on one live canvas. Click AMD-2 to open its process.",
+          body: "From the sidebar, open <strong>ScadaView – Amazon Workspace</strong>. <strong>ScadaView – Amazon Workspace</strong> shows <strong>Amazon Lucknow</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> and <strong>DED</strong> on one <strong>LIVE</strong> canvas. Pick a time and press <strong>play</strong> to replay it; click a site to open its process.",
+          voice: "From the sidebar, open ScadaView. ScadaView puts your Amazon sites on one live canvas. Click AMD-2 to open its process.",
         },
         {
           label: 'Process', title: 'The AMD-2 process, end to end',
@@ -493,8 +493,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Analytics', title: 'AMD-2 analytics, water first',
-          body: "<strong>Amazon AMD-2 Analytics</strong> opens on <strong>Water Quantity and Availability</strong>: <strong>Collection tank WLC</strong> (low 0, high 1), <strong>Tank Levels (%)</strong>, the <strong>Inlet Flowmeter</strong> against the <strong>100 KLD</strong> capacity, and the <strong>Outlet Flow Meter</strong> at <strong>36.39 KL</strong>. Hover a widget for <strong>download</strong>, <strong>expand</strong>, <strong>choose chart</strong>, <strong>edit</strong> and <strong>info</strong>; <strong>Save</strong> or <strong>Save As</strong> keeps the view.",
-          voice: "AMD-2's analytics page opens on water quantity — collection tank, tank levels, inlet and outlet meters. Hover any widget for its tools.",
+          body: "In the sidebar, expand <strong>AMD-2</strong> and open <strong>Amazon AMD-2 Analytics</strong>. <strong>Amazon AMD-2 Analytics</strong> opens on <strong>Water Quantity and Availability</strong>: <strong>Collection tank WLC</strong> (low 0, high 1), <strong>Tank Levels (%)</strong>, the <strong>Inlet Flowmeter</strong> against the <strong>100 KLD</strong> capacity, and the <strong>Outlet Flow Meter</strong> at <strong>36.39 KL</strong>. Hover a widget for <strong>download</strong>, <strong>expand</strong>, <strong>choose chart</strong>, <strong>edit</strong> and <strong>info</strong>; <strong>Save</strong> or <strong>Save As</strong> keeps the view.",
+          voice: "In the sidebar, expand AMD-2 and open its analytics. AMD-2's analytics page opens on water quantity — collection tank, tank levels, inlet and outlet meters. Hover any widget for its tools.",
         },
         {
           label: 'Tanks', title: 'Five tanks on one chart',
@@ -533,8 +533,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Wrap', title: 'Which page for which job',
-          body: "<strong>Dashboard</strong> for every Amazon site at a glance. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> and <strong>Chemical Logs</strong> for stock. <strong>ScadaView</strong> for the live process. <strong>Amazon AMD-2</strong> <strong>Analytics</strong> for tank-by-tank, machine-by-machine detail.",
-          voice: "Dashboard for every site at a glance, tickets for what needs attention, inventory for stock, ScadaView live, and analytics for AMD-2 in depth.",
+          body: "<strong>Dashboard</strong> for every Amazon site at a glance. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> and <strong>Chemical Logs</strong> for stock. <strong>ScadaView</strong> for the live process. <strong>Amazon AMD-2</strong> <strong>Analytics</strong> for tank-by-tank, machine-by-machine detail. Every one opens from the sidebar: <strong>Dashboard</strong>, <strong>Tickets</strong>, <strong>Inventory</strong> (open an item for its <strong>Chemical Logs</strong>), <strong>ScadaView – Amazon Workspace</strong>, and <strong>AMD-2</strong> → <strong>Analytics</strong> or <strong>Maintenance</strong>.",
+          voice: "Dashboard for every site at a glance, tickets for what needs attention, inventory for stock, ScadaView live, and analytics for AMD-2 in depth. Every one opens from the sidebar.",
         },
       ],
     },
@@ -546,8 +546,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेविगेशन', title: 'हर अमेज़न साइट, एक मेन्यू',
-          body: "<strong>मेन्यू आइकन</strong> साइड नेविगेशन खोलता है: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong>, और हर साइट की एक एंट्री — <strong>अमेज़न लखनऊ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> और <strong>MBOX</strong> — जिसमें उसके <strong>एनालिटिक्स</strong> और <strong>मेंटेनेंस</strong> पेज हैं। ऊपर एक सर्च बॉक्स है।",
-          voice: "मेन्यू हर पेज खोलता है — डैशबोर्ड, इन्वेंटरी, टिकट, स्काडाव्यू, और हर अमेज़न साइट की एंट्री, जिसमें AMD-2 और उसका एनालिटिक्स भी है।",
+          body: "ऊपर बाईं ओर <strong>मेन्यू आइकन</strong> दबाकर <strong>साइडबार</strong> खोलें: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong>, और हर साइट की एक एंट्री — <strong>अमेज़न लखनऊ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> और <strong>MBOX</strong> — जिसमें उसके <strong>एनालिटिक्स</strong> और <strong>मेंटेनेंस</strong> पेज हैं। ऊपर एक सर्च बॉक्स है।",
+          voice: "ऊपर बाईं ओर मेन्यू आइकन दबाकर साइडबार खोलें — डैशबोर्ड, इन्वेंटरी, टिकट, स्काडाव्यू, और हर अमेज़न साइट की एंट्री। AMD-2 खोलें तो उसका एनालिटिक्स और मेंटेनेंस मिलता है।",
         },
         {
           label: 'कंट्रोल', title: 'हर पेज चलाने वाले कंट्रोल',
@@ -556,8 +556,8 @@ const lesson: Lesson = {
         },
         {
           label: 'मैप', title: 'आपकी सभी साइटें, एक मैप पर',
-          body: "<strong>डैशबोर्ड</strong> <strong>मैप विजेट और टिकट</strong> से खुलता है। मैप हर अमेज़न साइट को उसकी रीडिंग के साथ दिखाता है — यहाँ <strong>टर्बिडिटी</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>। बगल में <strong>मैनुअल टिकट</strong> हर समस्या उसके प्लांट और प्रकार के साथ दिखाता है, जैसे अमेज़न DEL-5 पर <em>क्लोरीन कॉन्टैक्ट टैंक का लेवल ऊँचा है</em>।",
-          voice: "डैशबोर्ड हर अमेज़न साइट के मैप से खुलता है, टर्बिडिटी के रंग में, और साथ में सभी साइटों के मैनुअल टिकट।",
+          body: "साइडबार से <strong>डैशबोर्ड</strong> खोलें। <strong>डैशबोर्ड</strong> <strong>मैप विजेट और टिकट</strong> से खुलता है। मैप हर अमेज़न साइट को उसकी रीडिंग के साथ दिखाता है — यहाँ <strong>टर्बिडिटी</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>। बगल में <strong>मैनुअल टिकट</strong> हर समस्या उसके प्लांट और प्रकार के साथ दिखाता है, जैसे अमेज़न DEL-5 पर <em>क्लोरीन कॉन्टैक्ट टैंक का लेवल ऊँचा है</em>।",
+          voice: "साइडबार से डैशबोर्ड खोलें। डैशबोर्ड हर अमेज़न साइट के मैप से खुलता है, टर्बिडिटी के रंग में, और साथ में सभी साइटों के मैनुअल टिकट।",
         },
         {
           label: 'दक्षता', title: 'प्लांट दक्षता, साथ-साथ',
@@ -596,8 +596,8 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्वेंटरी', title: 'हर साइट का अपना स्टोर',
-          body: "<strong>इन्वेंटरी</strong> में हर स्टोर और हर साइट का टैब है। <strong>अमेज़न AMD-2</strong> के अंदर केमिकल — <strong>यूरिया</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>पॉली</strong>, <strong>PAC</strong>, <strong>हाइपो</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong> — और pH व TDS किट तथा V-बेल्ट जैसे कंज़्यूमेबल हैं, हर एक के साथ <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक</strong> खपत। चेतावनी आइकन जाँचने लायक आइटम दिखाता है।",
-          voice: "इन्वेंटरी में हर स्टोर और साइट का टैब है। AMD-2 अपने केमिकल और कंज़्यूमेबल, स्टॉक और अपेक्षित के सामने वास्तविक खपत के साथ दिखाता है।",
+          body: "साइडबार से <strong>इन्वेंटरी</strong> खोलें। <strong>इन्वेंटरी</strong> में हर स्टोर और हर साइट का टैब है। <strong>अमेज़न AMD-2</strong> के अंदर केमिकल — <strong>यूरिया</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>पॉली</strong>, <strong>PAC</strong>, <strong>हाइपो</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong> — और pH व TDS किट तथा V-बेल्ट जैसे कंज़्यूमेबल हैं, हर एक के साथ <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक</strong> खपत। चेतावनी आइकन जाँचने लायक आइटम दिखाता है।",
+          voice: "साइडबार से इन्वेंटरी खोलें। इन्वेंटरी में हर स्टोर और साइट का टैब है। AMD-2 अपने केमिकल और कंज़्यूमेबल, स्टॉक और अपेक्षित के सामने वास्तविक खपत के साथ दिखाता है।",
         },
         {
           label: 'केमिकल लॉग', title: 'हर केमिकल की आवाजाही',
@@ -606,8 +606,8 @@ const lesson: Lesson = {
         },
         {
           label: 'टिकट', title: 'टिकट, गिने और छाँटे हुए',
-          body: "<strong>टिकट</strong> <strong>47 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 40 एस्केलेटेड) और <strong>192 बंद</strong> गिनता है, श्रेणी के अनुसार — प्रोसेस, इलेक्ट्रिकल, लैब और अन्य। हर टिकट में उसके टैग (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), बनने का समय, श्रेणी और प्लांट है — जैसे अमेज़न लखनऊ पर <em>UF मेम्ब्रेन चोक है</em>। <strong>क्रिएट न्यू टिकट</strong> ऊपर दाईं ओर है।",
-          voice: "टिकट हर साइट की खुली और बंद समस्याएँ श्रेणी के अनुसार गिनता है। हर टिकट में उसके टैग, प्लांट और एस्केलेशन लेवल हैं।",
+          body: "साइडबार से <strong>टिकट</strong> खोलें। <strong>टिकट</strong> <strong>47 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 40 एस्केलेटेड) और <strong>192 बंद</strong> गिनता है, श्रेणी के अनुसार — प्रोसेस, इलेक्ट्रिकल, लैब और अन्य। हर टिकट में उसके टैग (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), बनने का समय, श्रेणी और प्लांट है — जैसे अमेज़न लखनऊ पर <em>UF मेम्ब्रेन चोक है</em>। <strong>क्रिएट न्यू टिकट</strong> ऊपर दाईं ओर है।",
+          voice: "साइडबार से टिकट खोलें। टिकट हर साइट की खुली और बंद समस्याएँ श्रेणी के अनुसार गिनता है। हर टिकट में उसके टैग, प्लांट और एस्केलेशन लेवल हैं।",
         },
         {
           label: 'टिकट', title: 'एक टिकट की पूरी कहानी',
@@ -616,8 +616,8 @@ const lesson: Lesson = {
         },
         {
           label: 'स्काडाव्यू', title: 'आपकी साइटें, लाइव',
-          body: "<strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> <strong>अमेज़न लखनऊ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> और <strong>DED</strong> को एक <strong>LIVE</strong> कैनवस पर दिखाता है। समय चुनें और दोबारा देखने के लिए <strong>प्ले</strong> दबाएँ; किसी साइट पर क्लिक करके उसका प्रोसेस खोलें।",
-          voice: "स्काडाव्यू आपकी अमेज़न साइटों को एक लाइव कैनवस पर रखता है। AMD-2 पर क्लिक करके उसका प्रोसेस खोलें।",
+          body: "साइडबार से <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> खोलें। <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> <strong>अमेज़न लखनऊ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> और <strong>DED</strong> को एक <strong>LIVE</strong> कैनवस पर दिखाता है। समय चुनें और दोबारा देखने के लिए <strong>प्ले</strong> दबाएँ; किसी साइट पर क्लिक करके उसका प्रोसेस खोलें।",
+          voice: "साइडबार से स्काडाव्यू खोलें। स्काडाव्यू आपकी अमेज़न साइटों को एक लाइव कैनवस पर रखता है। AMD-2 पर क्लिक करके उसका प्रोसेस खोलें।",
         },
         {
           label: 'प्रोसेस', title: 'AMD-2 का प्रोसेस, शुरू से अंत तक',
@@ -626,8 +626,8 @@ const lesson: Lesson = {
         },
         {
           label: 'एनालिटिक्स', title: 'AMD-2 एनालिटिक्स, पहले पानी',
-          body: "<strong>अमेज़न AMD-2 एनालिटिक्स</strong> <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> से खुलता है: <strong>कलेक्शन टैंक WLC</strong> (लो 0, हाई 1), <strong>टैंक लेवल (%)</strong>, <strong>100 KLD</strong> क्षमता के सामने <strong>इनलेट फ़्लोमीटर</strong>, और <strong>36.39 KL</strong> पर <strong>आउटलेट फ़्लो मीटर</strong>। किसी विजेट पर होवर करें — <strong>डाउनलोड</strong>, <strong>एक्सपैंड</strong>, <strong>चार्ट चुनें</strong>, <strong>एडिट</strong> और <strong>इन्फ़ो</strong>; <strong>सेव</strong> या <strong>सेव ऐज़</strong> व्यू सहेजता है।",
-          voice: "AMD-2 का एनालिटिक्स पेज पानी की मात्रा से खुलता है — कलेक्शन टैंक, टैंक लेवल, इनलेट और आउटलेट मीटर। किसी भी विजेट पर होवर करें तो उसके टूल दिखते हैं।",
+          body: "साइडबार में <strong>AMD-2</strong> खोलकर <strong>अमेज़न AMD-2 एनालिटिक्स</strong> चुनें। <strong>अमेज़न AMD-2 एनालिटिक्स</strong> <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> से खुलता है: <strong>कलेक्शन टैंक WLC</strong> (लो 0, हाई 1), <strong>टैंक लेवल (%)</strong>, <strong>100 KLD</strong> क्षमता के सामने <strong>इनलेट फ़्लोमीटर</strong>, और <strong>36.39 KL</strong> पर <strong>आउटलेट फ़्लो मीटर</strong>। किसी विजेट पर होवर करें — <strong>डाउनलोड</strong>, <strong>एक्सपैंड</strong>, <strong>चार्ट चुनें</strong>, <strong>एडिट</strong> और <strong>इन्फ़ो</strong>; <strong>सेव</strong> या <strong>सेव ऐज़</strong> व्यू सहेजता है।",
+          voice: "साइडबार में AMD-2 खोलकर उसका एनालिटिक्स चुनें। AMD-2 का एनालिटिक्स पेज पानी की मात्रा से खुलता है — कलेक्शन टैंक, टैंक लेवल, इनलेट और आउटलेट मीटर। किसी भी विजेट पर होवर करें तो उसके टूल दिखते हैं।",
         },
         {
           label: 'टैंक', title: 'पाँच टैंक, एक चार्ट',
@@ -666,8 +666,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कौन सा पेज किस काम के लिए',
-          body: "हर अमेज़न साइट की झलक के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली बातों के लिए <strong>टिकट</strong>। स्टॉक के लिए <strong>इन्वेंटरी</strong> और <strong>केमिकल लॉग</strong>। लाइव प्रोसेस के लिए <strong>स्काडाव्यू</strong>। टैंक-दर-टैंक, मशीन-दर-मशीन जानकारी के लिए <strong>अमेज़न AMD-2</strong> <strong>एनालिटिक्स</strong>।",
-          voice: "हर साइट की झलक के लिए डैशबोर्ड, ज़रूरी बातों के लिए टिकट, स्टॉक के लिए इन्वेंटरी, लाइव स्काडाव्यू, और गहराई के लिए AMD-2 एनालिटिक्स।",
+          body: "हर अमेज़न साइट की झलक के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली बातों के लिए <strong>टिकट</strong>। स्टॉक के लिए <strong>इन्वेंटरी</strong> और <strong>केमिकल लॉग</strong>। लाइव प्रोसेस के लिए <strong>स्काडाव्यू</strong>। टैंक-दर-टैंक, मशीन-दर-मशीन जानकारी के लिए <strong>अमेज़न AMD-2</strong> <strong>एनालिटिक्स</strong>। ये सभी साइडबार से खुलते हैं: <strong>डैशबोर्ड</strong>, <strong>टिकट</strong>, <strong>इन्वेंटरी</strong> (किसी आइटम को खोलें तो <strong>केमिकल लॉग</strong>), <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong>, और <strong>AMD-2</strong> → <strong>एनालिटिक्स</strong> या <strong>मेंटेनेंस</strong>।",
+          voice: "हर साइट की झलक के लिए डैशबोर्ड, ज़रूरी बातों के लिए टिकट, स्टॉक के लिए इन्वेंटरी, लाइव स्काडाव्यू, और गहराई के लिए AMD-2 एनालिटिक्स। ये सभी साइडबार से खुलते हैं।",
         },
       ],
     },
@@ -679,8 +679,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'வழிசெலுத்தல்', title: 'ஒவ்வொரு அமேசான் தளமும், ஒரே மெனுவில்',
-          body: "<strong>மெனு ஐகான்</strong> பக்க வழிசெலுத்தலைத் திறக்கிறது: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>, மற்றும் ஒவ்வொரு தளத்துக்கும் ஒரு பதிவு — <strong>அமேசான் லக்னோ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong>, <strong>MBOX</strong> — ஒவ்வொன்றும் அதன் <strong>அனலிட்டிக்ஸ்</strong> மற்றும் <strong>மெயின்டெனன்ஸ்</strong> பக்கங்களுக்கு. மேலே ஒரு தேடல் பெட்டி உள்ளது.",
-          voice: "மெனு ஒவ்வொரு பக்கத்தையும் திறக்கிறது — டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, மற்றும் AMD-2 உட்பட ஒவ்வொரு அமேசான் தளமும் அதன் அனலிட்டிக்ஸும்.",
+          body: "மேல் இடதுபுறம் உள்ள <strong>மெனு ஐகானை</strong> அழுத்தி <strong>சைட்பாரைத்</strong> திறக்கவும்: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>, மற்றும் ஒவ்வொரு தளத்துக்கும் ஒரு பதிவு — <strong>அமேசான் லக்னோ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong>, <strong>MBOX</strong> — ஒவ்வொன்றும் அதன் <strong>அனலிட்டிக்ஸ்</strong> மற்றும் <strong>மெயின்டெனன்ஸ்</strong> பக்கங்களுக்கு. மேலே ஒரு தேடல் பெட்டி உள்ளது.",
+          voice: "மேல் இடதுபுறம் உள்ள மெனு ஐகானை அழுத்தி சைட்பாரைத் திறக்கவும் — டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, மற்றும் ஒவ்வொரு அமேசான் தளமும். AMD-2-ஐ விரித்தால் அதன் அனலிட்டிக்ஸ் மற்றும் மெயின்டெனன்ஸ் கிடைக்கும்.",
         },
         {
           label: 'கட்டுப்பாடுகள்', title: 'ஒவ்வொரு பக்கத்தையும் இயக்கும் கட்டுப்பாடுகள்',
@@ -689,8 +689,8 @@ const lesson: Lesson = {
         },
         {
           label: 'வரைபடம்', title: 'உங்கள் எல்லா தளங்களும் வரைபடத்தில்',
-          body: "<strong>டாஷ்போர்டு</strong> <strong>மேப் விட்ஜெட் மற்றும் டிக்கெட்டுகள்</strong> உடன் திறக்கிறது. வரைபடம் ஒவ்வொரு அமேசான் தளத்தையும் அதன் அளவீட்டுடன் காட்டுகிறது — இங்கே <strong>டர்பிடிட்டி</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. அருகில் <strong>மேனுவல் டிக்கெட்டுகள்</strong> ஒவ்வொரு பிரச்சினையையும் அதன் பிளான்ட் மற்றும் வகையுடன் காட்டுகிறது — உதாரணமாக அமேசான் DEL-5-இல் <em>குளோரின் காண்டாக்ட் டேங்க் அளவு அதிகம்</em>.",
-          voice: "டாஷ்போர்டு ஒவ்வொரு அமேசான் தளத்தின் வரைபடத்துடன், டர்பிடிட்டி நிறத்தில், அவை முழுவதும் எழுப்பப்பட்ட மேனுவல் டிக்கெட்டுகளுடன் திறக்கிறது.",
+          body: "சைட்பாரில் <strong>டாஷ்போர்டு</strong>-ஐத் திறக்கவும். <strong>டாஷ்போர்டு</strong> <strong>மேப் விட்ஜெட் மற்றும் டிக்கெட்டுகள்</strong> உடன் திறக்கிறது. வரைபடம் ஒவ்வொரு அமேசான் தளத்தையும் அதன் அளவீட்டுடன் காட்டுகிறது — இங்கே <strong>டர்பிடிட்டி</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. அருகில் <strong>மேனுவல் டிக்கெட்டுகள்</strong> ஒவ்வொரு பிரச்சினையையும் அதன் பிளான்ட் மற்றும் வகையுடன் காட்டுகிறது — உதாரணமாக அமேசான் DEL-5-இல் <em>குளோரின் காண்டாக்ட் டேங்க் அளவு அதிகம்</em>.",
+          voice: "சைட்பாரில் டாஷ்போர்டைத் திறக்கவும். டாஷ்போர்டு ஒவ்வொரு அமேசான் தளத்தின் வரைபடத்துடன், டர்பிடிட்டி நிறத்தில், அவை முழுவதும் எழுப்பப்பட்ட மேனுவல் டிக்கெட்டுகளுடன் திறக்கிறது.",
         },
         {
           label: 'திறன்', title: 'பிளான்ட் திறன், அருகருகே',
@@ -729,8 +729,8 @@ const lesson: Lesson = {
         },
         {
           label: 'இன்வென்டரி', title: 'ஒவ்வொரு தளத்துக்கும் ஒரு ஸ்டோர்',
-          body: "<strong>இன்வென்டரி</strong>-யில் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் ஒரு டேப் உள்ளது. <strong>அமேசான் AMD-2</strong>-இன் கீழ் ரசாயனங்கள் — <strong>யூரியா</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>பாலி</strong>, <strong>PAC</strong>, <strong>ஹைப்போ</strong>, <strong>HCL</strong>, <strong>காஸ்டிக்</strong> — மற்றும் pH, TDS கிட்கள், V-பெல்ட் போன்ற நுகர்பொருட்கள், ஒவ்வொன்றும் <strong>கையிருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong>-க்கு எதிராக <strong>உண்மையான</strong> நுகர்வுடன். எச்சரிக்கை ஐகான் சரிபார்க்க வேண்டியவற்றைக் குறிக்கிறது.",
-          voice: "இன்வென்டரியில் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் டேப் உள்ளது. AMD-2 அதன் ரசாயனங்களையும் நுகர்பொருட்களையும், கையிருப்பு மற்றும் எதிர்பார்த்ததற்கு எதிரான உண்மை நுகர்வுடன் காட்டுகிறது.",
+          body: "சைட்பாரில் <strong>இன்வென்டரி</strong>-ஐத் திறக்கவும். <strong>இன்வென்டரி</strong>-யில் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் ஒரு டேப் உள்ளது. <strong>அமேசான் AMD-2</strong>-இன் கீழ் ரசாயனங்கள் — <strong>யூரியா</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>பாலி</strong>, <strong>PAC</strong>, <strong>ஹைப்போ</strong>, <strong>HCL</strong>, <strong>காஸ்டிக்</strong> — மற்றும் pH, TDS கிட்கள், V-பெல்ட் போன்ற நுகர்பொருட்கள், ஒவ்வொன்றும் <strong>கையிருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong>-க்கு எதிராக <strong>உண்மையான</strong> நுகர்வுடன். எச்சரிக்கை ஐகான் சரிபார்க்க வேண்டியவற்றைக் குறிக்கிறது.",
+          voice: "சைட்பாரில் இன்வென்டரியைத் திறக்கவும். இன்வென்டரியில் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் டேப் உள்ளது. AMD-2 அதன் ரசாயனங்களையும் நுகர்பொருட்களையும், கையிருப்பு மற்றும் எதிர்பார்த்ததற்கு எதிரான உண்மை நுகர்வுடன் காட்டுகிறது.",
         },
         {
           label: 'ரசாயனப் பதிவுகள்', title: 'ஒவ்வொரு ரசாயன நகர்வும்',
@@ -739,8 +739,8 @@ const lesson: Lesson = {
         },
         {
           label: 'டிக்கெட்டுகள்', title: 'டிக்கெட்டுகள், எண்ணி வகைப்படுத்தப்பட்டவை',
-          body: "<strong>டிக்கெட்டுகள்</strong> <strong>47 திறந்தவை</strong> (2 கிரிட்டிக்கல், 41 ஓவர்டியூ, 40 எஸ்கலேட்டட்) மற்றும் <strong>192 மூடியவை</strong>-ஐ வகை வாரியாக எண்ணுகிறது — ப்ராசஸ், எலக்ட்ரிக்கல், லேப் மற்றும் பிற. ஒவ்வொரு டிக்கெட்டும் அதன் குறிச்சொற்கள் (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), உருவான நேரம், வகை, பிளான்ட் காட்டுகிறது — உதாரணமாக அமேசான் லக்னோவில் <em>UF மெம்ப்ரேன் அடைப்பு</em>. <strong>கிரியேட் நியூ டிக்கெட்</strong> மேல் வலப்புறம்.",
-          voice: "டிக்கெட்டுகள் எல்லா தளங்களின் திறந்த, மூடிய பிரச்சினைகளை வகை வாரியாக எண்ணுகிறது. ஒவ்வொன்றும் அதன் குறிச்சொற்கள், பிளான்ட், எஸ்கலேஷன் நிலையைக் காட்டுகிறது.",
+          body: "சைட்பாரில் <strong>டிக்கெட்டுகள்</strong>-ஐத் திறக்கவும். <strong>டிக்கெட்டுகள்</strong> <strong>47 திறந்தவை</strong> (2 கிரிட்டிக்கல், 41 ஓவர்டியூ, 40 எஸ்கலேட்டட்) மற்றும் <strong>192 மூடியவை</strong>-ஐ வகை வாரியாக எண்ணுகிறது — ப்ராசஸ், எலக்ட்ரிக்கல், லேப் மற்றும் பிற. ஒவ்வொரு டிக்கெட்டும் அதன் குறிச்சொற்கள் (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), உருவான நேரம், வகை, பிளான்ட் காட்டுகிறது — உதாரணமாக அமேசான் லக்னோவில் <em>UF மெம்ப்ரேன் அடைப்பு</em>. <strong>கிரியேட் நியூ டிக்கெட்</strong> மேல் வலப்புறம்.",
+          voice: "சைட்பாரில் டிக்கெட்டுகளைத் திறக்கவும். டிக்கெட்டுகள் எல்லா தளங்களின் திறந்த, மூடிய பிரச்சினைகளை வகை வாரியாக எண்ணுகிறது. ஒவ்வொன்றும் அதன் குறிச்சொற்கள், பிளான்ட், எஸ்கலேஷன் நிலையைக் காட்டுகிறது.",
         },
         {
           label: 'டிக்கெட்', title: 'ஒரு டிக்கெட்டின் முழுக் கதை',
@@ -749,8 +749,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ஸ்காடாவியூ', title: 'உங்கள் தளங்கள், நேரலையில்',
-          body: "<strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong> <strong>அமேசான் லக்னோ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong>, <strong>DED</strong> ஆகியவற்றை ஒரே <strong>LIVE</strong> கேன்வாஸில் காட்டுகிறது. ஒரு நேரத்தைத் தேர்ந்து மீண்டும் பார்க்க <strong>ப்ளே</strong> அழுத்துங்கள்; ஒரு தளத்தைக் கிளிக் செய்து அதன் செயல்முறையைத் திறக்கவும்.",
-          voice: "ஸ்காடாவியூ உங்கள் அமேசான் தளங்களை ஒரே நேரலை கேன்வாஸில் வைக்கிறது. AMD-2-ஐக் கிளிக் செய்து அதன் செயல்முறையைத் திறக்கவும்.",
+          body: "சைட்பாரில் <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>-ஐத் திறக்கவும். <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong> <strong>அமேசான் லக்னோ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong>, <strong>DED</strong> ஆகியவற்றை ஒரே <strong>LIVE</strong> கேன்வாஸில் காட்டுகிறது. ஒரு நேரத்தைத் தேர்ந்து மீண்டும் பார்க்க <strong>ப்ளே</strong> அழுத்துங்கள்; ஒரு தளத்தைக் கிளிக் செய்து அதன் செயல்முறையைத் திறக்கவும்.",
+          voice: "சைட்பாரில் ஸ்காடாவியூவைத் திறக்கவும். ஸ்காடாவியூ உங்கள் அமேசான் தளங்களை ஒரே நேரலை கேன்வாஸில் வைக்கிறது. AMD-2-ஐக் கிளிக் செய்து அதன் செயல்முறையைத் திறக்கவும்.",
         },
         {
           label: 'செயல்முறை', title: 'AMD-2 செயல்முறை, தொடக்கம் முதல் முடிவு வரை',
@@ -759,8 +759,8 @@ const lesson: Lesson = {
         },
         {
           label: 'அனலிட்டிக்ஸ்', title: 'AMD-2 அனலிட்டிக்ஸ், முதலில் நீர்',
-          body: "<strong>அமேசான் AMD-2 அனலிட்டிக்ஸ்</strong> <strong>வாட்டர் குவான்டிட்டி அண்ட் அவைலபிலிட்டி</strong>-உடன் திறக்கிறது: <strong>கலெக்ஷன் டேங்க் WLC</strong> (லோ 0, ஹை 1), <strong>டேங்க் லெவல்ஸ் (%)</strong>, <strong>100 KLD</strong> திறனுக்கு எதிரான <strong>இன்லெட் ஃப்ளோமீட்டர்</strong>, <strong>36.39 KL</strong>-இல் <strong>அவுட்லெட் ஃப்ளோ மீட்டர்</strong>. ஒரு விட்ஜெட்டின் மீது வைத்தால் <strong>டவுன்லோடு</strong>, <strong>விரிவாக்கு</strong>, <strong>வரைபடம் தேர்வு</strong>, <strong>திருத்து</strong>, <strong>தகவல்</strong>; <strong>சேவ்</strong> அல்லது <strong>சேவ் அஸ்</strong> பார்வையைச் சேமிக்கிறது.",
-          voice: "AMD-2 அனலிட்டிக்ஸ் பக்கம் நீர் அளவுடன் திறக்கிறது — கலெக்ஷன் டேங்க், டேங்க் அளவுகள், இன்லெட் மற்றும் அவுட்லெட் மீட்டர்கள். எந்த விட்ஜெட்டின் மீதும் வைத்தால் அதன் கருவிகள் தெரியும்.",
+          body: "சைட்பாரில் <strong>AMD-2</strong>-ஐ விரித்து <strong>அமேசான் AMD-2 அனலிட்டிக்ஸ்</strong>-ஐத் திறக்கவும். <strong>அமேசான் AMD-2 அனலிட்டிக்ஸ்</strong> <strong>வாட்டர் குவான்டிட்டி அண்ட் அவைலபிலிட்டி</strong>-உடன் திறக்கிறது: <strong>கலெக்ஷன் டேங்க் WLC</strong> (லோ 0, ஹை 1), <strong>டேங்க் லெவல்ஸ் (%)</strong>, <strong>100 KLD</strong> திறனுக்கு எதிரான <strong>இன்லெட் ஃப்ளோமீட்டர்</strong>, <strong>36.39 KL</strong>-இல் <strong>அவுட்லெட் ஃப்ளோ மீட்டர்</strong>. ஒரு விட்ஜெட்டின் மீது வைத்தால் <strong>டவுன்லோடு</strong>, <strong>விரிவாக்கு</strong>, <strong>வரைபடம் தேர்வு</strong>, <strong>திருத்து</strong>, <strong>தகவல்</strong>; <strong>சேவ்</strong> அல்லது <strong>சேவ் அஸ்</strong> பார்வையைச் சேமிக்கிறது.",
+          voice: "சைட்பாரில் AMD-2-ஐ விரித்து அதன் அனலிட்டிக்ஸைத் திறக்கவும். AMD-2 அனலிட்டிக்ஸ் பக்கம் நீர் அளவுடன் திறக்கிறது — கலெக்ஷன் டேங்க், டேங்க் அளவுகள், இன்லெட் மற்றும் அவுட்லெட் மீட்டர்கள். எந்த விட்ஜெட்டின் மீதும் வைத்தால் அதன் கருவிகள் தெரியும்.",
         },
         {
           label: 'தொட்டிகள்', title: 'ஐந்து தொட்டிகள், ஒரே வரைபடம்',
@@ -799,8 +799,8 @@ const lesson: Lesson = {
         },
         {
           label: 'சுருக்கம்', title: 'எந்த வேலைக்கு எந்தப் பக்கம்',
-          body: "ஒவ்வொரு அமேசான் தளத்தையும் ஒரே பார்வையில் காண <strong>டாஷ்போர்டு</strong>. கவனம் தேவையானவற்றுக்கு <strong>டிக்கெட்டுகள்</strong>. கையிருப்புக்கு <strong>இன்வென்டரி</strong> மற்றும் <strong>கெமிக்கல் லாக்ஸ்</strong>. நேரலை செயல்முறைக்கு <strong>ஸ்காடாவியூ</strong>. தொட்டி வாரியாக, இயந்திர வாரியாக விவரத்துக்கு <strong>அமேசான் AMD-2</strong> <strong>அனலிட்டிக்ஸ்</strong>.",
-          voice: "ஒவ்வொரு தளத்தின் பார்வைக்கு டாஷ்போர்டு, கவனம் தேவையானவற்றுக்கு டிக்கெட்டுகள், கையிருப்புக்கு இன்வென்டரி, நேரலை ஸ்காடாவியூ, ஆழமான விவரத்துக்கு AMD-2 அனலிட்டிக்ஸ்.",
+          body: "ஒவ்வொரு அமேசான் தளத்தையும் ஒரே பார்வையில் காண <strong>டாஷ்போர்டு</strong>. கவனம் தேவையானவற்றுக்கு <strong>டிக்கெட்டுகள்</strong>. கையிருப்புக்கு <strong>இன்வென்டரி</strong> மற்றும் <strong>கெமிக்கல் லாக்ஸ்</strong>. நேரலை செயல்முறைக்கு <strong>ஸ்காடாவியூ</strong>. தொட்டி வாரியாக, இயந்திர வாரியாக விவரத்துக்கு <strong>அமேசான் AMD-2</strong> <strong>அனலிட்டிக்ஸ்</strong>. இவை அனைத்தும் சைட்பாரிலிருந்து திறக்கும்: <strong>டாஷ்போர்டு</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>இன்வென்டரி</strong> (ஒரு பொருளைத் திறந்தால் <strong>கெமிக்கல் லாக்ஸ்</strong>), <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>, மற்றும் <strong>AMD-2</strong> → <strong>அனலிட்டிக்ஸ்</strong> அல்லது <strong>மெயின்டெனன்ஸ்</strong>.",
+          voice: "ஒவ்வொரு தளத்தின் பார்வைக்கு டாஷ்போர்டு, கவனம் தேவையானவற்றுக்கு டிக்கெட்டுகள், கையிருப்புக்கு இன்வென்டரி, நேரலை ஸ்காடாவியூ, ஆழமான விவரத்துக்கு AMD-2 அனலிட்டிக்ஸ். இவை அனைத்தும் சைட்பாரிலிருந்து திறக்கும்.",
         },
       ],
     },
@@ -812,8 +812,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेव्हिगेशन', title: 'प्रत्येक ॲमेझॉन साइट, एका मेन्यूत',
-          body: "<strong>मेन्यू आयकॉन</strong> बाजूचे नेव्हिगेशन उघडतो: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong>, आणि प्रत्येक साइटची एक नोंद — <strong>ॲमेझॉन लखनऊ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> आणि <strong>MBOX</strong> — प्रत्येकात तिचे <strong>ॲनालिटिक्स</strong> आणि <strong>मेंटेनन्स</strong> पेज. वर एक सर्च बॉक्स आहे.",
-          voice: "मेन्यू प्रत्येक पेज उघडतो — डॅशबोर्ड, इन्व्हेंटरी, तिकिटे, स्काडाव्ह्यू, आणि प्रत्येक ॲमेझॉन साइट, त्यात AMD-2 आणि त्याचे ॲनालिटिक्सही.",
+          body: "वर डावीकडील <strong>मेन्यू आयकॉन</strong> दाबून <strong>साइडबार</strong> उघडा: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong>, आणि प्रत्येक साइटची एक नोंद — <strong>ॲमेझॉन लखनऊ</strong>, <strong>DED</strong>, <strong>DEL-5</strong>, <strong>DEL-2</strong>, <strong>DEL-4</strong>, <strong>ISK 3</strong>, <strong>AMD-2</strong> आणि <strong>MBOX</strong> — प्रत्येकात तिचे <strong>ॲनालिटिक्स</strong> आणि <strong>मेंटेनन्स</strong> पेज. वर एक सर्च बॉक्स आहे.",
+          voice: "वर डावीकडील मेन्यू आयकॉन दाबून साइडबार उघडा — डॅशबोर्ड, इन्व्हेंटरी, तिकिटे, स्काडाव्ह्यू, आणि प्रत्येक ॲमेझॉन साइट. AMD-2 उघडल्यावर त्याचे ॲनालिटिक्स आणि मेंटेनन्स मिळते.",
         },
         {
           label: 'कंट्रोल', title: 'प्रत्येक पेज चालवणारे कंट्रोल',
@@ -822,8 +822,8 @@ const lesson: Lesson = {
         },
         {
           label: 'नकाशा', title: 'तुमच्या सर्व साइट्स, एका नकाशावर',
-          body: "<strong>डॅशबोर्ड</strong> <strong>मॅप विजेट आणि तिकिटे</strong> ने उघडतो. नकाशा प्रत्येक ॲमेझॉन साइट तिच्या रीडिंगसह दाखवतो — इथे <strong>टर्बिडिटी</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या तिच्या प्लांट आणि प्रकारासह दाखवतात, जसे ॲमेझॉन DEL-5 वर <em>क्लोरीन कॉन्टॅक्ट टँकची पातळी जास्त आहे</em>.",
-          voice: "डॅशबोर्ड प्रत्येक ॲमेझॉन साइटच्या नकाशाने उघडतो, टर्बिडिटीच्या रंगात, आणि सोबत सर्व साइट्सवरील मॅन्युअल तिकिटे.",
+          body: "साइडबारमधून <strong>डॅशबोर्ड</strong> उघडा. <strong>डॅशबोर्ड</strong> <strong>मॅप विजेट आणि तिकिटे</strong> ने उघडतो. नकाशा प्रत्येक ॲमेझॉन साइट तिच्या रीडिंगसह दाखवतो — इथे <strong>टर्बिडिटी</strong>: <strong>12.8</strong>, <strong>4.0</strong>, <strong>9.3</strong>, <strong>0.4</strong>. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या तिच्या प्लांट आणि प्रकारासह दाखवतात, जसे ॲमेझॉन DEL-5 वर <em>क्लोरीन कॉन्टॅक्ट टँकची पातळी जास्त आहे</em>.",
+          voice: "साइडबारमधून डॅशबोर्ड उघडा. डॅशबोर्ड प्रत्येक ॲमेझॉन साइटच्या नकाशाने उघडतो, टर्बिडिटीच्या रंगात, आणि सोबत सर्व साइट्सवरील मॅन्युअल तिकिटे.",
         },
         {
           label: 'कार्यक्षमता', title: 'प्लांट कार्यक्षमता, शेजारी शेजारी',
@@ -862,8 +862,8 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्व्हेंटरी', title: 'प्रत्येक साइटचे स्वतःचे स्टोअर',
-          body: "<strong>इन्व्हेंटरी</strong> मध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. <strong>ॲमेझॉन AMD-2</strong> खाली रसायने — <strong>युरिया</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>पॉली</strong>, <strong>PAC</strong>, <strong>हायपो</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong> — आणि pH व TDS किट, V-बेल्ट सारखे कन्झ्युमेबल आहेत, प्रत्येकासोबत <strong>उपलब्ध स्टॉक</strong>, <strong>शेवटचा वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष</strong> वापर. इशारा आयकॉन तपासण्याजोग्या वस्तू दाखवतो.",
-          voice: "इन्व्हेंटरीमध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. AMD-2 त्याची रसायने आणि कन्झ्युमेबल, स्टॉक आणि अपेक्षित विरुद्ध प्रत्यक्ष वापरासह दाखवतो.",
+          body: "साइडबारमधून <strong>इन्व्हेंटरी</strong> उघडा. <strong>इन्व्हेंटरी</strong> मध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. <strong>ॲमेझॉन AMD-2</strong> खाली रसायने — <strong>युरिया</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>पॉली</strong>, <strong>PAC</strong>, <strong>हायपो</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong> — आणि pH व TDS किट, V-बेल्ट सारखे कन्झ्युमेबल आहेत, प्रत्येकासोबत <strong>उपलब्ध स्टॉक</strong>, <strong>शेवटचा वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष</strong> वापर. इशारा आयकॉन तपासण्याजोग्या वस्तू दाखवतो.",
+          voice: "साइडबारमधून इन्व्हेंटरी उघडा. इन्व्हेंटरीमध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. AMD-2 त्याची रसायने आणि कन्झ्युमेबल, स्टॉक आणि अपेक्षित विरुद्ध प्रत्यक्ष वापरासह दाखवतो.",
         },
         {
           label: 'केमिकल लॉग', title: 'प्रत्येक रसायनाची हालचाल',
@@ -872,8 +872,8 @@ const lesson: Lesson = {
         },
         {
           label: 'तिकिटे', title: 'तिकिटे, मोजलेली आणि वर्गीकृत',
-          body: "<strong>तिकिटे</strong> <strong>47 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 40 एस्कलेटेड) आणि <strong>192 बंद</strong> मोजतात, श्रेणीनुसार — प्रोसेस, इलेक्ट्रिकल, लॅब आणि इतर. प्रत्येक तिकिटात त्याचे टॅग (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), तयार झाल्याची वेळ, श्रेणी आणि प्लांट आहे — जसे ॲमेझॉन लखनऊ वर <em>UF मेम्ब्रेन चोक झाले आहे</em>. <strong>क्रिएट न्यू तिकिट</strong> वर उजवीकडे आहे.",
-          voice: "तिकिटे प्रत्येक साइटच्या उघड्या आणि बंद समस्या श्रेणीनुसार मोजतात. प्रत्येक तिकिटात त्याचे टॅग, प्लांट आणि एस्कलेशन लेव्हल आहे.",
+          body: "साइडबारमधून <strong>तिकिटे</strong> उघडा. <strong>तिकिटे</strong> <strong>47 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 40 एस्कलेटेड) आणि <strong>192 बंद</strong> मोजतात, श्रेणीनुसार — प्रोसेस, इलेक्ट्रिकल, लॅब आणि इतर. प्रत्येक तिकिटात त्याचे टॅग (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), तयार झाल्याची वेळ, श्रेणी आणि प्लांट आहे — जसे ॲमेझॉन लखनऊ वर <em>UF मेम्ब्रेन चोक झाले आहे</em>. <strong>क्रिएट न्यू तिकिट</strong> वर उजवीकडे आहे.",
+          voice: "साइडबारमधून तिकिटे उघडा. तिकिटे प्रत्येक साइटच्या उघड्या आणि बंद समस्या श्रेणीनुसार मोजतात. प्रत्येक तिकिटात त्याचे टॅग, प्लांट आणि एस्कलेशन लेव्हल आहे.",
         },
         {
           label: 'तिकिट', title: 'एका तिकिटाची पूर्ण कहाणी',
@@ -882,8 +882,8 @@ const lesson: Lesson = {
         },
         {
           label: 'स्काडाव्ह्यू', title: 'तुमच्या साइट्स, लाइव्ह',
-          body: "<strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> <strong>ॲमेझॉन लखनऊ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> आणि <strong>DED</strong> एका <strong>LIVE</strong> कॅनव्हासवर दाखवतो. वेळ निवडा आणि पुन्हा पाहण्यासाठी <strong>प्ले</strong> दाबा; एखाद्या साइटवर क्लिक करून तिचा प्रोसेस उघडा.",
-          voice: "स्काडाव्ह्यू तुमच्या ॲमेझॉन साइट्स एका लाइव्ह कॅनव्हासवर ठेवतो. AMD-2 वर क्लिक करून त्याचा प्रोसेस उघडा.",
+          body: "साइडबारमधून <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> उघडा. <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> <strong>ॲमेझॉन लखनऊ</strong>, <strong>DEL-5</strong>, <strong>DEL-4</strong>, <strong>AMD-2</strong> आणि <strong>DED</strong> एका <strong>LIVE</strong> कॅनव्हासवर दाखवतो. वेळ निवडा आणि पुन्हा पाहण्यासाठी <strong>प्ले</strong> दाबा; एखाद्या साइटवर क्लिक करून तिचा प्रोसेस उघडा.",
+          voice: "साइडबारमधून स्काडाव्ह्यू उघडा. स्काडाव्ह्यू तुमच्या ॲमेझॉन साइट्स एका लाइव्ह कॅनव्हासवर ठेवतो. AMD-2 वर क्लिक करून त्याचा प्रोसेस उघडा.",
         },
         {
           label: 'प्रोसेस', title: 'AMD-2 चा प्रोसेस, सुरुवातीपासून शेवटपर्यंत',
@@ -892,8 +892,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ॲनालिटिक्स', title: 'AMD-2 ॲनालिटिक्स, आधी पाणी',
-          body: "<strong>ॲमेझॉन AMD-2 ॲनालिटिक्स</strong> <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong> ने उघडते: <strong>कलेक्शन टँक WLC</strong> (लो 0, हाय 1), <strong>टँक लेव्हल्स (%)</strong>, <strong>100 KLD</strong> क्षमतेसमोर <strong>इनलेट फ्लोमीटर</strong>, आणि <strong>36.39 KL</strong> वर <strong>आउटलेट फ्लो मीटर</strong>. विजेटवर होव्हर करा — <strong>डाउनलोड</strong>, <strong>एक्सपँड</strong>, <strong>चार्ट निवडा</strong>, <strong>एडिट</strong> आणि <strong>इन्फो</strong>; <strong>सेव्ह</strong> किंवा <strong>सेव्ह ॲज</strong> व्ह्यू जपतो.",
-          voice: "AMD-2 चे ॲनालिटिक्स पेज पाण्याच्या प्रमाणाने उघडते — कलेक्शन टँक, टँक पातळी, इनलेट आणि आउटलेट मीटर. कोणत्याही विजेटवर होव्हर केल्यास त्याची साधने दिसतात.",
+          body: "साइडबारमध्ये <strong>AMD-2</strong> उघडून <strong>ॲमेझॉन AMD-2 ॲनालिटिक्स</strong> निवडा. <strong>ॲमेझॉन AMD-2 ॲनालिटिक्स</strong> <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong> ने उघडते: <strong>कलेक्शन टँक WLC</strong> (लो 0, हाय 1), <strong>टँक लेव्हल्स (%)</strong>, <strong>100 KLD</strong> क्षमतेसमोर <strong>इनलेट फ्लोमीटर</strong>, आणि <strong>36.39 KL</strong> वर <strong>आउटलेट फ्लो मीटर</strong>. विजेटवर होव्हर करा — <strong>डाउनलोड</strong>, <strong>एक्सपँड</strong>, <strong>चार्ट निवडा</strong>, <strong>एडिट</strong> आणि <strong>इन्फो</strong>; <strong>सेव्ह</strong> किंवा <strong>सेव्ह ॲज</strong> व्ह्यू जपतो.",
+          voice: "साइडबारमध्ये AMD-2 उघडून त्याचे ॲनालिटिक्स निवडा. AMD-2 चे ॲनालिटिक्स पेज पाण्याच्या प्रमाणाने उघडते — कलेक्शन टँक, टँक पातळी, इनलेट आणि आउटलेट मीटर. कोणत्याही विजेटवर होव्हर केल्यास त्याची साधने दिसतात.",
         },
         {
           label: 'टँक', title: 'पाच टँक, एक चार्ट',
@@ -932,8 +932,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कोणते पेज कोणत्या कामासाठी',
-          body: "प्रत्येक ॲमेझॉन साइटच्या झलकेसाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. स्टॉकसाठी <strong>इन्व्हेंटरी</strong> आणि <strong>केमिकल लॉग</strong>. लाइव्ह प्रोसेससाठी <strong>स्काडाव्ह्यू</strong>. टँकनिहाय, मशीननिहाय तपशिलासाठी <strong>ॲमेझॉन AMD-2</strong> <strong>ॲनालिटिक्स</strong>.",
-          voice: "प्रत्येक साइटच्या झलकेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, स्टॉकसाठी इन्व्हेंटरी, लाइव्ह स्काडाव्ह्यू, आणि सखोल तपशिलासाठी AMD-2 ॲनालिटिक्स.",
+          body: "प्रत्येक ॲमेझॉन साइटच्या झलकेसाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. स्टॉकसाठी <strong>इन्व्हेंटरी</strong> आणि <strong>केमिकल लॉग</strong>. लाइव्ह प्रोसेससाठी <strong>स्काडाव्ह्यू</strong>. टँकनिहाय, मशीननिहाय तपशिलासाठी <strong>ॲमेझॉन AMD-2</strong> <strong>ॲनालिटिक्स</strong>. ही सगळी पेजेस साइडबारमधून उघडतात: <strong>डॅशबोर्ड</strong>, <strong>तिकिटे</strong>, <strong>इन्व्हेंटरी</strong> (वस्तू उघडल्यावर <strong>केमिकल लॉग</strong>), <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong>, आणि <strong>AMD-2</strong> → <strong>ॲनालिटिक्स</strong> किंवा <strong>मेंटेनन्स</strong>.",
+          voice: "प्रत्येक साइटच्या झलकेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, स्टॉकसाठी इन्व्हेंटरी, लाइव्ह स्काडाव्ह्यू, आणि सखोल तपशिलासाठी AMD-2 ॲनालिटिक्स. ही सगळी पेजेस साइडबारमधून उघडतात.",
         },
       ],
     },

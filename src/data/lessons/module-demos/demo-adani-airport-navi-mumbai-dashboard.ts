@@ -364,13 +364,13 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'Navigate', title: 'Everything, one menu away',
-          body: "The <strong>menu icon</strong> opens the side navigation: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Insight List</strong>, <strong>Data Input</strong>, <strong>Task List</strong> and <strong>ScadaView – Adani Navi Mumbai</strong>. This tour starts on the dashboard, then visits each of these pages.",
-          voice: "The menu opens every page — the dashboard, inventory, insights, data input, the task list, and ScadaView for Adani Navi Mumbai.",
+          body: "Tap the <strong>menu icon</strong> at the top left to open the <strong>sidebar</strong>: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Insight List</strong>, <strong>Data Input</strong>, <strong>Task List</strong> and <strong>ScadaView – Adani Navi Mumbai</strong>. Every page in this tour opens from here — each step tells you which entry to click.",
+          voice: "Tap the menu icon at the top left to open the sidebar. From there you reach the dashboard, inventory, insight list, data input, task list, and ScadaView for Adani Navi Mumbai.",
         },
         {
           label: 'Controls', title: 'The controls that drive every widget',
-          body: "The dashboard opens on <strong>Detailed Analytics Page – 4.5 MLD</strong>. The <strong>Page</strong> selector, <strong>Granularity</strong> (here <strong>Hours</strong>), the preset <strong>Last 24 Hours</strong> and the <strong>From</strong> / <strong>To</strong> dates drive every widget below. Top right sit <strong>refresh</strong>, <strong>download</strong>, <strong>settings</strong>, <strong>edit layout</strong> and <strong>share</strong>.",
-          voice: "The page selector, granularity and date range drive every widget on the page. Refresh, download, settings and layout sit top right.",
+          body: "<em>Sidebar → <strong>Dashboard</strong>.</em> The dashboard opens on <strong>Detailed Analytics Page – 4.5 MLD</strong>. The <strong>Page</strong> selector, <strong>Granularity</strong> (here <strong>Hours</strong>), the preset <strong>Last 24 Hours</strong> and the <strong>From</strong> / <strong>To</strong> dates drive every widget below. Top right sit <strong>refresh</strong>, <strong>download</strong>, <strong>settings</strong>, <strong>edit layout</strong> and <strong>share</strong>.",
+          voice: "From the sidebar, open Dashboard. The page selector, granularity and date range drive every widget on the page. Refresh, download, settings and layout sit top right.",
         },
         {
           label: 'Summary', title: 'The plant in one row',
@@ -439,33 +439,33 @@ const lesson: Lesson = {
         },
         {
           label: 'Inventory', title: 'Chemicals and consumables',
-          body: "<strong>Inventory</strong> lists each item in the <strong>Adani Navi Mumbai 4500 KLD</strong> store — <strong>Urea</strong>, <strong>DAP</strong>, <strong>Chlorine Balance</strong>, <strong>SMBS</strong>, <strong>Antiscalant</strong>, <strong>HCL</strong>, <strong>Caustic</strong>, <strong>Poly-cationic</strong> and the <strong>DO Kit</strong> — with <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption (Urea <strong>10 Kg</strong> a day). A warning icon flags items that need attention.",
-          voice: "Inventory lists every chemical with its stock, last use, and actual against expected daily consumption. Warning icons flag what needs attention.",
+          body: "<em>Sidebar → <strong>Inventory</strong>.</em> <strong>Inventory</strong> lists each item in the <strong>Adani Navi Mumbai 4500 KLD</strong> store — <strong>Urea</strong>, <strong>DAP</strong>, <strong>Chlorine Balance</strong>, <strong>SMBS</strong>, <strong>Antiscalant</strong>, <strong>HCL</strong>, <strong>Caustic</strong>, <strong>Poly-cationic</strong> and the <strong>DO Kit</strong> — with <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption (Urea <strong>10 Kg</strong> a day). A warning icon flags items that need attention.",
+          voice: "From the sidebar, open Inventory. Inventory lists every chemical with its stock, last use, and actual against expected daily consumption. Warning icons flag what needs attention.",
         },
         {
           label: 'Chemical logs', title: 'Every movement, logged',
-          body: "Opening an item leads to <strong>Chemical Logs</strong>: tabs for <strong>All Asset</strong> and <strong>Adani Navi Mumbai 4.5 MLD</strong>, <strong>Solutions</strong>, <strong>Current Balance</strong>, <strong>Current Month Usage</strong> and <strong>Last Month Usage</strong>, a <strong>Date</strong> range (27 Oct – 27 Nov 2026), and filters for <strong>Remarks</strong> and <strong>Amount</strong>. No entries were recorded in this window.",
-          voice: "Chemical logs show each item's balance and monthly usage, with every entry filterable by date, remark and amount.",
+          body: "<em>Sidebar → <strong>Inventory</strong> → open an item.</em> Opening an item leads to <strong>Chemical Logs</strong>: tabs for <strong>All Asset</strong> and <strong>Adani Navi Mumbai 4.5 MLD</strong>, <strong>Solutions</strong>, <strong>Current Balance</strong>, <strong>Current Month Usage</strong> and <strong>Last Month Usage</strong>, a <strong>Date</strong> range (27 Oct – 27 Nov 2026), and filters for <strong>Remarks</strong> and <strong>Amount</strong>. No entries were recorded in this window.",
+          voice: "From the sidebar, open Inventory, then pick an item. Chemical logs show each item's balance and monthly usage, with every entry filterable by date, remark and amount.",
         },
         {
           label: 'Insights', title: 'Alarms, counted and explained',
-          body: "<strong>Insights</strong> counts <strong>66,770</strong> insights — <strong>59 Open Alarms</strong>, <strong>66,711 Closed Alarms</strong> and <strong>Achievements</strong>. Each says what happened and what to do, like <em>Pressure drop across self cleaning filter-1 is more than 0.7 kg/cm²</em> — <em>Perform backwash</em> — with its priority, asset and type. Filter by workspace, asset, type, priority and time, or <strong>Create Insight</strong>.",
-          voice: "Insights counts open and closed alarms. Each one says what happened and what to do — like a filter pressure drop that calls for a backwash.",
+          body: "<em>Sidebar → <strong>Insight List</strong>.</em> <strong>Insights</strong> counts <strong>66,770</strong> insights — <strong>59 Open Alarms</strong>, <strong>66,711 Closed Alarms</strong> and <strong>Achievements</strong>. Each says what happened and what to do, like <em>Pressure drop across self cleaning filter-1 is more than 0.7 kg/cm²</em> — <em>Perform backwash</em> — with its priority, asset and type. Filter by workspace, asset, type, priority and time, or <strong>Create Insight</strong>.",
+          voice: "From the sidebar, open Insight List. Insights counts open and closed alarms. Each one says what happened and what to do — like a filter pressure drop that calls for a backwash.",
         },
         {
           label: 'Data input', title: 'Manual readings, sensor by sensor',
-          body: "<strong>Data Input</strong> lists each manual sensor — <strong>FRC</strong> and <strong>pH</strong> at the J38 UF feed tank, <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> and <strong>TSS</strong> at the receiving chamber, <strong>SV 30</strong> for each SBR — with its <strong>Ranges</strong>, an <strong>Enter Value</strong> box, <strong>Media</strong>, <strong>Frequency</strong> (once a day or once a month) and <strong>Last Value</strong>. Set the <strong>Entry Date &amp; Time</strong>, or <strong>Upload File</strong> for many at once.",
-          voice: "Data input lists every manual reading with its frequency and last value. Enter values directly, or upload a file.",
+          body: "<em>Sidebar → <strong>Data Input</strong>.</em> <strong>Data Input</strong> lists each manual sensor — <strong>FRC</strong> and <strong>pH</strong> at the J38 UF feed tank, <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> and <strong>TSS</strong> at the receiving chamber, <strong>SV 30</strong> for each SBR — with its <strong>Ranges</strong>, an <strong>Enter Value</strong> box, <strong>Media</strong>, <strong>Frequency</strong> (once a day or once a month) and <strong>Last Value</strong>. Set the <strong>Entry Date &amp; Time</strong>, or <strong>Upload File</strong> for many at once.",
+          voice: "From the sidebar, open Data Input. Data input lists every manual reading with its frequency and last value. Enter values directly, or upload a file.",
         },
         {
           label: 'Tasks', title: "Who does what, and what's pending",
-          body: "<strong>Task List</strong> shows each operator task with its plant, <strong>Priority Level</strong>, assignee, <strong>Task Skills</strong> (Operator, Electrical, Digital Paani Team) and <strong>Completion Status</strong> — like <em>Perform UF feed tank cleaning</em> or <em>Put the filter backwash pump in auto mode</em>. Filter by plant, user, skill and status, or <strong>Add Task</strong>.",
-          voice: "The task list shows every job with its priority, skills and status. Filter it, or add a task.",
+          body: "<em>Sidebar → <strong>Task List</strong>.</em> <strong>Task List</strong> shows each operator task with its plant, <strong>Priority Level</strong>, assignee, <strong>Task Skills</strong> (Operator, Electrical, Digital Paani Team) and <strong>Completion Status</strong> — like <em>Perform UF feed tank cleaning</em> or <em>Put the filter backwash pump in auto mode</em>. Filter by plant, user, skill and status, or <strong>Add Task</strong>.",
+          voice: "From the sidebar, open Task List. The task list shows every job with its priority, skills and status. Filter it, or add a task.",
         },
         {
           label: 'ScadaView', title: 'The whole plant, live',
-          body: "<strong>ScadaView – Adani Navi Mumbai</strong> draws the 4.5 MLD plant as one <strong>LIVE</strong> process diagram, from the screens and SBRs through the filters to UF and RO. Pick a time and press <strong>play</strong> to replay it; use <strong>Group Control</strong>, <strong>Unit Processes</strong> and <strong>Select Page</strong>, and zoom bottom right.",
-          voice: "ScadaView draws the whole plant as a live process diagram. Replay any moment, open unit processes, and zoom in.",
+          body: "<em>Sidebar → <strong>ScadaView – Adani Navi Mumbai</strong>.</em> <strong>ScadaView – Adani Navi Mumbai</strong> draws the 4.5 MLD plant as one <strong>LIVE</strong> process diagram, from the screens and SBRs through the filters to UF and RO. Pick a time and press <strong>play</strong> to replay it; use <strong>Group Control</strong>, <strong>Unit Processes</strong> and <strong>Select Page</strong>, and zoom bottom right.",
+          voice: "From the sidebar, open ScadaView. ScadaView draws the whole plant as a live process diagram. Replay any moment, open unit processes, and zoom in.",
         },
         {
           label: 'Wrap', title: 'Which page for which job',
@@ -482,13 +482,13 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेविगेशन', title: 'सब कुछ, एक मेनू की दूरी पर',
-          body: "<strong>मेनू आइकन</strong> साइड नेविगेशन खोलता है: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>इनसाइट लिस्ट</strong>, <strong>डेटा इनपुट</strong>, <strong>टास्क लिस्ट</strong> और <strong>स्काडाव्यू – अदाणी नवी मुंबई</strong>। यह टूर डैशबोर्ड से शुरू होकर इन सभी पेजों पर जाता है।",
-          voice: "मेनू हर पेज खोलता है — डैशबोर्ड, इन्वेंटरी, इनसाइट्स, डेटा इनपुट, टास्क लिस्ट, और अदाणी नवी मुंबई का स्काडाव्यू।",
+          body: "ऊपर बाईं ओर <strong>मेनू आइकन</strong> दबाकर <strong>साइडबार</strong> खोलें: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>इनसाइट लिस्ट</strong>, <strong>डेटा इनपुट</strong>, <strong>टास्क लिस्ट</strong> और <strong>स्काडाव्यू – अदाणी नवी मुंबई</strong>। इस टूर का हर पेज यहीं से खुलता है — हर स्टेप बताता है कि कौन सी एंट्री चुननी है।",
+          voice: "ऊपर बाईं ओर मेनू आइकन दबाकर साइडबार खोलें। यहीं से डैशबोर्ड, इन्वेंटरी, इनसाइट लिस्ट, डेटा इनपुट, टास्क लिस्ट और अदाणी नवी मुंबई का स्काडाव्यू खुलता है।",
         },
         {
           label: 'कंट्रोल', title: 'हर विजेट को चलाने वाले कंट्रोल',
-          body: "डैशबोर्ड <strong>डिटेल्ड एनालिटिक्स पेज – 4.5 MLD</strong> पर खुलता है। <strong>पेज</strong> सिलेक्टर, <strong>ग्रैन्युलैरिटी</strong> (यहाँ <strong>घंटे</strong>), प्रीसेट <strong>पिछले 24 घंटे</strong> और <strong>से</strong> / <strong>तक</strong> की तारीखें नीचे के हर विजेट को चलाती हैं। ऊपर दाईं ओर <strong>रिफ़्रेश</strong>, <strong>डाउनलोड</strong>, <strong>सेटिंग्स</strong>, <strong>एडिट लेआउट</strong> और <strong>शेयर</strong> हैं।",
-          voice: "पेज सिलेक्टर, ग्रैन्युलैरिटी और तारीख की सीमा पेज के हर विजेट को चलाते हैं। रिफ़्रेश, डाउनलोड, सेटिंग्स और लेआउट ऊपर दाईं ओर हैं।",
+          body: "<em>साइडबार → <strong>डैशबोर्ड</strong>।</em> डैशबोर्ड <strong>डिटेल्ड एनालिटिक्स पेज – 4.5 MLD</strong> पर खुलता है। <strong>पेज</strong> सिलेक्टर, <strong>ग्रैन्युलैरिटी</strong> (यहाँ <strong>घंटे</strong>), प्रीसेट <strong>पिछले 24 घंटे</strong> और <strong>से</strong> / <strong>तक</strong> की तारीखें नीचे के हर विजेट को चलाती हैं। ऊपर दाईं ओर <strong>रिफ़्रेश</strong>, <strong>डाउनलोड</strong>, <strong>सेटिंग्स</strong>, <strong>एडिट लेआउट</strong> और <strong>शेयर</strong> हैं।",
+          voice: "साइडबार से डैशबोर्ड खोलें। पेज सिलेक्टर, ग्रैन्युलैरिटी और तारीख की सीमा पेज के हर विजेट को चलाते हैं। रिफ़्रेश, डाउनलोड, सेटिंग्स और लेआउट ऊपर दाईं ओर हैं।",
         },
         {
           label: 'समरी', title: 'एक पंक्ति में पूरा प्लांट',
@@ -557,33 +557,33 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्वेंटरी', title: 'केमिकल और कंज़्यूमेबल',
-          body: "<strong>इन्वेंटरी</strong> <strong>अदाणी नवी मुंबई 4500 KLD</strong> स्टोर की हर चीज़ दिखाती है — <strong>यूरिया</strong>, <strong>DAP</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>SMBS</strong>, <strong>एंटीस्केलेंट</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong>, <strong>पॉली-कैटायनिक</strong> और <strong>DO किट</strong> — <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक</strong> खपत के साथ (यूरिया <strong>10 Kg</strong> प्रतिदिन)। चेतावनी आइकन ध्यान माँगने वाली चीज़ें दिखाता है।",
-          voice: "इन्वेंटरी हर केमिकल का स्टॉक, पिछला उपयोग, और अपेक्षित के सामने वास्तविक रोज़ की खपत दिखाती है। चेतावनी आइकन बताते हैं किस पर ध्यान देना है।",
+          body: "<em>साइडबार → <strong>इन्वेंटरी</strong>।</em> <strong>इन्वेंटरी</strong> <strong>अदाणी नवी मुंबई 4500 KLD</strong> स्टोर की हर चीज़ दिखाती है — <strong>यूरिया</strong>, <strong>DAP</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>SMBS</strong>, <strong>एंटीस्केलेंट</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong>, <strong>पॉली-कैटायनिक</strong> और <strong>DO किट</strong> — <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक</strong> खपत के साथ (यूरिया <strong>10 Kg</strong> प्रतिदिन)। चेतावनी आइकन ध्यान माँगने वाली चीज़ें दिखाता है।",
+          voice: "साइडबार से इन्वेंटरी खोलें। इन्वेंटरी हर केमिकल का स्टॉक, पिछला उपयोग, और अपेक्षित के सामने वास्तविक रोज़ की खपत दिखाती है। चेतावनी आइकन बताते हैं किस पर ध्यान देना है।",
         },
         {
           label: 'केमिकल लॉग', title: 'हर लेन-देन, दर्ज',
-          body: "किसी आइटम को खोलने पर <strong>केमिकल लॉग्स</strong> आते हैं: <strong>ऑल एसेट</strong> और <strong>अदाणी नवी मुंबई 4.5 MLD</strong> टैब, <strong>सॉल्यूशंस</strong>, <strong>करंट बैलेंस</strong>, <strong>इस महीने का उपयोग</strong> और <strong>पिछले महीने का उपयोग</strong>, एक <strong>तारीख</strong> सीमा (27 अक्टूबर – 27 नवंबर 2026), और <strong>रिमार्क्स</strong> व <strong>अमाउंट</strong> के फ़िल्टर। इस अवधि में कोई एंट्री दर्ज नहीं थी।",
-          voice: "केमिकल लॉग हर आइटम का बैलेंस और मासिक उपयोग दिखाते हैं, और हर एंट्री तारीख, रिमार्क और मात्रा से फ़िल्टर होती है।",
+          body: "<em>साइडबार → <strong>इन्वेंटरी</strong> → कोई आइटम खोलें।</em> किसी आइटम को खोलने पर <strong>केमिकल लॉग्स</strong> आते हैं: <strong>ऑल एसेट</strong> और <strong>अदाणी नवी मुंबई 4.5 MLD</strong> टैब, <strong>सॉल्यूशंस</strong>, <strong>करंट बैलेंस</strong>, <strong>इस महीने का उपयोग</strong> और <strong>पिछले महीने का उपयोग</strong>, एक <strong>तारीख</strong> सीमा (27 अक्टूबर – 27 नवंबर 2026), और <strong>रिमार्क्स</strong> व <strong>अमाउंट</strong> के फ़िल्टर। इस अवधि में कोई एंट्री दर्ज नहीं थी।",
+          voice: "साइडबार से इन्वेंटरी खोलें, फिर कोई आइटम चुनें। केमिकल लॉग हर आइटम का बैलेंस और मासिक उपयोग दिखाते हैं, और हर एंट्री तारीख, रिमार्क और मात्रा से फ़िल्टर होती है।",
         },
         {
           label: 'इनसाइट्स', title: 'अलार्म, गिने हुए और समझाए हुए',
-          body: "<strong>इनसाइट्स</strong> <strong>66,770</strong> इनसाइट गिनता है — <strong>59 ओपन अलार्म</strong>, <strong>66,711 क्लोज़्ड अलार्म</strong> और <strong>अचीवमेंट्स</strong>। हर एक बताता है क्या हुआ और क्या करना है, जैसे <em>सेल्फ़ क्लीनिंग फ़िल्टर-1 पर प्रेशर ड्रॉप 0.7 kg/cm² से ज़्यादा है</em> — <em>बैकवॉश करें</em> — उसकी प्राथमिकता, एसेट और प्रकार के साथ। वर्कस्पेस, एसेट, प्रकार, प्राथमिकता और समय से फ़िल्टर करें, या <strong>क्रिएट इनसाइट</strong>।",
-          voice: "इनसाइट्स खुले और बंद अलार्म गिनता है। हर एक बताता है क्या हुआ और क्या करना है — जैसे फ़िल्टर का प्रेशर ड्रॉप, जिसके लिए बैकवॉश चाहिए।",
+          body: "<em>साइडबार → <strong>इनसाइट लिस्ट</strong>।</em> <strong>इनसाइट्स</strong> <strong>66,770</strong> इनसाइट गिनता है — <strong>59 ओपन अलार्म</strong>, <strong>66,711 क्लोज़्ड अलार्म</strong> और <strong>अचीवमेंट्स</strong>। हर एक बताता है क्या हुआ और क्या करना है, जैसे <em>सेल्फ़ क्लीनिंग फ़िल्टर-1 पर प्रेशर ड्रॉप 0.7 kg/cm² से ज़्यादा है</em> — <em>बैकवॉश करें</em> — उसकी प्राथमिकता, एसेट और प्रकार के साथ। वर्कस्पेस, एसेट, प्रकार, प्राथमिकता और समय से फ़िल्टर करें, या <strong>क्रिएट इनसाइट</strong>।",
+          voice: "साइडबार से इनसाइट लिस्ट खोलें। इनसाइट्स खुले और बंद अलार्म गिनता है। हर एक बताता है क्या हुआ और क्या करना है — जैसे फ़िल्टर का प्रेशर ड्रॉप, जिसके लिए बैकवॉश चाहिए।",
         },
         {
           label: 'डेटा इनपुट', title: 'मैनुअल रीडिंग, सेंसर दर सेंसर',
-          body: "<strong>डेटा इनपुट</strong> हर मैनुअल सेंसर दिखाता है — J38 UF फ़ीड टैंक पर <strong>FRC</strong> और <strong>pH</strong>, रिसीविंग चैंबर पर <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> और <strong>TSS</strong>, हर SBR का <strong>SV 30</strong> — उसकी <strong>रेंज</strong>, <strong>एंटर वैल्यू</strong> बॉक्स, <strong>मीडिया</strong>, <strong>फ़्रीक्वेंसी</strong> (दिन में एक बार या महीने में एक बार) और <strong>पिछले मान</strong> के साथ। <strong>एंट्री की तारीख और समय</strong> चुनें, या कई एक साथ के लिए <strong>अपलोड फ़ाइल</strong>।",
-          voice: "डेटा इनपुट हर मैनुअल रीडिंग को उसकी फ़्रीक्वेंसी और पिछले मान के साथ दिखाता है। मान सीधे डालें, या फ़ाइल अपलोड करें।",
+          body: "<em>साइडबार → <strong>डेटा इनपुट</strong>।</em> <strong>डेटा इनपुट</strong> हर मैनुअल सेंसर दिखाता है — J38 UF फ़ीड टैंक पर <strong>FRC</strong> और <strong>pH</strong>, रिसीविंग चैंबर पर <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> और <strong>TSS</strong>, हर SBR का <strong>SV 30</strong> — उसकी <strong>रेंज</strong>, <strong>एंटर वैल्यू</strong> बॉक्स, <strong>मीडिया</strong>, <strong>फ़्रीक्वेंसी</strong> (दिन में एक बार या महीने में एक बार) और <strong>पिछले मान</strong> के साथ। <strong>एंट्री की तारीख और समय</strong> चुनें, या कई एक साथ के लिए <strong>अपलोड फ़ाइल</strong>।",
+          voice: "साइडबार से डेटा इनपुट खोलें। डेटा इनपुट हर मैनुअल रीडिंग को उसकी फ़्रीक्वेंसी और पिछले मान के साथ दिखाता है। मान सीधे डालें, या फ़ाइल अपलोड करें।",
         },
         {
           label: 'टास्क', title: 'कौन क्या करेगा, और क्या बाकी है',
-          body: "<strong>टास्क लिस्ट</strong> हर ऑपरेटर टास्क को उसके प्लांट, <strong>प्राथमिकता</strong>, असाइनी, <strong>टास्क स्किल्स</strong> (ऑपरेटर, इलेक्ट्रिकल, डिजिटल पानी टीम) और <strong>कंप्लीशन स्टेटस</strong> के साथ दिखाती है — जैसे <em>UF फ़ीड टैंक की सफ़ाई करें</em> या <em>फ़िल्टर बैकवॉश पंप को ऑटो मोड में रखें</em>। प्लांट, यूज़र, स्किल और स्टेटस से फ़िल्टर करें, या <strong>ऐड टास्क</strong>।",
-          voice: "टास्क लिस्ट हर काम को उसकी प्राथमिकता, स्किल और स्टेटस के साथ दिखाती है। फ़िल्टर करें, या नया टास्क जोड़ें।",
+          body: "<em>साइडबार → <strong>टास्क लिस्ट</strong>।</em> <strong>टास्क लिस्ट</strong> हर ऑपरेटर टास्क को उसके प्लांट, <strong>प्राथमिकता</strong>, असाइनी, <strong>टास्क स्किल्स</strong> (ऑपरेटर, इलेक्ट्रिकल, डिजिटल पानी टीम) और <strong>कंप्लीशन स्टेटस</strong> के साथ दिखाती है — जैसे <em>UF फ़ीड टैंक की सफ़ाई करें</em> या <em>फ़िल्टर बैकवॉश पंप को ऑटो मोड में रखें</em>। प्लांट, यूज़र, स्किल और स्टेटस से फ़िल्टर करें, या <strong>ऐड टास्क</strong>।",
+          voice: "साइडबार से टास्क लिस्ट खोलें। टास्क लिस्ट हर काम को उसकी प्राथमिकता, स्किल और स्टेटस के साथ दिखाती है। फ़िल्टर करें, या नया टास्क जोड़ें।",
         },
         {
           label: 'स्काडाव्यू', title: 'पूरा प्लांट, लाइव',
-          body: "<strong>स्काडाव्यू – अदाणी नवी मुंबई</strong> 4.5 MLD प्लांट को एक <strong>लाइव</strong> प्रोसेस डायग्राम के रूप में दिखाता है — स्क्रीन और SBR से फ़िल्टरों तक और फिर UF और RO तक। समय चुनें और दोबारा देखने के लिए <strong>प्ले</strong> दबाएँ; <strong>ग्रुप कंट्रोल</strong>, <strong>यूनिट प्रोसेसेस</strong> और <strong>सिलेक्ट पेज</strong> का उपयोग करें, और नीचे दाईं ओर ज़ूम करें।",
-          voice: "स्काडाव्यू पूरे प्लांट को एक लाइव प्रोसेस डायग्राम में दिखाता है। कोई भी पल दोबारा देखें, यूनिट प्रोसेस खोलें, और ज़ूम करें।",
+          body: "<em>साइडबार → <strong>स्काडाव्यू – अदाणी नवी मुंबई</strong>।</em> <strong>स्काडाव्यू – अदाणी नवी मुंबई</strong> 4.5 MLD प्लांट को एक <strong>लाइव</strong> प्रोसेस डायग्राम के रूप में दिखाता है — स्क्रीन और SBR से फ़िल्टरों तक और फिर UF और RO तक। समय चुनें और दोबारा देखने के लिए <strong>प्ले</strong> दबाएँ; <strong>ग्रुप कंट्रोल</strong>, <strong>यूनिट प्रोसेसेस</strong> और <strong>सिलेक्ट पेज</strong> का उपयोग करें, और नीचे दाईं ओर ज़ूम करें।",
+          voice: "साइडबार से स्काडाव्यू खोलें। स्काडाव्यू पूरे प्लांट को एक लाइव प्रोसेस डायग्राम में दिखाता है। कोई भी पल दोबारा देखें, यूनिट प्रोसेस खोलें, और ज़ूम करें।",
         },
         {
           label: 'सारांश', title: 'कौन सा पेज किस काम के लिए',
@@ -600,13 +600,13 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'வழிசெலுத்தல்', title: 'எல்லாமே ஒரு மெனு தூரத்தில்',
-          body: "<strong>மெனு ஐகான்</strong> பக்க வழிசெலுத்தலைத் திறக்கிறது: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>இன்சைட் லிஸ்ட்</strong>, <strong>டேட்டா இன்புட்</strong>, <strong>டாஸ்க் லிஸ்ட்</strong> மற்றும் <strong>ஸ்காடாவியூ – அதானி நவி மும்பை</strong>. இந்தச் சுற்றுலா டாஷ்போர்டில் தொடங்கி, இந்த ஒவ்வொரு பக்கத்துக்கும் செல்கிறது.",
-          voice: "மெனு ஒவ்வொரு பக்கத்தையும் திறக்கிறது — டாஷ்போர்டு, இன்வென்டரி, இன்சைட்ஸ், டேட்டா இன்புட், டாஸ்க் லிஸ்ட், மற்றும் அதானி நவி மும்பைக்கான ஸ்காடாவியூ.",
+          body: "மேல் இடதுபுறம் உள்ள <strong>மெனு ஐகானைத்</strong> தட்டி <strong>சைட்பாரைத்</strong> திறக்கவும்: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>இன்சைட் லிஸ்ட்</strong>, <strong>டேட்டா இன்புட்</strong>, <strong>டாஸ்க் லிஸ்ட்</strong> மற்றும் <strong>ஸ்காடாவியூ – அதானி நவி மும்பை</strong>. இந்தச் சுற்றுலாவின் ஒவ்வொரு பக்கமும் இங்கிருந்தே திறக்கும் — எதைக் கிளிக் செய்ய வேண்டும் என்று ஒவ்வொரு படியும் சொல்லும்.",
+          voice: "மேல் இடதுபுறம் உள்ள மெனு ஐகானைத் தட்டி சைட்பாரைத் திறக்கவும். அங்கிருந்து டாஷ்போர்டு, இன்வென்டரி, இன்சைட் லிஸ்ட், டேட்டா இன்புட், டாஸ்க் லிஸ்ட், அதானி நவி மும்பைக்கான ஸ்காடாவியூ ஆகியவற்றை அடையலாம்.",
         },
         {
           label: 'கட்டுப்பாடுகள்', title: 'ஒவ்வொரு விட்ஜெட்டையும் இயக்கும் கட்டுப்பாடுகள்',
-          body: "டாஷ்போர்டு <strong>டீடெய்ல்டு அனலிட்டிக்ஸ் பேஜ் – 4.5 MLD</strong>-இல் திறக்கிறது. <strong>பக்கத்</strong> தேர்வு, <strong>கிரானுலாரிட்டி</strong> (இங்கே <strong>மணிநேரம்</strong>), <strong>கடந்த 24 மணிநேரம்</strong> முன்னமைவு, <strong>தொடக்க</strong> / <strong>முடிவு</strong> தேதிகள் கீழே உள்ள ஒவ்வொரு விட்ஜெட்டையும் இயக்குகின்றன. மேல் வலதுபுறம் <strong>ரிஃப்ரெஷ்</strong>, <strong>டவுன்லோட்</strong>, <strong>அமைப்புகள்</strong>, <strong>லேஅவுட் திருத்தம்</strong>, <strong>பகிர்வு</strong>.",
-          voice: "பக்கத் தேர்வு, கிரானுலாரிட்டி, தேதி வரம்பு பக்கத்தின் எல்லா விட்ஜெட்டுகளையும் இயக்குகின்றன. ரிஃப்ரெஷ், டவுன்லோட், அமைப்புகள், லேஅவுட் மேல் வலதுபுறம் உள்ளன.",
+          body: "<em>சைட்பார் → <strong>டாஷ்போர்டு</strong>.</em> டாஷ்போர்டு <strong>டீடெய்ல்டு அனலிட்டிக்ஸ் பேஜ் – 4.5 MLD</strong>-இல் திறக்கிறது. <strong>பக்கத்</strong> தேர்வு, <strong>கிரானுலாரிட்டி</strong> (இங்கே <strong>மணிநேரம்</strong>), <strong>கடந்த 24 மணிநேரம்</strong> முன்னமைவு, <strong>தொடக்க</strong> / <strong>முடிவு</strong> தேதிகள் கீழே உள்ள ஒவ்வொரு விட்ஜெட்டையும் இயக்குகின்றன. மேல் வலதுபுறம் <strong>ரிஃப்ரெஷ்</strong>, <strong>டவுன்லோட்</strong>, <strong>அமைப்புகள்</strong>, <strong>லேஅவுட் திருத்தம்</strong>, <strong>பகிர்வு</strong>.",
+          voice: "சைட்பாரில் டாஷ்போர்டு என்பதைத் திறக்கவும். பக்கத் தேர்வு, கிரானுலாரிட்டி, தேதி வரம்பு பக்கத்தின் எல்லா விட்ஜெட்டுகளையும் இயக்குகின்றன. ரிஃப்ரெஷ், டவுன்லோட், அமைப்புகள், லேஅவுட் மேல் வலதுபுறம் உள்ளன.",
         },
         {
           label: 'சுருக்கம்', title: 'ஒரே வரிசையில் முழு ஆலை',
@@ -675,33 +675,33 @@ const lesson: Lesson = {
         },
         {
           label: 'இன்வென்டரி', title: 'ரசாயனங்களும் நுகர்பொருட்களும்',
-          body: "<strong>இன்வென்டரி</strong> <strong>அதானி நவி மும்பை 4500 KLD</strong> ஸ்டோரின் ஒவ்வொரு பொருளையும் காட்டுகிறது — <strong>யூரியா</strong>, <strong>DAP</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>SMBS</strong>, <strong>ஆன்டிஸ்கேலன்ட்</strong>, <strong>HCL</strong>, <strong>காஸ்டிக்</strong>, <strong>பாலி-கேட்டயானிக்</strong>, <strong>DO கிட்</strong> — <strong>கையிருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்ப்பு</strong>-க்கு எதிராக <strong>உண்மை</strong> நுகர்வுடன் (யூரியா நாளுக்கு <strong>10 Kg</strong>). எச்சரிக்கை ஐகான் கவனம் தேவைப்படுவதைக் காட்டுகிறது.",
-          voice: "இன்வென்டரி ஒவ்வொரு ரசாயனத்தின் கையிருப்பு, கடைசிப் பயன்பாடு, எதிர்பார்ப்புக்கு எதிரான உண்மை தினசரி நுகர்வைக் காட்டுகிறது. எச்சரிக்கை ஐகான்கள் கவனிக்க வேண்டியதைக் குறிக்கின்றன.",
+          body: "<em>சைட்பார் → <strong>இன்வென்டரி</strong>.</em> <strong>இன்வென்டரி</strong> <strong>அதானி நவி மும்பை 4500 KLD</strong> ஸ்டோரின் ஒவ்வொரு பொருளையும் காட்டுகிறது — <strong>யூரியா</strong>, <strong>DAP</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>SMBS</strong>, <strong>ஆன்டிஸ்கேலன்ட்</strong>, <strong>HCL</strong>, <strong>காஸ்டிக்</strong>, <strong>பாலி-கேட்டயானிக்</strong>, <strong>DO கிட்</strong> — <strong>கையிருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்ப்பு</strong>-க்கு எதிராக <strong>உண்மை</strong> நுகர்வுடன் (யூரியா நாளுக்கு <strong>10 Kg</strong>). எச்சரிக்கை ஐகான் கவனம் தேவைப்படுவதைக் காட்டுகிறது.",
+          voice: "சைட்பாரில் இன்வென்டரி என்பதைத் திறக்கவும். இன்வென்டரி ஒவ்வொரு ரசாயனத்தின் கையிருப்பு, கடைசிப் பயன்பாடு, எதிர்பார்ப்புக்கு எதிரான உண்மை தினசரி நுகர்வைக் காட்டுகிறது. எச்சரிக்கை ஐகான்கள் கவனிக்க வேண்டியதைக் குறிக்கின்றன.",
         },
         {
           label: 'ரசாயனப் பதிவுகள்', title: 'ஒவ்வொரு நகர்வும் பதிவில்',
-          body: "ஒரு பொருளைத் திறந்தால் <strong>கெமிக்கல் லாக்ஸ்</strong>: <strong>ஆல் அசெட்</strong>, <strong>அதானி நவி மும்பை 4.5 MLD</strong> தாவல்கள், <strong>சொல்யூஷன்ஸ்</strong>, <strong>தற்போதைய இருப்பு</strong>, <strong>இந்த மாதப் பயன்பாடு</strong>, <strong>கடந்த மாதப் பயன்பாடு</strong>, ஒரு <strong>தேதி</strong> வரம்பு (27 அக் – 27 நவ 2026), <strong>குறிப்புகள்</strong>, <strong>அளவு</strong> வடிகட்டிகள். இந்தக் காலத்தில் எந்தப் பதிவும் இல்லை.",
-          voice: "ரசாயனப் பதிவுகள் ஒவ்வொரு பொருளின் இருப்பையும் மாதப் பயன்பாட்டையும் காட்டுகின்றன; ஒவ்வொரு பதிவையும் தேதி, குறிப்பு, அளவால் வடிகட்டலாம்.",
+          body: "<em>சைட்பார் → <strong>இன்வென்டரி</strong> → ஒரு பொருளைத் திறக்கவும்.</em> ஒரு பொருளைத் திறந்தால் <strong>கெமிக்கல் லாக்ஸ்</strong>: <strong>ஆல் அசெட்</strong>, <strong>அதானி நவி மும்பை 4.5 MLD</strong> தாவல்கள், <strong>சொல்யூஷன்ஸ்</strong>, <strong>தற்போதைய இருப்பு</strong>, <strong>இந்த மாதப் பயன்பாடு</strong>, <strong>கடந்த மாதப் பயன்பாடு</strong>, ஒரு <strong>தேதி</strong> வரம்பு (27 அக் – 27 நவ 2026), <strong>குறிப்புகள்</strong>, <strong>அளவு</strong> வடிகட்டிகள். இந்தக் காலத்தில் எந்தப் பதிவும் இல்லை.",
+          voice: "சைட்பாரில் இன்வென்டரி என்பதைத் திறந்து, ஒரு பொருளைத் தேர்ந்தெடுக்கவும். ரசாயனப் பதிவுகள் ஒவ்வொரு பொருளின் இருப்பையும் மாதப் பயன்பாட்டையும் காட்டுகின்றன; ஒவ்வொரு பதிவையும் தேதி, குறிப்பு, அளவால் வடிகட்டலாம்.",
         },
         {
           label: 'இன்சைட்ஸ்', title: 'அலாரங்கள், எண்ணி விளக்கப்பட்டவை',
-          body: "<strong>இன்சைட்ஸ்</strong> <strong>66,770</strong> இன்சைட்களை எண்ணுகிறது — <strong>59 திறந்த அலாரங்கள்</strong>, <strong>66,711 மூடிய அலாரங்கள்</strong>, <strong>சாதனைகள்</strong>. ஒவ்வொன்றும் என்ன நடந்தது, என்ன செய்ய வேண்டும் என்று சொல்கிறது, உதாரணமாக <em>செல்ஃப் க்ளீனிங் ஃபில்டர்-1-இல் அழுத்த வீழ்ச்சி 0.7 kg/cm²-க்கு மேல்</em> — <em>பேக்வாஷ் செய்யவும்</em> — அதன் முன்னுரிமை, அசெட், வகையுடன். வொர்க்ஸ்பேஸ், அசெட், வகை, முன்னுரிமை, நேரத்தால் வடிகட்டுங்கள், அல்லது <strong>கிரியேட் இன்சைட்</strong>.",
-          voice: "இன்சைட்ஸ் திறந்த, மூடிய அலாரங்களை எண்ணுகிறது. ஒவ்வொன்றும் என்ன நடந்தது, என்ன செய்ய வேண்டும் என்று சொல்கிறது — பேக்வாஷ் தேவைப்படும் ஃபில்டர் அழுத்த வீழ்ச்சி போல.",
+          body: "<em>சைட்பார் → <strong>இன்சைட் லிஸ்ட்</strong>.</em> <strong>இன்சைட்ஸ்</strong> <strong>66,770</strong> இன்சைட்களை எண்ணுகிறது — <strong>59 திறந்த அலாரங்கள்</strong>, <strong>66,711 மூடிய அலாரங்கள்</strong>, <strong>சாதனைகள்</strong>. ஒவ்வொன்றும் என்ன நடந்தது, என்ன செய்ய வேண்டும் என்று சொல்கிறது, உதாரணமாக <em>செல்ஃப் க்ளீனிங் ஃபில்டர்-1-இல் அழுத்த வீழ்ச்சி 0.7 kg/cm²-க்கு மேல்</em> — <em>பேக்வாஷ் செய்யவும்</em> — அதன் முன்னுரிமை, அசெட், வகையுடன். வொர்க்ஸ்பேஸ், அசெட், வகை, முன்னுரிமை, நேரத்தால் வடிகட்டுங்கள், அல்லது <strong>கிரியேட் இன்சைட்</strong>.",
+          voice: "சைட்பாரில் இன்சைட் லிஸ்ட் என்பதைத் திறக்கவும். இன்சைட்ஸ் திறந்த, மூடிய அலாரங்களை எண்ணுகிறது. ஒவ்வொன்றும் என்ன நடந்தது, என்ன செய்ய வேண்டும் என்று சொல்கிறது — பேக்வாஷ் தேவைப்படும் ஃபில்டர் அழுத்த வீழ்ச்சி போல.",
         },
         {
           label: 'டேட்டா இன்புட்', title: 'கைமுறை அளவீடுகள், சென்சார் வாரியாக',
-          body: "<strong>டேட்டா இன்புட்</strong> ஒவ்வொரு கைமுறை சென்சாரையும் காட்டுகிறது — J38 UF ஃபீட் தொட்டியில் <strong>FRC</strong>, <strong>pH</strong>; ரிசீவிங் சேம்பரில் <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong>, <strong>TSS</strong>; ஒவ்வொரு SBR-க்கும் <strong>SV 30</strong> — அதன் <strong>வரம்புகள்</strong>, <strong>மதிப்பை உள்ளிடு</strong> பெட்டி, <strong>மீடியா</strong>, <strong>அதிர்வெண்</strong> (நாளுக்கு ஒருமுறை அல்லது மாதத்துக்கு ஒருமுறை), <strong>கடைசி மதிப்பு</strong>-உடன். <strong>பதிவுத் தேதி, நேரம்</strong> அமைக்கவும், அல்லது பலவற்றுக்கு ஒரே நேரத்தில் <strong>கோப்பைப் பதிவேற்றவும்</strong>.",
-          voice: "டேட்டா இன்புட் ஒவ்வொரு கைமுறை அளவீட்டையும் அதன் அதிர்வெண், கடைசி மதிப்புடன் காட்டுகிறது. மதிப்புகளை நேரடியாக உள்ளிடுங்கள், அல்லது கோப்பைப் பதிவேற்றுங்கள்.",
+          body: "<em>சைட்பார் → <strong>டேட்டா இன்புட்</strong>.</em> <strong>டேட்டா இன்புட்</strong> ஒவ்வொரு கைமுறை சென்சாரையும் காட்டுகிறது — J38 UF ஃபீட் தொட்டியில் <strong>FRC</strong>, <strong>pH</strong>; ரிசீவிங் சேம்பரில் <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong>, <strong>TSS</strong>; ஒவ்வொரு SBR-க்கும் <strong>SV 30</strong> — அதன் <strong>வரம்புகள்</strong>, <strong>மதிப்பை உள்ளிடு</strong> பெட்டி, <strong>மீடியா</strong>, <strong>அதிர்வெண்</strong> (நாளுக்கு ஒருமுறை அல்லது மாதத்துக்கு ஒருமுறை), <strong>கடைசி மதிப்பு</strong>-உடன். <strong>பதிவுத் தேதி, நேரம்</strong> அமைக்கவும், அல்லது பலவற்றுக்கு ஒரே நேரத்தில் <strong>கோப்பைப் பதிவேற்றவும்</strong>.",
+          voice: "சைட்பாரில் டேட்டா இன்புட் என்பதைத் திறக்கவும். டேட்டா இன்புட் ஒவ்வொரு கைமுறை அளவீட்டையும் அதன் அதிர்வெண், கடைசி மதிப்புடன் காட்டுகிறது. மதிப்புகளை நேரடியாக உள்ளிடுங்கள், அல்லது கோப்பைப் பதிவேற்றுங்கள்.",
         },
         {
           label: 'பணிகள்', title: 'யார் என்ன செய்கிறார், எது நிலுவையில்',
-          body: "<strong>டாஸ்க் லிஸ்ட்</strong> ஒவ்வொரு ஆபரேட்டர் பணியையும் அதன் ஆலை, <strong>முன்னுரிமை நிலை</strong>, ஒதுக்கப்பட்டவர், <strong>பணித் திறன்கள்</strong> (ஆபரேட்டர், எலக்ட்ரிக்கல், டிஜிட்டல் பானி குழு), <strong>நிறைவு நிலை</strong>-உடன் காட்டுகிறது — உதாரணமாக <em>UF ஃபீட் தொட்டியைச் சுத்தம் செய்யவும்</em> அல்லது <em>ஃபில்டர் பேக்வாஷ் பம்பை ஆட்டோ மோடில் வைக்கவும்</em>. ஆலை, பயனர், திறன், நிலையால் வடிகட்டுங்கள், அல்லது <strong>ஆட் டாஸ்க்</strong>.",
-          voice: "டாஸ்க் லிஸ்ட் ஒவ்வொரு பணியையும் அதன் முன்னுரிமை, திறன்கள், நிலையுடன் காட்டுகிறது. வடிகட்டுங்கள், அல்லது பணியைச் சேருங்கள்.",
+          body: "<em>சைட்பார் → <strong>டாஸ்க் லிஸ்ட்</strong>.</em> <strong>டாஸ்க் லிஸ்ட்</strong> ஒவ்வொரு ஆபரேட்டர் பணியையும் அதன் ஆலை, <strong>முன்னுரிமை நிலை</strong>, ஒதுக்கப்பட்டவர், <strong>பணித் திறன்கள்</strong> (ஆபரேட்டர், எலக்ட்ரிக்கல், டிஜிட்டல் பானி குழு), <strong>நிறைவு நிலை</strong>-உடன் காட்டுகிறது — உதாரணமாக <em>UF ஃபீட் தொட்டியைச் சுத்தம் செய்யவும்</em> அல்லது <em>ஃபில்டர் பேக்வாஷ் பம்பை ஆட்டோ மோடில் வைக்கவும்</em>. ஆலை, பயனர், திறன், நிலையால் வடிகட்டுங்கள், அல்லது <strong>ஆட் டாஸ்க்</strong>.",
+          voice: "சைட்பாரில் டாஸ்க் லிஸ்ட் என்பதைத் திறக்கவும். டாஸ்க் லிஸ்ட் ஒவ்வொரு பணியையும் அதன் முன்னுரிமை, திறன்கள், நிலையுடன் காட்டுகிறது. வடிகட்டுங்கள், அல்லது பணியைச் சேருங்கள்.",
         },
         {
           label: 'ஸ்காடாவியூ', title: 'முழு ஆலை, நேரலையில்',
-          body: "<strong>ஸ்காடாவியூ – அதானி நவி மும்பை</strong> 4.5 MLD ஆலையை ஒரே <strong>நேரலை</strong> செயல்முறை வரைபடமாக வரைகிறது — ஸ்கிரீன்கள், SBR-கள் முதல் ஃபில்டர்கள் வழியாக UF, RO வரை. ஒரு நேரத்தைத் தேர்ந்து மீண்டும் பார்க்க <strong>ப்ளே</strong> அழுத்துங்கள்; <strong>குரூப் கண்ட்ரோல்</strong>, <strong>யூனிட் புராசஸஸ்</strong>, <strong>செலக்ட் பேஜ்</strong> பயன்படுத்துங்கள், கீழ் வலதுபுறம் பெரிதாக்குங்கள்.",
-          voice: "ஸ்காடாவியூ முழு ஆலையையும் நேரலை செயல்முறை வரைபடமாக வரைகிறது. எந்தத் தருணத்தையும் மீண்டும் பாருங்கள், யூனிட் புராசஸ்களைத் திறந்து, பெரிதாக்குங்கள்.",
+          body: "<em>சைட்பார் → <strong>ஸ்காடாவியூ – அதானி நவி மும்பை</strong>.</em> <strong>ஸ்காடாவியூ – அதானி நவி மும்பை</strong> 4.5 MLD ஆலையை ஒரே <strong>நேரலை</strong> செயல்முறை வரைபடமாக வரைகிறது — ஸ்கிரீன்கள், SBR-கள் முதல் ஃபில்டர்கள் வழியாக UF, RO வரை. ஒரு நேரத்தைத் தேர்ந்து மீண்டும் பார்க்க <strong>ப்ளே</strong> அழுத்துங்கள்; <strong>குரூப் கண்ட்ரோல்</strong>, <strong>யூனிட் புராசஸஸ்</strong>, <strong>செலக்ட் பேஜ்</strong> பயன்படுத்துங்கள், கீழ் வலதுபுறம் பெரிதாக்குங்கள்.",
+          voice: "சைட்பாரில் ஸ்காடாவியூ என்பதைத் திறக்கவும். ஸ்காடாவியூ முழு ஆலையையும் நேரலை செயல்முறை வரைபடமாக வரைகிறது. எந்தத் தருணத்தையும் மீண்டும் பாருங்கள், யூனிட் புராசஸ்களைத் திறந்து, பெரிதாக்குங்கள்.",
         },
         {
           label: 'சுருக்கம்', title: 'எந்தப் பக்கம் எந்த வேலைக்கு',
@@ -718,13 +718,13 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेव्हिगेशन', title: 'सगळे काही, एका मेनूच्या अंतरावर',
-          body: "<strong>मेनू आयकन</strong> साइड नेव्हिगेशन उघडतो: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>इनसाइट लिस्ट</strong>, <strong>डेटा इनपुट</strong>, <strong>टास्क लिस्ट</strong> आणि <strong>स्काडाव्ह्यू – अदानी नवी मुंबई</strong>. ही सफर डॅशबोर्डपासून सुरू होऊन या प्रत्येक पेजवर जाते.",
-          voice: "मेनू प्रत्येक पेज उघडतो — डॅशबोर्ड, इन्व्हेंटरी, इनसाइट्स, डेटा इनपुट, टास्क लिस्ट, आणि अदानी नवी मुंबईचा स्काडाव्ह्यू.",
+          body: "वर डावीकडील <strong>मेनू आयकन</strong> दाबून <strong>साइडबार</strong> उघडा: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>इनसाइट लिस्ट</strong>, <strong>डेटा इनपुट</strong>, <strong>टास्क लिस्ट</strong> आणि <strong>स्काडाव्ह्यू – अदानी नवी मुंबई</strong>. या सफरीतील प्रत्येक पेज इथूनच उघडते — कोणती एंट्री निवडायची ते प्रत्येक स्टेप सांगते.",
+          voice: "वर डावीकडील मेनू आयकन दाबून साइडबार उघडा. इथूनच डॅशबोर्ड, इन्व्हेंटरी, इनसाइट लिस्ट, डेटा इनपुट, टास्क लिस्ट आणि अदानी नवी मुंबईचा स्काडाव्ह्यू उघडतो.",
         },
         {
           label: 'कंट्रोल', title: 'प्रत्येक विजेट चालवणारे कंट्रोल',
-          body: "डॅशबोर्ड <strong>डिटेल्ड ॲनालिटिक्स पेज – 4.5 MLD</strong> वर उघडतो. <strong>पेज</strong> सिलेक्टर, <strong>ग्रॅन्युलॅरिटी</strong> (इथे <strong>तास</strong>), प्रीसेट <strong>मागील 24 तास</strong> आणि <strong>पासून</strong> / <strong>पर्यंत</strong> तारखा खालील प्रत्येक विजेट चालवतात. वर उजवीकडे <strong>रिफ्रेश</strong>, <strong>डाउनलोड</strong>, <strong>सेटिंग्ज</strong>, <strong>एडिट लेआउट</strong> आणि <strong>शेअर</strong> आहेत.",
-          voice: "पेज सिलेक्टर, ग्रॅन्युलॅरिटी आणि तारखेची मर्यादा पेजवरील प्रत्येक विजेट चालवतात. रिफ्रेश, डाउनलोड, सेटिंग्ज आणि लेआउट वर उजवीकडे आहेत.",
+          body: "<em>साइडबार → <strong>डॅशबोर्ड</strong>.</em> डॅशबोर्ड <strong>डिटेल्ड ॲनालिटिक्स पेज – 4.5 MLD</strong> वर उघडतो. <strong>पेज</strong> सिलेक्टर, <strong>ग्रॅन्युलॅरिटी</strong> (इथे <strong>तास</strong>), प्रीसेट <strong>मागील 24 तास</strong> आणि <strong>पासून</strong> / <strong>पर्यंत</strong> तारखा खालील प्रत्येक विजेट चालवतात. वर उजवीकडे <strong>रिफ्रेश</strong>, <strong>डाउनलोड</strong>, <strong>सेटिंग्ज</strong>, <strong>एडिट लेआउट</strong> आणि <strong>शेअर</strong> आहेत.",
+          voice: "साइडबारमधून डॅशबोर्ड उघडा. पेज सिलेक्टर, ग्रॅन्युलॅरिटी आणि तारखेची मर्यादा पेजवरील प्रत्येक विजेट चालवतात. रिफ्रेश, डाउनलोड, सेटिंग्ज आणि लेआउट वर उजवीकडे आहेत.",
         },
         {
           label: 'समरी', title: 'एका ओळीत संपूर्ण प्लांट',
@@ -793,33 +793,33 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्व्हेंटरी', title: 'केमिकल आणि कन्झ्युमेबल',
-          body: "<strong>इन्व्हेंटरी</strong> <strong>अदानी नवी मुंबई 4500 KLD</strong> स्टोअरमधील प्रत्येक वस्तू दाखवते — <strong>युरिया</strong>, <strong>DAP</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>SMBS</strong>, <strong>अँटीस्केलंट</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong>, <strong>पॉली-कॅटायनिक</strong> आणि <strong>DO किट</strong> — <strong>उपलब्ध स्टॉक</strong>, <strong>मागील वापर</strong>, आणि <strong>अपेक्षित</strong> समोर <strong>प्रत्यक्ष</strong> वापरासह (युरिया दिवसाला <strong>10 Kg</strong>). इशारा आयकन लक्ष देण्याच्या वस्तू दाखवतो.",
-          voice: "इन्व्हेंटरी प्रत्येक केमिकलचा स्टॉक, मागील वापर, आणि अपेक्षितसमोर प्रत्यक्ष दैनंदिन वापर दाखवते. इशारा आयकन लक्ष देण्याच्या गोष्टी दाखवतात.",
+          body: "<em>साइडबार → <strong>इन्व्हेंटरी</strong>.</em> <strong>इन्व्हेंटरी</strong> <strong>अदानी नवी मुंबई 4500 KLD</strong> स्टोअरमधील प्रत्येक वस्तू दाखवते — <strong>युरिया</strong>, <strong>DAP</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>SMBS</strong>, <strong>अँटीस्केलंट</strong>, <strong>HCL</strong>, <strong>कॉस्टिक</strong>, <strong>पॉली-कॅटायनिक</strong> आणि <strong>DO किट</strong> — <strong>उपलब्ध स्टॉक</strong>, <strong>मागील वापर</strong>, आणि <strong>अपेक्षित</strong> समोर <strong>प्रत्यक्ष</strong> वापरासह (युरिया दिवसाला <strong>10 Kg</strong>). इशारा आयकन लक्ष देण्याच्या वस्तू दाखवतो.",
+          voice: "साइडबारमधून इन्व्हेंटरी उघडा. इन्व्हेंटरी प्रत्येक केमिकलचा स्टॉक, मागील वापर, आणि अपेक्षितसमोर प्रत्यक्ष दैनंदिन वापर दाखवते. इशारा आयकन लक्ष देण्याच्या गोष्टी दाखवतात.",
         },
         {
           label: 'केमिकल लॉग', title: 'प्रत्येक हालचाल, नोंदवलेली',
-          body: "एखादी वस्तू उघडल्यावर <strong>केमिकल लॉग्स</strong> येतात: <strong>ऑल ॲसेट</strong> आणि <strong>अदानी नवी मुंबई 4.5 MLD</strong> टॅब, <strong>सोल्युशन्स</strong>, <strong>करंट बॅलन्स</strong>, <strong>या महिन्याचा वापर</strong> आणि <strong>मागील महिन्याचा वापर</strong>, एक <strong>तारीख</strong> मर्यादा (27 ऑक्टो – 27 नोव्हें 2026), आणि <strong>रिमार्क्स</strong> व <strong>अमाउंट</strong> फिल्टर. या कालावधीत एकही नोंद नव्हती.",
-          voice: "केमिकल लॉग प्रत्येक वस्तूचे बॅलन्स आणि मासिक वापर दाखवतात, आणि प्रत्येक नोंद तारीख, रिमार्क आणि रकमेनुसार फिल्टर होते.",
+          body: "<em>साइडबार → <strong>इन्व्हेंटरी</strong> → एखादा आयटम उघडा.</em> एखादी वस्तू उघडल्यावर <strong>केमिकल लॉग्स</strong> येतात: <strong>ऑल ॲसेट</strong> आणि <strong>अदानी नवी मुंबई 4.5 MLD</strong> टॅब, <strong>सोल्युशन्स</strong>, <strong>करंट बॅलन्स</strong>, <strong>या महिन्याचा वापर</strong> आणि <strong>मागील महिन्याचा वापर</strong>, एक <strong>तारीख</strong> मर्यादा (27 ऑक्टो – 27 नोव्हें 2026), आणि <strong>रिमार्क्स</strong> व <strong>अमाउंट</strong> फिल्टर. या कालावधीत एकही नोंद नव्हती.",
+          voice: "साइडबारमधून इन्व्हेंटरी उघडा, मग एखादा आयटम निवडा. केमिकल लॉग प्रत्येक वस्तूचे बॅलन्स आणि मासिक वापर दाखवतात, आणि प्रत्येक नोंद तारीख, रिमार्क आणि रकमेनुसार फिल्टर होते.",
         },
         {
           label: 'इनसाइट्स', title: 'अलार्म, मोजलेले आणि समजावलेले',
-          body: "<strong>इनसाइट्स</strong> <strong>66,770</strong> इनसाइट मोजतो — <strong>59 ओपन अलार्म</strong>, <strong>66,711 क्लोज्ड अलार्म</strong> आणि <strong>अचिव्हमेंट्स</strong>. प्रत्येक इनसाइट काय झाले आणि काय करायचे ते सांगतो, जसे <em>सेल्फ क्लीनिंग फिल्टर-1 वरील प्रेशर ड्रॉप 0.7 kg/cm² पेक्षा जास्त आहे</em> — <em>बॅकवॉश करा</em> — त्याच्या प्राधान्य, ॲसेट आणि प्रकारासह. वर्कस्पेस, ॲसेट, प्रकार, प्राधान्य आणि वेळेनुसार फिल्टर करा, किंवा <strong>क्रिएट इनसाइट</strong>.",
-          voice: "इनसाइट्स उघडे आणि बंद अलार्म मोजतो. प्रत्येक काय झाले आणि काय करायचे ते सांगतो — जसे फिल्टरचा प्रेशर ड्रॉप, ज्यासाठी बॅकवॉश हवा.",
+          body: "<em>साइडबार → <strong>इनसाइट लिस्ट</strong>.</em> <strong>इनसाइट्स</strong> <strong>66,770</strong> इनसाइट मोजतो — <strong>59 ओपन अलार्म</strong>, <strong>66,711 क्लोज्ड अलार्म</strong> आणि <strong>अचिव्हमेंट्स</strong>. प्रत्येक इनसाइट काय झाले आणि काय करायचे ते सांगतो, जसे <em>सेल्फ क्लीनिंग फिल्टर-1 वरील प्रेशर ड्रॉप 0.7 kg/cm² पेक्षा जास्त आहे</em> — <em>बॅकवॉश करा</em> — त्याच्या प्राधान्य, ॲसेट आणि प्रकारासह. वर्कस्पेस, ॲसेट, प्रकार, प्राधान्य आणि वेळेनुसार फिल्टर करा, किंवा <strong>क्रिएट इनसाइट</strong>.",
+          voice: "साइडबारमधून इनसाइट लिस्ट उघडा. इनसाइट्स उघडे आणि बंद अलार्म मोजतो. प्रत्येक काय झाले आणि काय करायचे ते सांगतो — जसे फिल्टरचा प्रेशर ड्रॉप, ज्यासाठी बॅकवॉश हवा.",
         },
         {
           label: 'डेटा इनपुट', title: 'मॅन्युअल रीडिंग, सेन्सरनिहाय',
-          body: "<strong>डेटा इनपुट</strong> प्रत्येक मॅन्युअल सेन्सर दाखवतो — J38 UF फीड टाकीवर <strong>FRC</strong> आणि <strong>pH</strong>, रिसीव्हिंग चेंबरवर <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> आणि <strong>TSS</strong>, प्रत्येक SBR चा <strong>SV 30</strong> — त्याच्या <strong>रेंज</strong>, <strong>एंटर व्हॅल्यू</strong> बॉक्स, <strong>मीडिया</strong>, <strong>फ्रिक्वेन्सी</strong> (दिवसातून एकदा किंवा महिन्यातून एकदा) आणि <strong>मागील मूल्या</strong>सह. <strong>नोंदीची तारीख आणि वेळ</strong> निवडा, किंवा अनेकांसाठी एकदम <strong>अपलोड फाइल</strong>.",
-          voice: "डेटा इनपुट प्रत्येक मॅन्युअल रीडिंग त्याच्या फ्रिक्वेन्सी आणि मागील मूल्यासह दाखवतो. मूल्ये थेट भरा, किंवा फाइल अपलोड करा.",
+          body: "<em>साइडबार → <strong>डेटा इनपुट</strong>.</em> <strong>डेटा इनपुट</strong> प्रत्येक मॅन्युअल सेन्सर दाखवतो — J38 UF फीड टाकीवर <strong>FRC</strong> आणि <strong>pH</strong>, रिसीव्हिंग चेंबरवर <strong>COD</strong>, <strong>BOD</strong>, <strong>pH</strong> आणि <strong>TSS</strong>, प्रत्येक SBR चा <strong>SV 30</strong> — त्याच्या <strong>रेंज</strong>, <strong>एंटर व्हॅल्यू</strong> बॉक्स, <strong>मीडिया</strong>, <strong>फ्रिक्वेन्सी</strong> (दिवसातून एकदा किंवा महिन्यातून एकदा) आणि <strong>मागील मूल्या</strong>सह. <strong>नोंदीची तारीख आणि वेळ</strong> निवडा, किंवा अनेकांसाठी एकदम <strong>अपलोड फाइल</strong>.",
+          voice: "साइडबारमधून डेटा इनपुट उघडा. डेटा इनपुट प्रत्येक मॅन्युअल रीडिंग त्याच्या फ्रिक्वेन्सी आणि मागील मूल्यासह दाखवतो. मूल्ये थेट भरा, किंवा फाइल अपलोड करा.",
         },
         {
           label: 'टास्क', title: 'कोण काय करणार, आणि काय बाकी आहे',
-          body: "<strong>टास्क लिस्ट</strong> प्रत्येक ऑपरेटर टास्क त्याच्या प्लांट, <strong>प्राधान्य पातळी</strong>, असाइनी, <strong>टास्क स्किल्स</strong> (ऑपरेटर, इलेक्ट्रिकल, डिजिटल पानी टीम) आणि <strong>पूर्णता स्थिती</strong> सह दाखवते — जसे <em>UF फीड टाकी स्वच्छ करा</em> किंवा <em>फिल्टर बॅकवॉश पंप ऑटो मोडमध्ये ठेवा</em>. प्लांट, यूजर, स्किल आणि स्टेटसनुसार फिल्टर करा, किंवा <strong>ॲड टास्क</strong>.",
-          voice: "टास्क लिस्ट प्रत्येक काम त्याचे प्राधान्य, स्किल आणि स्टेटससह दाखवते. फिल्टर करा, किंवा नवीन टास्क जोडा.",
+          body: "<em>साइडबार → <strong>टास्क लिस्ट</strong>.</em> <strong>टास्क लिस्ट</strong> प्रत्येक ऑपरेटर टास्क त्याच्या प्लांट, <strong>प्राधान्य पातळी</strong>, असाइनी, <strong>टास्क स्किल्स</strong> (ऑपरेटर, इलेक्ट्रिकल, डिजिटल पानी टीम) आणि <strong>पूर्णता स्थिती</strong> सह दाखवते — जसे <em>UF फीड टाकी स्वच्छ करा</em> किंवा <em>फिल्टर बॅकवॉश पंप ऑटो मोडमध्ये ठेवा</em>. प्लांट, यूजर, स्किल आणि स्टेटसनुसार फिल्टर करा, किंवा <strong>ॲड टास्क</strong>.",
+          voice: "साइडबारमधून टास्क लिस्ट उघडा. टास्क लिस्ट प्रत्येक काम त्याचे प्राधान्य, स्किल आणि स्टेटससह दाखवते. फिल्टर करा, किंवा नवीन टास्क जोडा.",
         },
         {
           label: 'स्काडाव्ह्यू', title: 'संपूर्ण प्लांट, लाइव्ह',
-          body: "<strong>स्काडाव्ह्यू – अदानी नवी मुंबई</strong> 4.5 MLD प्लांट एका <strong>लाइव्ह</strong> प्रोसेस डायग्राममध्ये दाखवतो — स्क्रीन आणि SBR पासून फिल्टरमधून UF आणि RO पर्यंत. वेळ निवडा आणि पुन्हा पाहण्यासाठी <strong>प्ले</strong> दाबा; <strong>ग्रुप कंट्रोल</strong>, <strong>युनिट प्रोसेसेस</strong> आणि <strong>सिलेक्ट पेज</strong> वापरा, आणि खाली उजवीकडे झूम करा.",
-          voice: "स्काडाव्ह्यू संपूर्ण प्लांट एका लाइव्ह प्रोसेस डायग्राममध्ये दाखवतो. कोणताही क्षण पुन्हा पाहा, युनिट प्रोसेस उघडा, आणि झूम करा.",
+          body: "<em>साइडबार → <strong>स्काडाव्ह्यू – अदानी नवी मुंबई</strong>.</em> <strong>स्काडाव्ह्यू – अदानी नवी मुंबई</strong> 4.5 MLD प्लांट एका <strong>लाइव्ह</strong> प्रोसेस डायग्राममध्ये दाखवतो — स्क्रीन आणि SBR पासून फिल्टरमधून UF आणि RO पर्यंत. वेळ निवडा आणि पुन्हा पाहण्यासाठी <strong>प्ले</strong> दाबा; <strong>ग्रुप कंट्रोल</strong>, <strong>युनिट प्रोसेसेस</strong> आणि <strong>सिलेक्ट पेज</strong> वापरा, आणि खाली उजवीकडे झूम करा.",
+          voice: "साइडबारमधून स्काडाव्ह्यू उघडा. स्काडाव्ह्यू संपूर्ण प्लांट एका लाइव्ह प्रोसेस डायग्राममध्ये दाखवतो. कोणताही क्षण पुन्हा पाहा, युनिट प्रोसेस उघडा, आणि झूम करा.",
         },
         {
           label: 'सारांश', title: 'कोणते पेज कोणत्या कामासाठी',

@@ -373,8 +373,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'Navigate', title: 'Every site, one menu',
-          body: "The <strong>menu icon</strong> opens the side navigation: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, then one entry per site — Amazon Lucknow, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 and MBOX. Open <strong>Amazon DEL-2</strong> for its <strong>Maintenance</strong> and <strong>Amazon DEL-2 Analytics</strong> pages.",
-          voice: "The menu opens the dashboard, inventory, tickets and ScadaView, then every Amazon site — open D E L 2 for its maintenance and analytics pages.",
+          body: "Everything starts in the <strong>sidebar</strong>. The <strong>menu icon</strong> at the top left opens the side navigation: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, then one entry per site — Amazon Lucknow, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 and MBOX. Open <strong>Amazon DEL-2</strong> for its <strong>Maintenance</strong> and <strong>Amazon DEL-2 Analytics</strong> pages.",
+          voice: "Everything starts in the sidebar, behind the menu icon at the top left. The menu opens the dashboard, inventory, tickets and ScadaView, then every Amazon site — open D E L 2 for its maintenance and analytics pages.",
         },
         {
           label: 'Controls', title: 'The controls that drive every page',
@@ -383,8 +383,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Map', title: 'Every site on a map',
-          body: "The <strong>Dashboard</strong> opens on <strong>Map Widget and Tickets</strong>. Each site is pinned with its reading for the chosen parameter — here <strong>Turbidity</strong>, from <strong>0.6</strong> in green to <strong>15.3</strong> in red. Beside it, <strong>Manual Tickets</strong> lists each issue with its site and type, like <em>Blowers has been out of auto mode for the last hour</em> at Amazon DEL-5.",
-          voice: "The dashboard opens on a map of every site, coloured by turbidity, next to the manual tickets each site has raised.",
+          body: "From the sidebar, open <strong>Dashboard</strong>. The <strong>Dashboard</strong> opens on <strong>Map Widget and Tickets</strong>. Each site is pinned with its reading for the chosen parameter — here <strong>Turbidity</strong>, from <strong>0.6</strong> in green to <strong>15.3</strong> in red. Beside it, <strong>Manual Tickets</strong> lists each issue with its site and type, like <em>Blowers has been out of auto mode for the last hour</em> at Amazon DEL-5.",
+          voice: "From the sidebar, open Dashboard. The dashboard opens on a map of every site, coloured by turbidity, next to the manual tickets each site has raised.",
         },
         {
           label: 'Efficiency', title: 'Efficiency and water, site by site',
@@ -418,13 +418,13 @@ const lesson: Lesson = {
         },
         {
           label: 'Inventory', title: 'One store per site',
-          body: "<strong>Inventory</strong> has a tab for every store and site. On <strong>Amazon DEL-2</strong>, each item shows its <strong>Category</strong>, <strong>Stock Available</strong> (Urea <strong>0.6 Kg</strong>, Poly <strong>55 Kg</strong>), <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected Consumption</strong> — chemicals and consumables like the FRC and DO kits. A red mark flags what needs attention.",
-          voice: "Each site has its own store. Every item shows its stock and actual against expected use, and a red mark flags what needs attention.",
+          body: "From the sidebar, open <strong>Inventory</strong>. <strong>Inventory</strong> has a tab for every store and site. On <strong>Amazon DEL-2</strong>, each item shows its <strong>Category</strong>, <strong>Stock Available</strong> (Urea <strong>0.6 Kg</strong>, Poly <strong>55 Kg</strong>), <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected Consumption</strong> — chemicals and consumables like the FRC and DO kits. A red mark flags what needs attention.",
+          voice: "From the sidebar, open Inventory. Each site has its own store. Every item shows its stock and actual against expected use, and a red mark flags what needs attention.",
         },
         {
           label: 'Tickets', title: 'Tickets, counted and sorted',
-          body: "<strong>Tickets</strong> counts <strong>48 open</strong> (2 critical, 41 overdue, 41 escalated) and <strong>191 closed</strong>, split by category — Process, Electrical, Admin, Lab and more. Each ticket shows its tags (<em>normal</em>, <em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), created time, category and site. <strong>Create New Ticket</strong> sits top right.",
-          voice: "Tickets from every site in one list — counted, split by category, and tagged as they're escalated.",
+          body: "From the sidebar, open <strong>Tickets</strong>. <strong>Tickets</strong> counts <strong>48 open</strong> (2 critical, 41 overdue, 41 escalated) and <strong>191 closed</strong>, split by category — Process, Electrical, Admin, Lab and more. Each ticket shows its tags (<em>normal</em>, <em>automatic</em>, <em>overdue</em>, <em>Escalation Level 2</em>), created time, category and site. <strong>Create New Ticket</strong> sits top right.",
+          voice: "From the sidebar, open Tickets. Tickets from every site in one list — counted, split by category, and tagged as they're escalated.",
         },
         {
           label: 'Ticket', title: 'The full story of a ticket',
@@ -433,8 +433,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ScadaView', title: 'Your sites, live',
-          body: "<strong>ScadaView – Amazon Workspace</strong> puts the sites on one <strong>LIVE</strong> canvas — Amazon Lucknow, DEL-5, DEL-4, AMD-2 and DED. Pick a time and press <strong>play</strong> to replay it, zoom bottom right, and click a site to open its process.",
-          voice: "ScadaView puts your sites on one live canvas. Replay any moment, or click a site to open its process.",
+          body: "From the sidebar, open <strong>ScadaView – Amazon Workspace</strong>. <strong>ScadaView – Amazon Workspace</strong> puts the sites on one <strong>LIVE</strong> canvas — Amazon Lucknow, DEL-5, DEL-4, AMD-2 and DED. Pick a time and press <strong>play</strong> to replay it, zoom bottom right, and click a site to open its process.",
+          voice: "From the sidebar, open ScadaView, Amazon Workspace. ScadaView puts your sites on one live canvas. Replay any moment, or click a site to open its process.",
         },
         {
           label: 'Process', title: 'The process, end to end',
@@ -443,8 +443,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Analytics', title: 'DEL-2, in depth',
-          body: "<strong>Amazon DEL-2 Analytics</strong> opens on the <strong>Daily Report</strong> page (a <strong>Custom Widgets</strong> page sits in the same selector). <strong>Water Quantity and Availability</strong> charts the <strong>Total Inlet Flowmeter</strong> against the <strong>40 KLD</strong> capacity, <strong>Total Outlet Flow</strong> (<strong>0.36 KL</strong>), <strong>Tank Levels</strong> and <strong>Inlet Flow (KL/hr)</strong>, with a custom widget below.",
-          voice: "D E L 2's analytics opens on its daily report — inlet against the forty K L D capacity, outlet flow, tank levels and inlet flow.",
+          body: "From the sidebar, open <strong>Amazon DEL-2</strong> → <strong>Amazon DEL-2 Analytics</strong>. <strong>Amazon DEL-2 Analytics</strong> opens on the <strong>Daily Report</strong> page (a <strong>Custom Widgets</strong> page sits in the same selector). <strong>Water Quantity and Availability</strong> charts the <strong>Total Inlet Flowmeter</strong> against the <strong>40 KLD</strong> capacity, <strong>Total Outlet Flow</strong> (<strong>0.36 KL</strong>), <strong>Tank Levels</strong> and <strong>Inlet Flow (KL/hr)</strong>, with a custom widget below.",
+          voice: "From the sidebar, open Amazon D E L 2, then its analytics page. D E L 2's analytics opens on its daily report — inlet against the forty K L D capacity, outlet flow, tank levels and inlet flow.",
         },
         {
           label: 'Tanks', title: 'Five tanks on one chart',
@@ -483,8 +483,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Wrap', title: 'Which page for which job',
-          body: "<strong>Dashboard</strong> to compare every Amazon site. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> for each store. <strong>ScadaView</strong> for the live process. <strong>Amazon DEL-2 Analytics</strong> for DEL-2, unit by unit.",
-          voice: "Dashboard to compare sites, tickets for what needs attention, inventory for stores, ScadaView live, and analytics for D E L 2 in depth.",
+          body: "<strong>Dashboard</strong> to compare every Amazon site. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> for each store. <strong>ScadaView</strong> for the live process. <strong>Amazon DEL-2 Analytics</strong> for DEL-2, unit by unit. Every page is one click away in the sidebar — open it from the <strong>menu icon</strong> at the top left.",
+          voice: "Dashboard to compare sites, tickets for what needs attention, inventory for stores, ScadaView live, and analytics for D E L 2 in depth. All of them sit in the sidebar.",
         },
       ],
     },
@@ -496,8 +496,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेविगेशन', title: 'हर साइट, एक मेन्यू',
-          body: "<strong>मेन्यू आइकन</strong> साइड नेविगेशन खोलता है: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong>, फिर हर साइट की एक एंट्री — अमेज़न लखनऊ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 और MBOX। <strong>अमेज़न DEL-2</strong> खोलें, उसके <strong>मेंटेनेंस</strong> और <strong>अमेज़न DEL-2 एनालिटिक्स</strong> पेज के लिए।",
-          voice: "मेन्यू डैशबोर्ड, इन्वेंटरी, टिकट और स्काडाव्यू खोलता है, फिर हर अमेज़न साइट — डी ई एल टू खोलें उसके मेंटेनेंस और एनालिटिक्स पेज के लिए।",
+          body: "सब कुछ <strong>साइडबार</strong> से शुरू होता है। ऊपर बाईं ओर का <strong>मेन्यू आइकन</strong> साइड नेविगेशन खोलता है: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong>, फिर हर साइट की एक एंट्री — अमेज़न लखनऊ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 और MBOX। <strong>अमेज़न DEL-2</strong> खोलें, उसके <strong>मेंटेनेंस</strong> और <strong>अमेज़न DEL-2 एनालिटिक्स</strong> पेज के लिए।",
+          voice: "सब कुछ साइडबार से शुरू होता है, ऊपर बाईं ओर के मेन्यू आइकन से। मेन्यू डैशबोर्ड, इन्वेंटरी, टिकट और स्काडाव्यू खोलता है, फिर हर अमेज़न साइट — डी ई एल टू खोलें उसके मेंटेनेंस और एनालिटिक्स पेज के लिए।",
         },
         {
           label: 'कंट्रोल', title: 'हर पेज चलाने वाले कंट्रोल',
@@ -506,8 +506,8 @@ const lesson: Lesson = {
         },
         {
           label: 'मैप', title: 'मैप पर हर साइट',
-          body: "<strong>डैशबोर्ड</strong> <strong>मैप विजेट और टिकट</strong> पर खुलता है। हर साइट चुने गए पैरामीटर की रीडिंग के साथ दिखती है — यहाँ <strong>टर्बिडिटी</strong>, हरे में <strong>0.6</strong> से लाल में <strong>15.3</strong> तक। साथ में <strong>मैनुअल टिकट</strong> हर समस्या को साइट और प्रकार के साथ दिखाते हैं, जैसे अमेज़न DEL-5 पर <em>ब्लोअर पिछले एक घंटे से ऑटो मोड से बाहर हैं</em>।",
-          voice: "डैशबोर्ड हर साइट के मैप पर खुलता है, टर्बिडिटी के रंग में, साथ में हर साइट के मैनुअल टिकट।",
+          body: "साइडबार से <strong>डैशबोर्ड</strong> खोलें। <strong>डैशबोर्ड</strong> <strong>मैप विजेट और टिकट</strong> पर खुलता है। हर साइट चुने गए पैरामीटर की रीडिंग के साथ दिखती है — यहाँ <strong>टर्बिडिटी</strong>, हरे में <strong>0.6</strong> से लाल में <strong>15.3</strong> तक। साथ में <strong>मैनुअल टिकट</strong> हर समस्या को साइट और प्रकार के साथ दिखाते हैं, जैसे अमेज़न DEL-5 पर <em>ब्लोअर पिछले एक घंटे से ऑटो मोड से बाहर हैं</em>।",
+          voice: "साइडबार से डैशबोर्ड खोलें। डैशबोर्ड हर साइट के मैप पर खुलता है, टर्बिडिटी के रंग में, साथ में हर साइट के मैनुअल टिकट।",
         },
         {
           label: 'एफ़िशिएंसी', title: 'साइट दर साइट एफ़िशिएंसी और पानी',
@@ -541,13 +541,13 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्वेंटरी', title: 'हर साइट का अपना स्टोर',
-          body: "<strong>इन्वेंटरी</strong> में हर स्टोर और साइट का टैब है। <strong>अमेज़न DEL-2</strong> पर हर आइटम अपनी <strong>कैटेगरी</strong>, <strong>उपलब्ध स्टॉक</strong> (यूरिया <strong>0.6 Kg</strong>, पॉली <strong>55 Kg</strong>), <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक खपत</strong> दिखाता है — केमिकल और FRC व DO किट जैसे कंज़्यूमेबल। लाल निशान ध्यान देने वाली चीज़ बताता है।",
-          voice: "हर साइट का अपना स्टोर है। हर आइटम स्टॉक और अपेक्षित के सामने वास्तविक खपत दिखाता है, और लाल निशान ध्यान देने वाली चीज़ बताता है।",
+          body: "साइडबार से <strong>इन्वेंटरी</strong> खोलें। <strong>इन्वेंटरी</strong> में हर स्टोर और साइट का टैब है। <strong>अमेज़न DEL-2</strong> पर हर आइटम अपनी <strong>कैटेगरी</strong>, <strong>उपलब्ध स्टॉक</strong> (यूरिया <strong>0.6 Kg</strong>, पॉली <strong>55 Kg</strong>), <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के सामने <strong>वास्तविक खपत</strong> दिखाता है — केमिकल और FRC व DO किट जैसे कंज़्यूमेबल। लाल निशान ध्यान देने वाली चीज़ बताता है।",
+          voice: "साइडबार से इन्वेंटरी खोलें। हर साइट का अपना स्टोर है। हर आइटम स्टॉक और अपेक्षित के सामने वास्तविक खपत दिखाता है, और लाल निशान ध्यान देने वाली चीज़ बताता है।",
         },
         {
           label: 'टिकट', title: 'गिने और छाँटे गए टिकट',
-          body: "<strong>टिकट</strong> <strong>48 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 41 एस्केलेटेड) और <strong>191 बंद</strong> गिनता है, कैटेगरी के हिसाब से — प्रोसेस, इलेक्ट्रिकल, एडमिन, लैब और अन्य। हर टिकट अपने टैग (<em>नॉर्मल</em>, <em>ऑटोमैटिक</em>, <em>ओवरड्यू</em>, <em>एस्केलेशन लेवल 2</em>), समय, कैटेगरी और साइट दिखाता है। <strong>क्रिएट न्यू टिकट</strong> ऊपर दाईं ओर है।",
-          voice: "हर साइट के टिकट एक सूची में — गिने हुए, कैटेगरी में बँटे, और एस्केलेशन के साथ टैग किए हुए।",
+          body: "साइडबार से <strong>टिकट</strong> खोलें। <strong>टिकट</strong> <strong>48 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 41 एस्केलेटेड) और <strong>191 बंद</strong> गिनता है, कैटेगरी के हिसाब से — प्रोसेस, इलेक्ट्रिकल, एडमिन, लैब और अन्य। हर टिकट अपने टैग (<em>नॉर्मल</em>, <em>ऑटोमैटिक</em>, <em>ओवरड्यू</em>, <em>एस्केलेशन लेवल 2</em>), समय, कैटेगरी और साइट दिखाता है। <strong>क्रिएट न्यू टिकट</strong> ऊपर दाईं ओर है।",
+          voice: "साइडबार से टिकट खोलें। हर साइट के टिकट एक सूची में — गिने हुए, कैटेगरी में बँटे, और एस्केलेशन के साथ टैग किए हुए।",
         },
         {
           label: 'टिकट', title: 'एक टिकट की पूरी कहानी',
@@ -556,8 +556,8 @@ const lesson: Lesson = {
         },
         {
           label: 'स्काडाव्यू', title: 'आपकी साइटें, लाइव',
-          body: "<strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> साइटों को एक <strong>लाइव</strong> कैनवास पर रखता है — अमेज़न लखनऊ, DEL-5, DEL-4, AMD-2 और DED। समय चुनें और <strong>प्ले</strong> दबाकर दोबारा देखें, नीचे दाईं ओर ज़ूम करें, और प्रोसेस खोलने के लिए साइट पर क्लिक करें।",
-          voice: "स्काडाव्यू आपकी साइटों को एक लाइव कैनवास पर रखता है। कोई भी पल दोबारा देखें, या प्रोसेस खोलने के लिए साइट पर क्लिक करें।",
+          body: "साइडबार से <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> खोलें। <strong>स्काडाव्यू – अमेज़न वर्कस्पेस</strong> साइटों को एक <strong>लाइव</strong> कैनवास पर रखता है — अमेज़न लखनऊ, DEL-5, DEL-4, AMD-2 और DED। समय चुनें और <strong>प्ले</strong> दबाकर दोबारा देखें, नीचे दाईं ओर ज़ूम करें, और प्रोसेस खोलने के लिए साइट पर क्लिक करें।",
+          voice: "साइडबार से स्काडाव्यू, अमेज़न वर्कस्पेस खोलें। स्काडाव्यू आपकी साइटों को एक लाइव कैनवास पर रखता है। कोई भी पल दोबारा देखें, या प्रोसेस खोलने के लिए साइट पर क्लिक करें।",
         },
         {
           label: 'प्रोसेस', title: 'शुरू से अंत तक प्रोसेस',
@@ -566,8 +566,8 @@ const lesson: Lesson = {
         },
         {
           label: 'एनालिटिक्स', title: 'DEL-2, गहराई से',
-          body: "<strong>अमेज़न DEL-2 एनालिटिक्स</strong> <strong>डेली रिपोर्ट</strong> पेज पर खुलता है (उसी सिलेक्टर में <strong>कस्टम विजेट्स</strong> पेज भी है)। <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> <strong>40 KLD</strong> क्षमता के सामने <strong>टोटल इनलेट फ़्लोमीटर</strong>, <strong>टोटल आउटलेट फ़्लो</strong> (<strong>0.36 KL</strong>), <strong>टैंक लेवल</strong> और <strong>इनलेट फ़्लो (KL/hr)</strong> दिखाता है, नीचे एक कस्टम विजेट के साथ।",
-          voice: "डी ई एल टू का एनालिटिक्स डेली रिपोर्ट पर खुलता है — चालीस के एल डी क्षमता के सामने इनलेट, आउटलेट फ़्लो, टैंक लेवल और इनलेट फ़्लो।",
+          body: "साइडबार से <strong>अमेज़न DEL-2</strong> → <strong>अमेज़न DEL-2 एनालिटिक्स</strong> खोलें। <strong>अमेज़न DEL-2 एनालिटिक्स</strong> <strong>डेली रिपोर्ट</strong> पेज पर खुलता है (उसी सिलेक्टर में <strong>कस्टम विजेट्स</strong> पेज भी है)। <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> <strong>40 KLD</strong> क्षमता के सामने <strong>टोटल इनलेट फ़्लोमीटर</strong>, <strong>टोटल आउटलेट फ़्लो</strong> (<strong>0.36 KL</strong>), <strong>टैंक लेवल</strong> और <strong>इनलेट फ़्लो (KL/hr)</strong> दिखाता है, नीचे एक कस्टम विजेट के साथ।",
+          voice: "साइडबार से अमेज़न डी ई एल टू, फिर उसका एनालिटिक्स पेज खोलें। डी ई एल टू का एनालिटिक्स डेली रिपोर्ट पर खुलता है — चालीस के एल डी क्षमता के सामने इनलेट, आउटलेट फ़्लो, टैंक लेवल और इनलेट फ़्लो।",
         },
         {
           label: 'टैंक', title: 'एक चार्ट पर पाँच टैंक',
@@ -606,8 +606,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कौन सा पेज किस काम के लिए',
-          body: "हर अमेज़न साइट की तुलना के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली चीज़ों के लिए <strong>टिकट</strong>। हर स्टोर के लिए <strong>इन्वेंटरी</strong>। लाइव प्रोसेस के लिए <strong>स्काडाव्यू</strong>। DEL-2 की यूनिट दर यूनिट जानकारी के लिए <strong>अमेज़न DEL-2 एनालिटिक्स</strong>।",
-          voice: "साइटों की तुलना के लिए डैशबोर्ड, ज़रूरी चीज़ों के लिए टिकट, स्टोर के लिए इन्वेंटरी, लाइव स्काडाव्यू, और डी ई एल टू के लिए एनालिटिक्स।",
+          body: "हर अमेज़न साइट की तुलना के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली चीज़ों के लिए <strong>टिकट</strong>। हर स्टोर के लिए <strong>इन्वेंटरी</strong>। लाइव प्रोसेस के लिए <strong>स्काडाव्यू</strong>। DEL-2 की यूनिट दर यूनिट जानकारी के लिए <strong>अमेज़न DEL-2 एनालिटिक्स</strong>। हर पेज साइडबार में एक क्लिक दूर है — ऊपर बाईं ओर <strong>मेन्यू आइकन</strong> से खोलें।",
+          voice: "साइटों की तुलना के लिए डैशबोर्ड, ज़रूरी चीज़ों के लिए टिकट, स्टोर के लिए इन्वेंटरी, लाइव स्काडाव्यू, और डी ई एल टू के लिए एनालिटिक्स। ये सब साइडबार में हैं।",
         },
       ],
     },
@@ -619,8 +619,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'வழிசெலுத்தல்', title: 'ஒவ்வொரு தளமும், ஒரே மெனுவில்',
-          body: "<strong>மெனு ஐகான்</strong> பக்க வழிசெலுத்தலைத் திறக்கிறது: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>, பின்னர் ஒவ்வொரு தளத்துக்கும் ஒரு பதிவு — அமேசான் லக்னோ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2, MBOX. <strong>அமேசான் DEL-2</strong>-ஐத் திறந்தால் அதன் <strong>மெயின்டெனன்ஸ்</strong> மற்றும் <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong> பக்கங்கள்.",
-          voice: "மெனு டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, பின்னர் ஒவ்வொரு அமேசான் தளத்தையும் திறக்கிறது — டி ஈ எல் டூ-வைத் திறந்தால் அதன் மெயின்டெனன்ஸ் மற்றும் அனலிட்டிக்ஸ் பக்கங்கள்.",
+          body: "எல்லாம் <strong>சைட்பார்</strong>-இல் தொடங்குகிறது. மேல் இடதுபுற <strong>மெனு ஐகான்</strong> பக்க வழிசெலுத்தலைத் திறக்கிறது: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong>, பின்னர் ஒவ்வொரு தளத்துக்கும் ஒரு பதிவு — அமேசான் லக்னோ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2, MBOX. <strong>அமேசான் DEL-2</strong>-ஐத் திறந்தால் அதன் <strong>மெயின்டெனன்ஸ்</strong> மற்றும் <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong> பக்கங்கள்.",
+          voice: "எல்லாம் சைட்பாரில் தொடங்குகிறது, மேல் இடதுபுற மெனு ஐகானில். மெனு டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, பின்னர் ஒவ்வொரு அமேசான் தளத்தையும் திறக்கிறது — டி ஈ எல் டூ-வைத் திறந்தால் அதன் மெயின்டெனன்ஸ் மற்றும் அனலிட்டிக்ஸ் பக்கங்கள்.",
         },
         {
           label: 'கட்டுப்பாடுகள்', title: 'ஒவ்வொரு பக்கத்தையும் இயக்கும் கட்டுப்பாடுகள்',
@@ -629,8 +629,8 @@ const lesson: Lesson = {
         },
         {
           label: 'வரைபடம்', title: 'வரைபடத்தில் ஒவ்வொரு தளமும்',
-          body: "<strong>டாஷ்போர்டு</strong> <strong>மேப் விட்ஜெட் அண்ட் டிக்கெட்ஸ்</strong>-இல் திறக்கிறது. ஒவ்வொரு தளமும் தேர்ந்த அளவுருவின் அளவீட்டுடன் குறிக்கப்படுகிறது — இங்கே <strong>டர்பிடிட்டி</strong>, பச்சையில் <strong>0.6</strong> முதல் சிவப்பில் <strong>15.3</strong> வரை. அருகில் <strong>மேனுவல் டிக்கெட்ஸ்</strong> ஒவ்வொரு பிரச்சினையையும் தளம், வகையுடன் காட்டுகிறது, அமேசான் DEL-5-இல் <em>ப்ளோயர்கள் கடந்த ஒரு மணிநேரமாக ஆட்டோ மோடில் இல்லை</em> போல.",
-          voice: "டாஷ்போர்டு ஒவ்வொரு தளத்தின் வரைபடத்தில், டர்பிடிட்டி நிறத்தில் திறக்கிறது, அருகில் ஒவ்வொரு தளமும் எழுப்பிய மேனுவல் டிக்கெட்டுகள்.",
+          body: "சைட்பாரில் <strong>டாஷ்போர்டு</strong> பக்கத்தைத் திறக்கவும். <strong>டாஷ்போர்டு</strong> <strong>மேப் விட்ஜெட் அண்ட் டிக்கெட்ஸ்</strong>-இல் திறக்கிறது. ஒவ்வொரு தளமும் தேர்ந்த அளவுருவின் அளவீட்டுடன் குறிக்கப்படுகிறது — இங்கே <strong>டர்பிடிட்டி</strong>, பச்சையில் <strong>0.6</strong> முதல் சிவப்பில் <strong>15.3</strong> வரை. அருகில் <strong>மேனுவல் டிக்கெட்ஸ்</strong> ஒவ்வொரு பிரச்சினையையும் தளம், வகையுடன் காட்டுகிறது, அமேசான் DEL-5-இல் <em>ப்ளோயர்கள் கடந்த ஒரு மணிநேரமாக ஆட்டோ மோடில் இல்லை</em> போல.",
+          voice: "சைட்பாரில் டாஷ்போர்டு பக்கத்தைத் திறக்கவும். டாஷ்போர்டு ஒவ்வொரு தளத்தின் வரைபடத்தில், டர்பிடிட்டி நிறத்தில் திறக்கிறது, அருகில் ஒவ்வொரு தளமும் எழுப்பிய மேனுவல் டிக்கெட்டுகள்.",
         },
         {
           label: 'திறன்', title: 'தளம் தளமாக திறனும் நீரும்',
@@ -664,13 +664,13 @@ const lesson: Lesson = {
         },
         {
           label: 'இன்வென்டரி', title: 'ஒவ்வொரு தளத்துக்கும் ஒரு ஸ்டோர்',
-          body: "<strong>இன்வென்டரி</strong>-இல் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் ஒரு டேப். <strong>அமேசான் DEL-2</strong>-இல் ஒவ்வொரு பொருளும் அதன் <strong>வகை</strong>, <strong>கையிருப்பு</strong> (யூரியா <strong>0.6 Kg</strong>, பாலி <strong>55 Kg</strong>), <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong> நுகர்வுக்கு எதிராக <strong>உண்மையான</strong> நுகர்வைக் காட்டுகிறது — ரசாயனங்களும் FRC, DO கிட் போன்ற நுகர்பொருட்களும். சிவப்புக் குறி கவனிக்க வேண்டியதைக் காட்டுகிறது.",
-          voice: "ஒவ்வொரு தளத்துக்கும் தனி ஸ்டோர். ஒவ்வொரு பொருளும் கையிருப்பையும் எதிர்பார்த்ததற்கு எதிரான உண்மை நுகர்வையும் காட்டுகிறது; சிவப்புக் குறி கவனிக்க வேண்டியதைக் காட்டுகிறது.",
+          body: "சைட்பாரில் <strong>இன்வென்டரி</strong> பக்கத்தைத் திறக்கவும். <strong>இன்வென்டரி</strong>-இல் ஒவ்வொரு ஸ்டோருக்கும் தளத்துக்கும் ஒரு டேப். <strong>அமேசான் DEL-2</strong>-இல் ஒவ்வொரு பொருளும் அதன் <strong>வகை</strong>, <strong>கையிருப்பு</strong> (யூரியா <strong>0.6 Kg</strong>, பாலி <strong>55 Kg</strong>), <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong> நுகர்வுக்கு எதிராக <strong>உண்மையான</strong> நுகர்வைக் காட்டுகிறது — ரசாயனங்களும் FRC, DO கிட் போன்ற நுகர்பொருட்களும். சிவப்புக் குறி கவனிக்க வேண்டியதைக் காட்டுகிறது.",
+          voice: "சைட்பாரில் இன்வென்டரி பக்கத்தைத் திறக்கவும். ஒவ்வொரு தளத்துக்கும் தனி ஸ்டோர். ஒவ்வொரு பொருளும் கையிருப்பையும் எதிர்பார்த்ததற்கு எதிரான உண்மை நுகர்வையும் காட்டுகிறது; சிவப்புக் குறி கவனிக்க வேண்டியதைக் காட்டுகிறது.",
         },
         {
           label: 'டிக்கெட்டுகள்', title: 'எண்ணப்பட்டு வகைப்படுத்தப்பட்ட டிக்கெட்டுகள்',
-          body: "<strong>டிக்கெட்டுகள்</strong> <strong>48 திறந்தவை</strong> (2 கிரிட்டிகல், 41 ஓவர்டியூ, 41 எஸ்கலேட்டட்), <strong>191 மூடியவை</strong> என எண்ணுகிறது, வகைப்படி — ப்ராசஸ், எலக்ட்ரிக்கல், அட்மின், லேப் மற்றும் பல. ஒவ்வொரு டிக்கெட்டும் அதன் டேக்குகள் (<em>நார்மல்</em>, <em>ஆட்டோமேட்டிக்</em>, <em>ஓவர்டியூ</em>, <em>எஸ்கலேஷன் லெவல் 2</em>), நேரம், வகை, தளத்தைக் காட்டுகிறது. <strong>கிரியேட் நியூ டிக்கெட்</strong> மேல் வலதில்.",
-          voice: "ஒவ்வொரு தளத்தின் டிக்கெட்டுகளும் ஒரே பட்டியலில் — எண்ணப்பட்டு, வகைப்படுத்தப்பட்டு, எஸ்கலேஷனுடன் டேக் செய்யப்பட்டு.",
+          body: "சைட்பாரில் <strong>டிக்கெட்டுகள்</strong> பக்கத்தைத் திறக்கவும். <strong>டிக்கெட்டுகள்</strong> <strong>48 திறந்தவை</strong> (2 கிரிட்டிகல், 41 ஓவர்டியூ, 41 எஸ்கலேட்டட்), <strong>191 மூடியவை</strong> என எண்ணுகிறது, வகைப்படி — ப்ராசஸ், எலக்ட்ரிக்கல், அட்மின், லேப் மற்றும் பல. ஒவ்வொரு டிக்கெட்டும் அதன் டேக்குகள் (<em>நார்மல்</em>, <em>ஆட்டோமேட்டிக்</em>, <em>ஓவர்டியூ</em>, <em>எஸ்கலேஷன் லெவல் 2</em>), நேரம், வகை, தளத்தைக் காட்டுகிறது. <strong>கிரியேட் நியூ டிக்கெட்</strong> மேல் வலதில்.",
+          voice: "சைட்பாரில் டிக்கெட்டுகள் பக்கத்தைத் திறக்கவும். ஒவ்வொரு தளத்தின் டிக்கெட்டுகளும் ஒரே பட்டியலில் — எண்ணப்பட்டு, வகைப்படுத்தப்பட்டு, எஸ்கலேஷனுடன் டேக் செய்யப்பட்டு.",
         },
         {
           label: 'டிக்கெட்', title: 'ஒரு டிக்கெட்டின் முழுக் கதை',
@@ -679,8 +679,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ஸ்காடாவியூ', title: 'உங்கள் தளங்கள், நேரலையில்',
-          body: "<strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong> தளங்களை ஒரே <strong>லைவ்</strong> கேன்வாஸில் வைக்கிறது — அமேசான் லக்னோ, DEL-5, DEL-4, AMD-2, DED. நேரத்தைத் தேர்ந்து <strong>ப்ளே</strong> அழுத்தி மீண்டும் பாருங்கள், கீழ் வலதில் பெரிதாக்குங்கள், ஒரு தளத்தைக் கிளிக் செய்து அதன் செயல்முறையைத் திறங்கள்.",
-          voice: "ஸ்காடாவியூ உங்கள் தளங்களை ஒரே நேரலை கேன்வாஸில் வைக்கிறது. எந்தத் தருணத்தையும் மீண்டும் பாருங்கள், அல்லது ஒரு தளத்தைக் கிளிக் செய்து செயல்முறையைத் திறங்கள்.",
+          body: "சைட்பாரில் <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong> பக்கத்தைத் திறக்கவும். <strong>ஸ்காடாவியூ – அமேசான் வொர்க்ஸ்பேஸ்</strong> தளங்களை ஒரே <strong>லைவ்</strong> கேன்வாஸில் வைக்கிறது — அமேசான் லக்னோ, DEL-5, DEL-4, AMD-2, DED. நேரத்தைத் தேர்ந்து <strong>ப்ளே</strong> அழுத்தி மீண்டும் பாருங்கள், கீழ் வலதில் பெரிதாக்குங்கள், ஒரு தளத்தைக் கிளிக் செய்து அதன் செயல்முறையைத் திறங்கள்.",
+          voice: "சைட்பாரில் ஸ்காடாவியூ, அமேசான் வொர்க்ஸ்பேஸ் பக்கத்தைத் திறக்கவும். ஸ்காடாவியூ உங்கள் தளங்களை ஒரே நேரலை கேன்வாஸில் வைக்கிறது. எந்தத் தருணத்தையும் மீண்டும் பாருங்கள், அல்லது ஒரு தளத்தைக் கிளிக் செய்து செயல்முறையைத் திறங்கள்.",
         },
         {
           label: 'செயல்முறை', title: 'தொடக்கம் முதல் முடிவு வரை செயல்முறை',
@@ -689,8 +689,8 @@ const lesson: Lesson = {
         },
         {
           label: 'அனலிட்டிக்ஸ்', title: 'DEL-2, ஆழமாக',
-          body: "<strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong> <strong>டெய்லி ரிப்போர்ட்</strong> பக்கத்தில் திறக்கிறது (அதே தேர்வியில் <strong>கஸ்டம் விட்ஜெட்ஸ்</strong> பக்கமும் உண்டு). <strong>வாட்டர் குவான்டிட்டி அண்ட் அவெய்லபிலிட்டி</strong> <strong>40 KLD</strong> திறனுக்கு எதிராக <strong>டோட்டல் இன்லெட் ஃப்ளோமீட்டர்</strong>, <strong>டோட்டல் அவுட்லெட் ஃப்ளோ</strong> (<strong>0.36 KL</strong>), <strong>டேங்க் லெவல்ஸ்</strong>, <strong>இன்லெட் ஃப்ளோ (KL/hr)</strong> காட்டுகிறது, கீழே ஒரு கஸ்டம் விட்ஜெட்.",
-          voice: "டி ஈ எல் டூ-வின் அனலிட்டிக்ஸ் டெய்லி ரிப்போர்ட்டில் திறக்கிறது — நாற்பது கே எல் டி திறனுக்கு எதிரான இன்லெட், அவுட்லெட் ஓட்டம், தொட்டி நிலைகள், இன்லெட் ஓட்டம்.",
+          body: "சைட்பாரில் <strong>அமேசான் DEL-2</strong> → <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong> பக்கத்தைத் திறக்கவும். <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong> <strong>டெய்லி ரிப்போர்ட்</strong> பக்கத்தில் திறக்கிறது (அதே தேர்வியில் <strong>கஸ்டம் விட்ஜெட்ஸ்</strong> பக்கமும் உண்டு). <strong>வாட்டர் குவான்டிட்டி அண்ட் அவெய்லபிலிட்டி</strong> <strong>40 KLD</strong> திறனுக்கு எதிராக <strong>டோட்டல் இன்லெட் ஃப்ளோமீட்டர்</strong>, <strong>டோட்டல் அவுட்லெட் ஃப்ளோ</strong> (<strong>0.36 KL</strong>), <strong>டேங்க் லெவல்ஸ்</strong>, <strong>இன்லெட் ஃப்ளோ (KL/hr)</strong> காட்டுகிறது, கீழே ஒரு கஸ்டம் விட்ஜெட்.",
+          voice: "சைட்பாரில் அமேசான் டி ஈ எல் டூ, பின்னர் அதன் அனலிட்டிக்ஸ் பக்கத்தைத் திறக்கவும். டி ஈ எல் டூ-வின் அனலிட்டிக்ஸ் டெய்லி ரிப்போர்ட்டில் திறக்கிறது — நாற்பது கே எல் டி திறனுக்கு எதிரான இன்லெட், அவுட்லெட் ஓட்டம், தொட்டி நிலைகள், இன்லெட் ஓட்டம்.",
         },
         {
           label: 'தொட்டிகள்', title: 'ஒரே விளக்கப்படத்தில் ஐந்து தொட்டிகள்',
@@ -729,8 +729,8 @@ const lesson: Lesson = {
         },
         {
           label: 'சுருக்கம்', title: 'எந்த வேலைக்கு எந்தப் பக்கம்',
-          body: "ஒவ்வொரு அமேசான் தளத்தையும் ஒப்பிட <strong>டாஷ்போர்டு</strong>. கவனிக்க வேண்டியவற்றுக்கு <strong>டிக்கெட்டுகள்</strong>. ஒவ்வொரு ஸ்டோருக்கும் <strong>இன்வென்டரி</strong>. நேரலை செயல்முறைக்கு <strong>ஸ்காடாவியூ</strong>. DEL-2-ஐ யூனிட் யூனிட்டாகப் பார்க்க <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong>.",
-          voice: "தளங்களை ஒப்பிட டாஷ்போர்டு, கவனிக்க வேண்டியவற்றுக்கு டிக்கெட்டுகள், ஸ்டோர்களுக்கு இன்வென்டரி, நேரலை ஸ்காடாவியூ, டி ஈ எல் டூ-வை ஆழமாகப் பார்க்க அனலிட்டிக்ஸ்.",
+          body: "ஒவ்வொரு அமேசான் தளத்தையும் ஒப்பிட <strong>டாஷ்போர்டு</strong>. கவனிக்க வேண்டியவற்றுக்கு <strong>டிக்கெட்டுகள்</strong>. ஒவ்வொரு ஸ்டோருக்கும் <strong>இன்வென்டரி</strong>. நேரலை செயல்முறைக்கு <strong>ஸ்காடாவியூ</strong>. DEL-2-ஐ யூனிட் யூனிட்டாகப் பார்க்க <strong>அமேசான் DEL-2 அனலிட்டிக்ஸ்</strong>. ஒவ்வொரு பக்கமும் சைட்பாரில் ஒரு கிளிக் தூரத்தில் — மேல் இடதுபுற <strong>மெனு ஐகான்</strong> மூலம் திறக்கவும்.",
+          voice: "தளங்களை ஒப்பிட டாஷ்போர்டு, கவனிக்க வேண்டியவற்றுக்கு டிக்கெட்டுகள், ஸ்டோர்களுக்கு இன்வென்டரி, நேரலை ஸ்காடாவியூ, டி ஈ எல் டூ-வை ஆழமாகப் பார்க்க அனலிட்டிக்ஸ். இவை அனைத்தும் சைட்பாரில் உள்ளன.",
         },
       ],
     },
@@ -742,8 +742,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेव्हिगेशन', title: 'प्रत्येक साइट, एका मेन्यूत',
-          body: "<strong>मेन्यू आयकॉन</strong> साइड नेव्हिगेशन उघडतो: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong>, मग प्रत्येक साइटची एक नोंद — ॲमेझॉन लखनौ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 आणि MBOX. <strong>ॲमेझॉन DEL-2</strong> उघडा, त्याच्या <strong>मेंटेनन्स</strong> आणि <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong> पेजसाठी.",
-          voice: "मेन्यू डॅशबोर्ड, इन्व्हेंटरी, तिकिटे आणि स्काडाव्ह्यू उघडतो, मग प्रत्येक ॲमेझॉन साइट — डी ई एल टू उघडा त्याच्या मेंटेनन्स आणि ॲनालिटिक्स पेजसाठी.",
+          body: "सगळे काही <strong>साइडबार</strong>मधून सुरू होते. वर डावीकडील <strong>मेन्यू आयकॉन</strong> साइड नेव्हिगेशन उघडतो: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong>, मग प्रत्येक साइटची एक नोंद — ॲमेझॉन लखनौ, DED, DEL-5, <strong>DEL-2</strong>, DEL-4, ISK 3, AMD-2 आणि MBOX. <strong>ॲमेझॉन DEL-2</strong> उघडा, त्याच्या <strong>मेंटेनन्स</strong> आणि <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong> पेजसाठी.",
+          voice: "सगळे काही साइडबारमधून सुरू होते, वर डावीकडील मेन्यू आयकॉनमधून. मेन्यू डॅशबोर्ड, इन्व्हेंटरी, तिकिटे आणि स्काडाव्ह्यू उघडतो, मग प्रत्येक ॲमेझॉन साइट — डी ई एल टू उघडा त्याच्या मेंटेनन्स आणि ॲनालिटिक्स पेजसाठी.",
         },
         {
           label: 'नियंत्रणे', title: 'प्रत्येक पेज चालवणारी नियंत्रणे',
@@ -752,8 +752,8 @@ const lesson: Lesson = {
         },
         {
           label: 'नकाशा', title: 'नकाशावर प्रत्येक साइट',
-          body: "<strong>डॅशबोर्ड</strong> <strong>मॅप विजेट अँड तिकिट्स</strong> वर उघडतो. प्रत्येक साइट निवडलेल्या पॅरामीटरच्या रीडिंगसह दिसते — इथे <strong>टर्बिडिटी</strong>, हिरव्यात <strong>0.6</strong> पासून लालमध्ये <strong>15.3</strong> पर्यंत. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या साइट आणि प्रकारासह दाखवतात, जसे ॲमेझॉन DEL-5 वर <em>ब्लोअर मागील तासापासून ऑटो मोडबाहेर आहेत</em>.",
-          voice: "डॅशबोर्ड प्रत्येक साइटच्या नकाशावर, टर्बिडिटीच्या रंगात उघडतो, शेजारी प्रत्येक साइटची मॅन्युअल तिकिटे.",
+          body: "साइडबारमधून <strong>डॅशबोर्ड</strong> उघडा. <strong>डॅशबोर्ड</strong> <strong>मॅप विजेट अँड तिकिट्स</strong> वर उघडतो. प्रत्येक साइट निवडलेल्या पॅरामीटरच्या रीडिंगसह दिसते — इथे <strong>टर्बिडिटी</strong>, हिरव्यात <strong>0.6</strong> पासून लालमध्ये <strong>15.3</strong> पर्यंत. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या साइट आणि प्रकारासह दाखवतात, जसे ॲमेझॉन DEL-5 वर <em>ब्लोअर मागील तासापासून ऑटो मोडबाहेर आहेत</em>.",
+          voice: "साइडबारमधून डॅशबोर्ड उघडा. डॅशबोर्ड प्रत्येक साइटच्या नकाशावर, टर्बिडिटीच्या रंगात उघडतो, शेजारी प्रत्येक साइटची मॅन्युअल तिकिटे.",
         },
         {
           label: 'कार्यक्षमता', title: 'साइटनिहाय कार्यक्षमता आणि पाणी',
@@ -787,13 +787,13 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्व्हेंटरी', title: 'प्रत्येक साइटचे स्वतःचे स्टोअर',
-          body: "<strong>इन्व्हेंटरी</strong> मध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. <strong>ॲमेझॉन DEL-2</strong> वर प्रत्येक वस्तू तिची <strong>कॅटेगरी</strong>, <strong>उपलब्ध साठा</strong> (युरिया <strong>0.6 Kg</strong>, पॉली <strong>55 Kg</strong>), <strong>मागील वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष वापर</strong> दाखवते — रसायने आणि FRC व DO किटसारख्या कन्झ्युमेबल्स. लाल खूण लक्ष देण्याची गोष्ट दाखवते.",
-          voice: "प्रत्येक साइटचे स्वतःचे स्टोअर आहे. प्रत्येक वस्तू साठा आणि अपेक्षित विरुद्ध प्रत्यक्ष वापर दाखवते, आणि लाल खूण लक्ष देण्याची गोष्ट दाखवते.",
+          body: "साइडबारमधून <strong>इन्व्हेंटरी</strong> उघडा. <strong>इन्व्हेंटरी</strong> मध्ये प्रत्येक स्टोअर आणि साइटचा टॅब आहे. <strong>ॲमेझॉन DEL-2</strong> वर प्रत्येक वस्तू तिची <strong>कॅटेगरी</strong>, <strong>उपलब्ध साठा</strong> (युरिया <strong>0.6 Kg</strong>, पॉली <strong>55 Kg</strong>), <strong>मागील वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष वापर</strong> दाखवते — रसायने आणि FRC व DO किटसारख्या कन्झ्युमेबल्स. लाल खूण लक्ष देण्याची गोष्ट दाखवते.",
+          voice: "साइडबारमधून इन्व्हेंटरी उघडा. प्रत्येक साइटचे स्वतःचे स्टोअर आहे. प्रत्येक वस्तू साठा आणि अपेक्षित विरुद्ध प्रत्यक्ष वापर दाखवते, आणि लाल खूण लक्ष देण्याची गोष्ट दाखवते.",
         },
         {
           label: 'तिकिटे', title: 'मोजलेली आणि वर्गीकृत तिकिटे',
-          body: "<strong>तिकिटे</strong> <strong>48 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 41 एस्केलेटेड) आणि <strong>191 बंद</strong> मोजते, कॅटेगरीनुसार — प्रोसेस, इलेक्ट्रिकल, ॲडमिन, लॅब आणि इतर. प्रत्येक तिकीट त्याचे टॅग (<em>नॉर्मल</em>, <em>ऑटोमॅटिक</em>, <em>ओव्हरड्यू</em>, <em>एस्केलेशन लेव्हल 2</em>), वेळ, कॅटेगरी आणि साइट दाखवते. <strong>क्रिएट न्यू तिकीट</strong> वर उजवीकडे आहे.",
-          voice: "प्रत्येक साइटची तिकिटे एका यादीत — मोजलेली, कॅटेगरीत विभागलेली, आणि एस्केलेशनसह टॅग केलेली.",
+          body: "साइडबारमधून <strong>तिकिटे</strong> उघडा. <strong>तिकिटे</strong> <strong>48 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 41 एस्केलेटेड) आणि <strong>191 बंद</strong> मोजते, कॅटेगरीनुसार — प्रोसेस, इलेक्ट्रिकल, ॲडमिन, लॅब आणि इतर. प्रत्येक तिकीट त्याचे टॅग (<em>नॉर्मल</em>, <em>ऑटोमॅटिक</em>, <em>ओव्हरड्यू</em>, <em>एस्केलेशन लेव्हल 2</em>), वेळ, कॅटेगरी आणि साइट दाखवते. <strong>क्रिएट न्यू तिकीट</strong> वर उजवीकडे आहे.",
+          voice: "साइडबारमधून तिकिटे उघडा. प्रत्येक साइटची तिकिटे एका यादीत — मोजलेली, कॅटेगरीत विभागलेली, आणि एस्केलेशनसह टॅग केलेली.",
         },
         {
           label: 'तिकीट', title: 'एका तिकिटाची पूर्ण कहाणी',
@@ -802,8 +802,8 @@ const lesson: Lesson = {
         },
         {
           label: 'स्काडाव्ह्यू', title: 'तुमच्या साइट्स, लाइव्ह',
-          body: "<strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> साइट्स एका <strong>लाइव्ह</strong> कॅनव्हासवर ठेवतो — ॲमेझॉन लखनौ, DEL-5, DEL-4, AMD-2 आणि DED. वेळ निवडा आणि <strong>प्ले</strong> दाबून पुन्हा पाहा, खाली उजवीकडे झूम करा, आणि प्रोसेस उघडण्यासाठी साइटवर क्लिक करा.",
-          voice: "स्काडाव्ह्यू तुमच्या साइट्स एका लाइव्ह कॅनव्हासवर ठेवतो. कोणताही क्षण पुन्हा पाहा, किंवा प्रोसेस उघडण्यासाठी साइटवर क्लिक करा.",
+          body: "साइडबारमधून <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> उघडा. <strong>स्काडाव्ह्यू – ॲमेझॉन वर्कस्पेस</strong> साइट्स एका <strong>लाइव्ह</strong> कॅनव्हासवर ठेवतो — ॲमेझॉन लखनौ, DEL-5, DEL-4, AMD-2 आणि DED. वेळ निवडा आणि <strong>प्ले</strong> दाबून पुन्हा पाहा, खाली उजवीकडे झूम करा, आणि प्रोसेस उघडण्यासाठी साइटवर क्लिक करा.",
+          voice: "साइडबारमधून स्काडाव्ह्यू, ॲमेझॉन वर्कस्पेस उघडा. स्काडाव्ह्यू तुमच्या साइट्स एका लाइव्ह कॅनव्हासवर ठेवतो. कोणताही क्षण पुन्हा पाहा, किंवा प्रोसेस उघडण्यासाठी साइटवर क्लिक करा.",
         },
         {
           label: 'प्रोसेस', title: 'सुरुवातीपासून शेवटपर्यंत प्रोसेस',
@@ -812,8 +812,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ॲनालिटिक्स', title: 'DEL-2, सखोल',
-          body: "<strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong> <strong>डेली रिपोर्ट</strong> पेजवर उघडते (त्याच सिलेक्टरमध्ये <strong>कस्टम विजेट्स</strong> पेजही आहे). <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong> <strong>40 KLD</strong> क्षमतेसमोर <strong>टोटल इनलेट फ्लोमीटर</strong>, <strong>टोटल आउटलेट फ्लो</strong> (<strong>0.36 KL</strong>), <strong>टँक लेव्हल्स</strong> आणि <strong>इनलेट फ्लो (KL/hr)</strong> दाखवते, खाली एक कस्टम विजेट.",
-          voice: "डी ई एल टू चे ॲनालिटिक्स डेली रिपोर्टवर उघडते — चाळीस के एल डी क्षमतेसमोर इनलेट, आउटलेट फ्लो, टाकी पातळी आणि इनलेट फ्लो.",
+          body: "साइडबारमधून <strong>ॲमेझॉन DEL-2</strong> → <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong> उघडा. <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong> <strong>डेली रिपोर्ट</strong> पेजवर उघडते (त्याच सिलेक्टरमध्ये <strong>कस्टम विजेट्स</strong> पेजही आहे). <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong> <strong>40 KLD</strong> क्षमतेसमोर <strong>टोटल इनलेट फ्लोमीटर</strong>, <strong>टोटल आउटलेट फ्लो</strong> (<strong>0.36 KL</strong>), <strong>टँक लेव्हल्स</strong> आणि <strong>इनलेट फ्लो (KL/hr)</strong> दाखवते, खाली एक कस्टम विजेट.",
+          voice: "साइडबारमधून ॲमेझॉन डी ई एल टू, मग त्याचे ॲनालिटिक्स पेज उघडा. डी ई एल टू चे ॲनालिटिक्स डेली रिपोर्टवर उघडते — चाळीस के एल डी क्षमतेसमोर इनलेट, आउटलेट फ्लो, टाकी पातळी आणि इनलेट फ्लो.",
         },
         {
           label: 'टाक्या', title: 'एका चार्टवर पाच टाक्या',
@@ -852,8 +852,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कोणते पेज कोणत्या कामासाठी',
-          body: "प्रत्येक ॲमेझॉन साइटची तुलना करण्यासाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. प्रत्येक स्टोअरसाठी <strong>इन्व्हेंटरी</strong>. लाइव्ह प्रोसेससाठी <strong>स्काडाव्ह्यू</strong>. DEL-2 युनिटनिहाय पाहण्यासाठी <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong>.",
-          voice: "साइट्सच्या तुलनेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, स्टोअरसाठी इन्व्हेंटरी, लाइव्ह स्काडाव्ह्यू, आणि डी ई एल टू सखोल पाहण्यासाठी ॲनालिटिक्स.",
+          body: "प्रत्येक ॲमेझॉन साइटची तुलना करण्यासाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. प्रत्येक स्टोअरसाठी <strong>इन्व्हेंटरी</strong>. लाइव्ह प्रोसेससाठी <strong>स्काडाव्ह्यू</strong>. DEL-2 युनिटनिहाय पाहण्यासाठी <strong>ॲमेझॉन DEL-2 ॲनालिटिक्स</strong>. प्रत्येक पेज साइडबारमध्ये एका क्लिकवर आहे — वर डावीकडील <strong>मेन्यू आयकॉन</strong>ने उघडा.",
+          voice: "साइट्सच्या तुलनेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, स्टोअरसाठी इन्व्हेंटरी, लाइव्ह स्काडाव्ह्यू, आणि डी ई एल टू सखोल पाहण्यासाठी ॲनालिटिक्स. हे सर्व साइडबारमध्ये आहेत.",
         },
       ],
     },

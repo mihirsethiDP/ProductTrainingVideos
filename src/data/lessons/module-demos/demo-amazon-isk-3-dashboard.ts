@@ -343,8 +343,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'Navigate', title: 'Everything, one menu away',
-          body: "The <strong>menu icon</strong> opens the side navigation: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, then one entry per site — Lucknow, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 and MBOX. Expand <strong>Amazon ISK 3</strong> for its <strong>Maintenance</strong> and <strong>Amazon ISK 3 Analytics</strong> pages.",
-          voice: "The menu opens every page — the dashboard, inventory, tickets, ScadaView, and each Amazon site. Expand I S K 3 for its maintenance and analytics pages.",
+          body: "Tap the <strong>menu icon</strong> at the top left to open the <strong>sidebar</strong>: <strong>Dashboard</strong>, <strong>Inventory</strong>, <strong>Tickets</strong>, <strong>ScadaView – Amazon Workspace</strong>, then one entry per site — Lucknow, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 and MBOX. Expand <strong>Amazon ISK 3</strong> for its <strong>Maintenance</strong> and <strong>Amazon ISK 3 Analytics</strong> pages.",
+          voice: "Tap the menu icon at the top left to open the sidebar: dashboard, inventory, tickets, ScadaView, and each Amazon site. Expand I S K 3 for its maintenance and analytics pages.",
         },
         {
           label: 'Controls', title: 'The controls that drive every page',
@@ -353,8 +353,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Map', title: 'Every site on one map',
-          body: "<strong>Map Widget and Tickets</strong> pins each Amazon site with its reading — the dropdown is set to <strong>Turbidity</strong>, so the pins read <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> and <strong>0.6</strong>. Beside it, <strong>Manual Tickets</strong> lists each issue with its plant and type, like <em>EQT tank level is high (reached 90%)</em> at Amazon DEL-5.",
-          voice: "The map pins every site with its reading — here, turbidity. Next to it, manual tickets list each issue with its plant.",
+          body: "From the sidebar, open <strong>Dashboard</strong>. <strong>Map Widget and Tickets</strong> pins each Amazon site with its reading — the dropdown is set to <strong>Turbidity</strong>, so the pins read <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> and <strong>0.6</strong>. Beside it, <strong>Manual Tickets</strong> lists each issue with its plant and type, like <em>EQT tank level is high (reached 90%)</em> at Amazon DEL-5.",
+          voice: "From the sidebar, open the dashboard. The map pins every site with its reading — here, turbidity. Next to it, manual tickets list each issue with its plant.",
         },
         {
           label: 'Efficiency', title: 'Plant efficiency, site by site',
@@ -383,13 +383,13 @@ const lesson: Lesson = {
         },
         {
           label: 'Inventory', title: 'Stock, store by store',
-          body: "<strong>Inventory</strong> has a tab for every store and site — here <strong>Amazon DEL-4</strong>. Each item — <strong>Urea</strong>, <strong>Chlorine Balance</strong>, <strong>Poly</strong>, <strong>DAP</strong>, Hypo, HCL, Caustic, and the pH and TDS kits — shows its store, category, <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption. A warning icon flags items that need attention.",
-          voice: "Inventory has a tab for every store and site. Each item shows its stock and use, and a warning flags anything that needs attention.",
+          body: "From the sidebar, open <strong>Inventory</strong>. <strong>Inventory</strong> has a tab for every store and site — here <strong>Amazon DEL-4</strong>. Each item — <strong>Urea</strong>, <strong>Chlorine Balance</strong>, <strong>Poly</strong>, <strong>DAP</strong>, Hypo, HCL, Caustic, and the pH and TDS kits — shows its store, category, <strong>Stock Available</strong>, <strong>Last Consumption</strong>, and <strong>Actual</strong> against <strong>Expected</strong> consumption. A warning icon flags items that need attention.",
+          voice: "From the sidebar, open inventory. Inventory has a tab for every store and site. Each item shows its stock and use, and a warning flags anything that needs attention.",
         },
         {
           label: 'Tickets', title: 'Tickets, counted and sorted',
-          body: "<strong>Tickets</strong> counts <strong>47 open</strong> (2 critical, 41 overdue, 40 escalated) and <strong>192 closed</strong>, and splits both by category — 14 open <strong>Process</strong> and 4 <strong>Electrical</strong>. Each ticket shows its tags (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level</em>), created time, category and plant. <strong>Create New Ticket</strong> sits top right.",
-          voice: "Tickets counts open and closed issues across every site, by category. Each one shows its tags, its plant and its escalation.",
+          body: "From the sidebar, open <strong>Tickets</strong>. <strong>Tickets</strong> counts <strong>47 open</strong> (2 critical, 41 overdue, 40 escalated) and <strong>192 closed</strong>, and splits both by category — 14 open <strong>Process</strong> and 4 <strong>Electrical</strong>. Each ticket shows its tags (<em>automatic</em>, <em>overdue</em>, <em>Escalation Level</em>), created time, category and plant. <strong>Create New Ticket</strong> sits top right.",
+          voice: "From the sidebar, open tickets. Tickets counts open and closed issues across every site, by category. Each one shows its tags, its plant and its escalation.",
         },
         {
           label: 'Ticket', title: 'One ticket, start to finish',
@@ -398,8 +398,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Analytics', title: 'Amazon ISK 3 Analytics',
-          body: "<strong>Amazon ISK 3 Analytics</strong> opens on <strong>Water Quantity and Availability</strong>: <strong>Tank Levels (%)</strong> — equalization <strong>39.28</strong>, chlorine contact <strong>51.76</strong>, sludge holding <strong>86.29</strong>, treated water <strong>68.19</strong> — then <strong>Inlet Flow</strong> against the <strong>60 KLD</strong> capacity (<strong>1.21 KL</strong>), <strong>Inlet Flow KL/hr</strong> and the <strong>Outlet Flow meter</strong> (<strong>2.56 KL</strong>). Below sit outlet flow per hour and <strong>Water Volume in Tanks</strong>.",
-          voice: "I S K 3's analytics page opens on its tank levels, inlet flow against the 60 K L D capacity, and outlet flow.",
+          body: "In the sidebar, expand <strong>Amazon ISK 3</strong> and open <strong>Amazon ISK 3 Analytics</strong>. <strong>Amazon ISK 3 Analytics</strong> opens on <strong>Water Quantity and Availability</strong>: <strong>Tank Levels (%)</strong> — equalization <strong>39.28</strong>, chlorine contact <strong>51.76</strong>, sludge holding <strong>86.29</strong>, treated water <strong>68.19</strong> — then <strong>Inlet Flow</strong> against the <strong>60 KLD</strong> capacity (<strong>1.21 KL</strong>), <strong>Inlet Flow KL/hr</strong> and the <strong>Outlet Flow meter</strong> (<strong>2.56 KL</strong>). Below sit outlet flow per hour and <strong>Water Volume in Tanks</strong>.",
+          voice: "In the sidebar, expand I S K 3 and open its analytics. I S K 3's analytics page opens on its tank levels, inlet flow against the 60 K L D capacity, and outlet flow.",
         },
         {
           label: 'Tanks', title: 'Read one tank at a time',
@@ -443,8 +443,8 @@ const lesson: Lesson = {
         },
         {
           label: 'Wrap-up', title: 'Which page for which job',
-          body: "<strong>Dashboard</strong> for every Amazon site at a glance. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> for stock. <strong>ScadaView</strong> for the live workspace. <strong>Amazon ISK 3 Analytics</strong> for the plant's flows, quality, equipment and status, over any window.",
-          voice: "The dashboard for every site at a glance, tickets for what needs attention, inventory for stock, ScadaView for live, and I S K 3 analytics for the detail.",
+          body: "<strong>Dashboard</strong> for every Amazon site at a glance. <strong>Tickets</strong> for what needs attention. <strong>Inventory</strong> for stock. <strong>ScadaView</strong> for the live workspace. <strong>Amazon ISK 3 Analytics</strong> for the plant's flows, quality, equipment and status, over any window. Every one opens from the sidebar: <strong>Dashboard</strong>, <strong>Tickets</strong>, <strong>Inventory</strong>, <strong>ScadaView – Amazon Workspace</strong>, and <strong>Amazon ISK 3</strong> → <strong>Amazon ISK 3 Analytics</strong> or <strong>Maintenance</strong>.",
+          voice: "The dashboard for every site at a glance, tickets for what needs attention, inventory for stock, ScadaView for live, and I S K 3 analytics for the detail. Every one opens from the sidebar.",
         },
       ],
     },
@@ -456,8 +456,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेविगेट', title: 'सब कुछ, एक मेन्यू दूर',
-          body: "<strong>मेन्यू आइकन</strong> साइड नेविगेशन खोलता है: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – Amazon वर्कस्पेस</strong>, फिर हर साइट की एक एंट्री — लखनऊ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 और MBOX। <strong>Amazon ISK 3</strong> खोलें तो उसके <strong>मेंटेनेंस</strong> और <strong>Amazon ISK 3 एनालिटिक्स</strong> पेज दिखते हैं।",
-          voice: "मेन्यू हर पेज खोलता है — डैशबोर्ड, इन्वेंटरी, टिकट, स्काडाव्यू, और हर Amazon साइट। आई एस के 3 खोलें तो उसका मेंटेनेंस और एनालिटिक्स पेज मिलता है।",
+          body: "ऊपर बाईं ओर <strong>मेन्यू आइकन</strong> दबाकर <strong>साइडबार</strong> खोलें: <strong>डैशबोर्ड</strong>, <strong>इन्वेंटरी</strong>, <strong>टिकट</strong>, <strong>स्काडाव्यू – Amazon वर्कस्पेस</strong>, फिर हर साइट की एक एंट्री — लखनऊ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 और MBOX। <strong>Amazon ISK 3</strong> खोलें तो उसके <strong>मेंटेनेंस</strong> और <strong>Amazon ISK 3 एनालिटिक्स</strong> पेज दिखते हैं।",
+          voice: "ऊपर बाईं ओर मेन्यू आइकन दबाकर साइडबार खोलें — डैशबोर्ड, इन्वेंटरी, टिकट, स्काडाव्यू, और हर Amazon साइट। आई एस के 3 खोलें तो उसका मेंटेनेंस और एनालिटिक्स पेज मिलता है।",
         },
         {
           label: 'कंट्रोल', title: 'हर पेज को चलाने वाले कंट्रोल',
@@ -466,8 +466,8 @@ const lesson: Lesson = {
         },
         {
           label: 'मैप', title: 'हर साइट एक मैप पर',
-          body: "<strong>मैप विजेट और टिकट</strong> हर Amazon साइट को उसकी रीडिंग के साथ मैप पर दिखाता है — ड्रॉपडाउन <strong>टर्बिडिटी</strong> पर है, इसलिए पिन <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> और <strong>0.6</strong> दिखाते हैं। साथ में <strong>मैन्युअल टिकट</strong> हर समस्या को उसके प्लांट और प्रकार के साथ सूचीबद्ध करता है, जैसे Amazon DEL-5 पर <em>EQT टैंक लेवल ज़्यादा है (90% तक)</em>।",
-          voice: "मैप हर साइट को उसकी रीडिंग के साथ दिखाता है — यहाँ टर्बिडिटी। साथ में मैन्युअल टिकट हर समस्या को उसके प्लांट के साथ दिखाते हैं।",
+          body: "साइडबार से <strong>डैशबोर्ड</strong> खोलें। <strong>मैप विजेट और टिकट</strong> हर Amazon साइट को उसकी रीडिंग के साथ मैप पर दिखाता है — ड्रॉपडाउन <strong>टर्बिडिटी</strong> पर है, इसलिए पिन <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> और <strong>0.6</strong> दिखाते हैं। साथ में <strong>मैन्युअल टिकट</strong> हर समस्या को उसके प्लांट और प्रकार के साथ सूचीबद्ध करता है, जैसे Amazon DEL-5 पर <em>EQT टैंक लेवल ज़्यादा है (90% तक)</em>।",
+          voice: "साइडबार से डैशबोर्ड खोलें। मैप हर साइट को उसकी रीडिंग के साथ दिखाता है — यहाँ टर्बिडिटी। साथ में मैन्युअल टिकट हर समस्या को उसके प्लांट के साथ दिखाते हैं।",
         },
         {
           label: 'एफिशियंसी', title: 'साइट-दर-साइट प्लांट एफिशियंसी',
@@ -496,13 +496,13 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्वेंटरी', title: 'स्टोर-दर-स्टोर स्टॉक',
-          body: "<strong>इन्वेंटरी</strong> में हर स्टोर और साइट का टैब है — यहाँ <strong>Amazon DEL-4</strong>। हर आइटम — <strong>यूरिया</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>पॉली</strong>, <strong>DAP</strong>, हाइपो, HCL, कॉस्टिक, और pH व TDS किट — अपना स्टोर, श्रेणी, <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के मुकाबले <strong>वास्तविक</strong> खपत दिखाता है। चेतावनी आइकन ध्यान देने वाले आइटम बताता है।",
-          voice: "इन्वेंटरी में हर स्टोर और साइट का टैब है। हर आइटम अपना स्टॉक और खपत दिखाता है, और चेतावनी ध्यान देने वाली चीज़ें बताती है।",
+          body: "साइडबार से <strong>इन्वेंटरी</strong> खोलें। <strong>इन्वेंटरी</strong> में हर स्टोर और साइट का टैब है — यहाँ <strong>Amazon DEL-4</strong>। हर आइटम — <strong>यूरिया</strong>, <strong>क्लोरीन बैलेंस</strong>, <strong>पॉली</strong>, <strong>DAP</strong>, हाइपो, HCL, कॉस्टिक, और pH व TDS किट — अपना स्टोर, श्रेणी, <strong>उपलब्ध स्टॉक</strong>, <strong>पिछली खपत</strong>, और <strong>अपेक्षित</strong> के मुकाबले <strong>वास्तविक</strong> खपत दिखाता है। चेतावनी आइकन ध्यान देने वाले आइटम बताता है।",
+          voice: "साइडबार से इन्वेंटरी खोलें। इन्वेंटरी में हर स्टोर और साइट का टैब है। हर आइटम अपना स्टॉक और खपत दिखाता है, और चेतावनी ध्यान देने वाली चीज़ें बताती है।",
         },
         {
           label: 'टिकट', title: 'गिने और छांटे गए टिकट',
-          body: "<strong>टिकट</strong> <strong>47 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 40 एस्केलेटेड) और <strong>192 बंद</strong> गिनता है, और दोनों को श्रेणी में बाँटता है — 14 खुले <strong>प्रोसेस</strong> और 4 <strong>इलेक्ट्रिकल</strong>। हर टिकट अपने टैग (<em>ऑटोमैटिक</em>, <em>ओवरड्यू</em>, <em>एस्केलेशन लेवल</em>), बनने का समय, श्रेणी और प्लांट दिखाता है। <strong>नया टिकट बनाएँ</strong> ऊपर दाईं ओर है।",
-          voice: "टिकट हर साइट के खुले और बंद मुद्दे श्रेणी के अनुसार गिनता है। हर टिकट अपने टैग, प्लांट और एस्केलेशन दिखाता है।",
+          body: "साइडबार से <strong>टिकट</strong> खोलें। <strong>टिकट</strong> <strong>47 खुले</strong> (2 क्रिटिकल, 41 ओवरड्यू, 40 एस्केलेटेड) और <strong>192 बंद</strong> गिनता है, और दोनों को श्रेणी में बाँटता है — 14 खुले <strong>प्रोसेस</strong> और 4 <strong>इलेक्ट्रिकल</strong>। हर टिकट अपने टैग (<em>ऑटोमैटिक</em>, <em>ओवरड्यू</em>, <em>एस्केलेशन लेवल</em>), बनने का समय, श्रेणी और प्लांट दिखाता है। <strong>नया टिकट बनाएँ</strong> ऊपर दाईं ओर है।",
+          voice: "साइडबार से टिकट खोलें। टिकट हर साइट के खुले और बंद मुद्दे श्रेणी के अनुसार गिनता है। हर टिकट अपने टैग, प्लांट और एस्केलेशन दिखाता है।",
         },
         {
           label: 'एक टिकट', title: 'एक टिकट, शुरू से अंत तक',
@@ -511,8 +511,8 @@ const lesson: Lesson = {
         },
         {
           label: 'एनालिटिक्स', title: 'Amazon ISK 3 एनालिटिक्स',
-          body: "<strong>Amazon ISK 3 एनालिटिक्स</strong> <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> पर खुलता है: <strong>टैंक लेवल (%)</strong> — इक्वलाइज़ेशन <strong>39.28</strong>, क्लोरीन कॉन्टैक्ट <strong>51.76</strong>, स्लज होल्डिंग <strong>86.29</strong>, ट्रीटेड वॉटर <strong>68.19</strong> — फिर <strong>60 KLD</strong> क्षमता के मुकाबले <strong>इनलेट फ्लो</strong> (<strong>1.21 KL</strong>), <strong>इनलेट फ्लो KL/घंटा</strong> और <strong>आउटलेट फ्लो मीटर</strong> (<strong>2.56 KL</strong>)। नीचे प्रति घंटा आउटलेट फ्लो और <strong>टैंकों में पानी की मात्रा</strong> है।",
-          voice: "आई एस के 3 का एनालिटिक्स पेज टैंक लेवल, 60 के एल डी क्षमता के मुकाबले इनलेट फ्लो, और आउटलेट फ्लो पर खुलता है।",
+          body: "साइडबार में <strong>Amazon ISK 3</strong> खोलकर <strong>Amazon ISK 3 एनालिटिक्स</strong> चुनें। <strong>Amazon ISK 3 एनालिटिक्स</strong> <strong>वॉटर क्वांटिटी एंड अवेलेबिलिटी</strong> पर खुलता है: <strong>टैंक लेवल (%)</strong> — इक्वलाइज़ेशन <strong>39.28</strong>, क्लोरीन कॉन्टैक्ट <strong>51.76</strong>, स्लज होल्डिंग <strong>86.29</strong>, ट्रीटेड वॉटर <strong>68.19</strong> — फिर <strong>60 KLD</strong> क्षमता के मुकाबले <strong>इनलेट फ्लो</strong> (<strong>1.21 KL</strong>), <strong>इनलेट फ्लो KL/घंटा</strong> और <strong>आउटलेट फ्लो मीटर</strong> (<strong>2.56 KL</strong>)। नीचे प्रति घंटा आउटलेट फ्लो और <strong>टैंकों में पानी की मात्रा</strong> है।",
+          voice: "साइडबार में आई एस के 3 खोलकर उसका एनालिटिक्स चुनें। आई एस के 3 का एनालिटिक्स पेज टैंक लेवल, 60 के एल डी क्षमता के मुकाबले इनलेट फ्लो, और आउटलेट फ्लो पर खुलता है।",
         },
         {
           label: 'टैंक', title: 'एक बार में एक टैंक पढ़ें',
@@ -556,8 +556,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कौन सा पेज किस काम के लिए',
-          body: "हर Amazon साइट की झलक के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली बातों के लिए <strong>टिकट</strong>। स्टॉक के लिए <strong>इन्वेंटरी</strong>। लाइव वर्कस्पेस के लिए <strong>स्काडाव्यू</strong>। प्लांट के फ्लो, क्वालिटी, उपकरण और स्टेटस के लिए, किसी भी अवधि में, <strong>Amazon ISK 3 एनालिटिक्स</strong>।",
-          voice: "हर साइट की झलक के लिए डैशबोर्ड, ज़रूरी बातों के लिए टिकट, स्टॉक के लिए इन्वेंटरी, लाइव के लिए स्काडाव्यू, और विस्तार के लिए आई एस के 3 एनालिटिक्स।",
+          body: "हर Amazon साइट की झलक के लिए <strong>डैशबोर्ड</strong>। ध्यान देने वाली बातों के लिए <strong>टिकट</strong>। स्टॉक के लिए <strong>इन्वेंटरी</strong>। लाइव वर्कस्पेस के लिए <strong>स्काडाव्यू</strong>। प्लांट के फ्लो, क्वालिटी, उपकरण और स्टेटस के लिए, किसी भी अवधि में, <strong>Amazon ISK 3 एनालिटिक्स</strong>। ये सभी साइडबार से खुलते हैं: <strong>डैशबोर्ड</strong>, <strong>टिकट</strong>, <strong>इन्वेंटरी</strong>, <strong>स्काडाव्यू – Amazon वर्कस्पेस</strong>, और <strong>Amazon ISK 3</strong> → <strong>Amazon ISK 3 एनालिटिक्स</strong> या <strong>मेंटेनेंस</strong>।",
+          voice: "हर साइट की झलक के लिए डैशबोर्ड, ज़रूरी बातों के लिए टिकट, स्टॉक के लिए इन्वेंटरी, लाइव के लिए स्काडाव्यू, और विस्तार के लिए आई एस के 3 एनालिटिक्स। ये सभी साइडबार से खुलते हैं।",
         },
       ],
     },
@@ -569,8 +569,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'வழிசெலுத்தல்', title: 'எல்லாமே, ஒரு மெனு தூரத்தில்',
-          body: "<strong>மெனு ஐகான்</strong> பக்க வழிசெலுத்தலைத் திறக்கிறது: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – Amazon பணியிடம்</strong>, பிறகு ஒவ்வொரு தளத்திற்கும் ஒரு பதிவு — லக்னோ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2, MBOX. <strong>Amazon ISK 3</strong>-ஐ விரித்தால் அதன் <strong>பராமரிப்பு</strong> மற்றும் <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong> பக்கங்கள் தெரியும்.",
-          voice: "மெனு ஒவ்வொரு பக்கத்தையும் திறக்கிறது — டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, மற்றும் ஒவ்வொரு Amazon தளமும். ஐ எஸ் கே 3-ஐ விரித்தால் அதன் பராமரிப்பு மற்றும் அனலிட்டிக்ஸ் பக்கங்கள் கிடைக்கும்.",
+          body: "மேல் இடதுபுறம் உள்ள <strong>மெனு ஐகானை</strong> அழுத்தி <strong>சைட்பாரைத்</strong> திறக்கவும்: <strong>டாஷ்போர்டு</strong>, <strong>இன்வென்டரி</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>ஸ்காடாவியூ – Amazon பணியிடம்</strong>, பிறகு ஒவ்வொரு தளத்திற்கும் ஒரு பதிவு — லக்னோ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2, MBOX. <strong>Amazon ISK 3</strong>-ஐ விரித்தால் அதன் <strong>பராமரிப்பு</strong> மற்றும் <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong> பக்கங்கள் தெரியும்.",
+          voice: "மேல் இடதுபுறம் உள்ள மெனு ஐகானை அழுத்தி சைட்பாரைத் திறக்கவும் — டாஷ்போர்டு, இன்வென்டரி, டிக்கெட்டுகள், ஸ்காடாவியூ, மற்றும் ஒவ்வொரு Amazon தளமும். ஐ எஸ் கே 3-ஐ விரித்தால் அதன் பராமரிப்பு மற்றும் அனலிட்டிக்ஸ் பக்கங்கள் கிடைக்கும்.",
         },
         {
           label: 'கட்டுப்பாடுகள்', title: 'ஒவ்வொரு பக்கத்தையும் இயக்கும் கட்டுப்பாடுகள்',
@@ -579,8 +579,8 @@ const lesson: Lesson = {
         },
         {
           label: 'வரைபடம்', title: 'ஒவ்வொரு தளமும் ஒரே வரைபடத்தில்',
-          body: "<strong>மேப் விட்ஜெட் மற்றும் டிக்கெட்டுகள்</strong> ஒவ்வொரு Amazon தளத்தையும் அதன் அளவீட்டுடன் வரைபடத்தில் காட்டுகிறது — டிராப்டவுன் <strong>டர்பிடிட்டி</strong>-யில் உள்ளது, அதனால் பின்கள் <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong>, <strong>0.6</strong> காட்டுகின்றன. அருகில் <strong>மேனுவல் டிக்கெட்டுகள்</strong> ஒவ்வொரு பிரச்சினையையும் அதன் ஆலை மற்றும் வகையுடன் பட்டியலிடுகிறது, எ.கா. Amazon DEL-5-இல் <em>EQT டேங்க் நிலை அதிகம் (90% எட்டியது)</em>.",
-          voice: "வரைபடம் ஒவ்வொரு தளத்தையும் அதன் அளவீட்டுடன் காட்டுகிறது — இங்கே டர்பிடிட்டி. அருகில் மேனுவல் டிக்கெட்டுகள் ஒவ்வொரு பிரச்சினையையும் அதன் ஆலையுடன் காட்டுகின்றன.",
+          body: "சைட்பாரில் <strong>டாஷ்போர்டு</strong>-ஐத் திறக்கவும். <strong>மேப் விட்ஜெட் மற்றும் டிக்கெட்டுகள்</strong> ஒவ்வொரு Amazon தளத்தையும் அதன் அளவீட்டுடன் வரைபடத்தில் காட்டுகிறது — டிராப்டவுன் <strong>டர்பிடிட்டி</strong>-யில் உள்ளது, அதனால் பின்கள் <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong>, <strong>0.6</strong> காட்டுகின்றன. அருகில் <strong>மேனுவல் டிக்கெட்டுகள்</strong> ஒவ்வொரு பிரச்சினையையும் அதன் ஆலை மற்றும் வகையுடன் பட்டியலிடுகிறது, எ.கா. Amazon DEL-5-இல் <em>EQT டேங்க் நிலை அதிகம் (90% எட்டியது)</em>.",
+          voice: "சைட்பாரில் டாஷ்போர்டைத் திறக்கவும். வரைபடம் ஒவ்வொரு தளத்தையும் அதன் அளவீட்டுடன் காட்டுகிறது — இங்கே டர்பிடிட்டி. அருகில் மேனுவல் டிக்கெட்டுகள் ஒவ்வொரு பிரச்சினையையும் அதன் ஆலையுடன் காட்டுகின்றன.",
         },
         {
           label: 'செயல்திறன்', title: 'தளம் தளமாக ஆலை செயல்திறன்',
@@ -609,13 +609,13 @@ const lesson: Lesson = {
         },
         {
           label: 'இன்வென்டரி', title: 'கடை வாரியாக இருப்பு',
-          body: "<strong>இன்வென்டரி</strong>-யில் ஒவ்வொரு கடைக்கும் தளத்திற்கும் ஒரு டேப் உள்ளது — இங்கே <strong>Amazon DEL-4</strong>. ஒவ்வொரு பொருளும் — <strong>யூரியா</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>பாலி</strong>, <strong>DAP</strong>, ஹைப்போ, HCL, காஸ்டிக், pH மற்றும் TDS கிட்கள் — அதன் கடை, வகை, <strong>கிடைக்கும் இருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong> நுகர்வுக்கு எதிராக <strong>உண்மையான</strong> நுகர்வைக் காட்டுகிறது. எச்சரிக்கை ஐகான் கவனம் தேவைப்படும் பொருட்களைக் குறிக்கிறது.",
-          voice: "இன்வென்டரியில் ஒவ்வொரு கடைக்கும் தளத்திற்கும் ஒரு டேப் உள்ளது. ஒவ்வொரு பொருளும் அதன் இருப்பையும் பயன்பாட்டையும் காட்டுகிறது, எச்சரிக்கை கவனம் தேவைப்படுவதைக் குறிக்கிறது.",
+          body: "சைட்பாரில் <strong>இன்வென்டரி</strong>-ஐத் திறக்கவும். <strong>இன்வென்டரி</strong>-யில் ஒவ்வொரு கடைக்கும் தளத்திற்கும் ஒரு டேப் உள்ளது — இங்கே <strong>Amazon DEL-4</strong>. ஒவ்வொரு பொருளும் — <strong>யூரியா</strong>, <strong>குளோரின் பேலன்ஸ்</strong>, <strong>பாலி</strong>, <strong>DAP</strong>, ஹைப்போ, HCL, காஸ்டிக், pH மற்றும் TDS கிட்கள் — அதன் கடை, வகை, <strong>கிடைக்கும் இருப்பு</strong>, <strong>கடைசி நுகர்வு</strong>, <strong>எதிர்பார்த்த</strong> நுகர்வுக்கு எதிராக <strong>உண்மையான</strong> நுகர்வைக் காட்டுகிறது. எச்சரிக்கை ஐகான் கவனம் தேவைப்படும் பொருட்களைக் குறிக்கிறது.",
+          voice: "சைட்பாரில் இன்வென்டரியைத் திறக்கவும். இன்வென்டரியில் ஒவ்வொரு கடைக்கும் தளத்திற்கும் ஒரு டேப் உள்ளது. ஒவ்வொரு பொருளும் அதன் இருப்பையும் பயன்பாட்டையும் காட்டுகிறது, எச்சரிக்கை கவனம் தேவைப்படுவதைக் குறிக்கிறது.",
         },
         {
           label: 'டிக்கெட்டுகள்', title: 'எண்ணப்பட்டு வரிசைப்படுத்தப்பட்ட டிக்கெட்டுகள்',
-          body: "<strong>டிக்கெட்டுகள்</strong> <strong>47 திறந்தவை</strong> (2 முக்கியமானவை, 41 காலாவதி, 40 எஸ்கலேட்டட்) மற்றும் <strong>192 மூடியவை</strong>-ஐ எண்ணி, இரண்டையும் வகை வாரியாகப் பிரிக்கிறது — 14 திறந்த <strong>செயல்முறை</strong>, 4 <strong>மின்சாரம்</strong>. ஒவ்வொரு டிக்கெட்டும் அதன் குறிச்சொற்கள் (<em>தானியங்கி</em>, <em>காலாவதி</em>, <em>எஸ்கலேஷன் நிலை</em>), உருவான நேரம், வகை, ஆலையைக் காட்டுகிறது. <strong>புதிய டிக்கெட் உருவாக்கு</strong> மேல் வலதில் உள்ளது.",
-          voice: "டிக்கெட்டுகள் ஒவ்வொரு தளத்தின் திறந்த மற்றும் மூடிய பிரச்சினைகளை வகை வாரியாக எண்ணுகிறது. ஒவ்வொன்றும் அதன் குறிச்சொற்கள், ஆலை, எஸ்கலேஷனைக் காட்டுகிறது.",
+          body: "சைட்பாரில் <strong>டிக்கெட்டுகள்</strong>-ஐத் திறக்கவும். <strong>டிக்கெட்டுகள்</strong> <strong>47 திறந்தவை</strong> (2 முக்கியமானவை, 41 காலாவதி, 40 எஸ்கலேட்டட்) மற்றும் <strong>192 மூடியவை</strong>-ஐ எண்ணி, இரண்டையும் வகை வாரியாகப் பிரிக்கிறது — 14 திறந்த <strong>செயல்முறை</strong>, 4 <strong>மின்சாரம்</strong>. ஒவ்வொரு டிக்கெட்டும் அதன் குறிச்சொற்கள் (<em>தானியங்கி</em>, <em>காலாவதி</em>, <em>எஸ்கலேஷன் நிலை</em>), உருவான நேரம், வகை, ஆலையைக் காட்டுகிறது. <strong>புதிய டிக்கெட் உருவாக்கு</strong> மேல் வலதில் உள்ளது.",
+          voice: "சைட்பாரில் டிக்கெட்டுகளைத் திறக்கவும். டிக்கெட்டுகள் ஒவ்வொரு தளத்தின் திறந்த மற்றும் மூடிய பிரச்சினைகளை வகை வாரியாக எண்ணுகிறது. ஒவ்வொன்றும் அதன் குறிச்சொற்கள், ஆலை, எஸ்கலேஷனைக் காட்டுகிறது.",
         },
         {
           label: 'ஒரு டிக்கெட்', title: 'ஒரு டிக்கெட், தொடக்கம் முதல் முடிவு வரை',
@@ -624,8 +624,8 @@ const lesson: Lesson = {
         },
         {
           label: 'அனலிட்டிக்ஸ்', title: 'Amazon ISK 3 அனலிட்டிக்ஸ்',
-          body: "<strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong> <strong>நீர் அளவு மற்றும் கிடைப்பு</strong>-இல் திறக்கிறது: <strong>டேங்க் நிலைகள் (%)</strong> — ஈக்வலைசேஷன் <strong>39.28</strong>, குளோரின் காண்டாக்ட் <strong>51.76</strong>, ஸ்லட்ஜ் ஹோல்டிங் <strong>86.29</strong>, சுத்திகரிக்கப்பட்ட நீர் <strong>68.19</strong> — பிறகு <strong>60 KLD</strong> திறனுக்கு எதிராக <strong>இன்லெட் ஓட்டம்</strong> (<strong>1.21 KL</strong>), <strong>இன்லெட் ஓட்டம் KL/மணி</strong>, <strong>அவுட்லெட் ஓட்ட மீட்டர்</strong> (<strong>2.56 KL</strong>). கீழே மணிநேர அவுட்லெட் ஓட்டம் மற்றும் <strong>டேங்குகளில் நீர் அளவு</strong>.",
-          voice: "ஐ எஸ் கே 3-இன் அனலிட்டிக்ஸ் பக்கம் டேங்க் நிலைகள், 60 கே எல் டி திறனுக்கு எதிரான இன்லெட் ஓட்டம், அவுட்லெட் ஓட்டத்துடன் திறக்கிறது.",
+          body: "சைட்பாரில் <strong>Amazon ISK 3</strong>-ஐ விரித்து <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong>-ஐத் திறக்கவும். <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong> <strong>நீர் அளவு மற்றும் கிடைப்பு</strong>-இல் திறக்கிறது: <strong>டேங்க் நிலைகள் (%)</strong> — ஈக்வலைசேஷன் <strong>39.28</strong>, குளோரின் காண்டாக்ட் <strong>51.76</strong>, ஸ்லட்ஜ் ஹோல்டிங் <strong>86.29</strong>, சுத்திகரிக்கப்பட்ட நீர் <strong>68.19</strong> — பிறகு <strong>60 KLD</strong> திறனுக்கு எதிராக <strong>இன்லெட் ஓட்டம்</strong> (<strong>1.21 KL</strong>), <strong>இன்லெட் ஓட்டம் KL/மணி</strong>, <strong>அவுட்லெட் ஓட்ட மீட்டர்</strong> (<strong>2.56 KL</strong>). கீழே மணிநேர அவுட்லெட் ஓட்டம் மற்றும் <strong>டேங்குகளில் நீர் அளவு</strong>.",
+          voice: "சைட்பாரில் ஐ எஸ் கே 3-ஐ விரித்து அதன் அனலிட்டிக்ஸைத் திறக்கவும். ஐ எஸ் கே 3-இன் அனலிட்டிக்ஸ் பக்கம் டேங்க் நிலைகள், 60 கே எல் டி திறனுக்கு எதிரான இன்லெட் ஓட்டம், அவுட்லெட் ஓட்டத்துடன் திறக்கிறது.",
         },
         {
           label: 'டேங்குகள்', title: 'ஒரு நேரத்தில் ஒரு டேங்க்',
@@ -669,8 +669,8 @@ const lesson: Lesson = {
         },
         {
           label: 'சுருக்கம்', title: 'எந்தப் பக்கம் எந்த வேலைக்கு',
-          body: "ஒவ்வொரு Amazon தளத்தையும் ஒரே பார்வையில் பார்க்க <strong>டாஷ்போர்டு</strong>. கவனம் தேவைப்படுவதற்கு <strong>டிக்கெட்டுகள்</strong>. இருப்புக்கு <strong>இன்வென்டரி</strong>. நேரடிப் பணியிடத்திற்கு <strong>ஸ்காடாவியூ</strong>. ஆலையின் ஓட்டம், தரம், உபகரணங்கள், நிலை — எந்தக் காலத்திலும் — <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong>.",
-          voice: "ஒவ்வொரு தளத்தையும் பார்க்க டாஷ்போர்டு, கவனம் தேவைப்படுவதற்கு டிக்கெட்டுகள், இருப்புக்கு இன்வென்டரி, நேரடிக்கு ஸ்காடாவியூ, விவரங்களுக்கு ஐ எஸ் கே 3 அனலிட்டிக்ஸ்.",
+          body: "ஒவ்வொரு Amazon தளத்தையும் ஒரே பார்வையில் பார்க்க <strong>டாஷ்போர்டு</strong>. கவனம் தேவைப்படுவதற்கு <strong>டிக்கெட்டுகள்</strong>. இருப்புக்கு <strong>இன்வென்டரி</strong>. நேரடிப் பணியிடத்திற்கு <strong>ஸ்காடாவியூ</strong>. ஆலையின் ஓட்டம், தரம், உபகரணங்கள், நிலை — எந்தக் காலத்திலும் — <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong>. இவை அனைத்தும் சைட்பாரிலிருந்து திறக்கும்: <strong>டாஷ்போர்டு</strong>, <strong>டிக்கெட்டுகள்</strong>, <strong>இன்வென்டரி</strong>, <strong>ஸ்காடாவியூ – Amazon பணியிடம்</strong>, மற்றும் <strong>Amazon ISK 3</strong> → <strong>Amazon ISK 3 அனலிட்டிக்ஸ்</strong> அல்லது <strong>பராமரிப்பு</strong>.",
+          voice: "ஒவ்வொரு தளத்தையும் பார்க்க டாஷ்போர்டு, கவனம் தேவைப்படுவதற்கு டிக்கெட்டுகள், இருப்புக்கு இன்வென்டரி, நேரடிக்கு ஸ்காடாவியூ, விவரங்களுக்கு ஐ எஸ் கே 3 அனலிட்டிக்ஸ். இவை அனைத்தும் சைட்பாரிலிருந்து திறக்கும்.",
         },
       ],
     },
@@ -682,8 +682,8 @@ const lesson: Lesson = {
       steps: [
         {
           label: 'नेव्हिगेट', title: 'सगळे काही, एका मेन्यूवर',
-          body: "<strong>मेन्यू आयकॉन</strong> साइड नेव्हिगेशन उघडतो: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – Amazon वर्कस्पेस</strong>, मग प्रत्येक साइटची एक नोंद — लखनऊ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 आणि MBOX. <strong>Amazon ISK 3</strong> उघडल्यावर त्याची <strong>मेंटेनन्स</strong> आणि <strong>Amazon ISK 3 ॲनालिटिक्स</strong> पेजेस दिसतात.",
-          voice: "मेन्यू प्रत्येक पेज उघडतो — डॅशबोर्ड, इन्व्हेंटरी, तिकिटे, स्काडाव्ह्यू, आणि प्रत्येक Amazon साइट. आय एस के 3 उघडल्यावर त्याची मेंटेनन्स आणि ॲनालिटिक्स पेजेस मिळतात.",
+          body: "वर डावीकडील <strong>मेन्यू आयकॉन</strong> दाबून <strong>साइडबार</strong> उघडा: <strong>डॅशबोर्ड</strong>, <strong>इन्व्हेंटरी</strong>, <strong>तिकिटे</strong>, <strong>स्काडाव्ह्यू – Amazon वर्कस्पेस</strong>, मग प्रत्येक साइटची एक नोंद — लखनऊ, DED, DEL-5, DEL-2, DEL-4, <strong>ISK 3</strong>, AMD-2 आणि MBOX. <strong>Amazon ISK 3</strong> उघडल्यावर त्याची <strong>मेंटेनन्स</strong> आणि <strong>Amazon ISK 3 ॲनालिटिक्स</strong> पेजेस दिसतात.",
+          voice: "वर डावीकडील मेन्यू आयकॉन दाबून साइडबार उघडा — डॅशबोर्ड, इन्व्हेंटरी, तिकिटे, स्काडाव्ह्यू, आणि प्रत्येक Amazon साइट. आय एस के 3 उघडल्यावर त्याची मेंटेनन्स आणि ॲनालिटिक्स पेजेस मिळतात.",
         },
         {
           label: 'कंट्रोल', title: 'प्रत्येक पेज चालवणारे कंट्रोल',
@@ -692,8 +692,8 @@ const lesson: Lesson = {
         },
         {
           label: 'नकाशा', title: 'प्रत्येक साइट एका नकाशावर',
-          body: "<strong>मॅप विजेट आणि तिकिटे</strong> प्रत्येक Amazon साइट तिच्या रीडिंगसह नकाशावर दाखवतो — ड्रॉपडाउन <strong>टर्बिडिटी</strong>वर आहे, म्हणून पिन <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> आणि <strong>0.6</strong> दाखवतात. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या तिच्या प्लांट आणि प्रकारासह दाखवतात, उदा. Amazon DEL-5 वर <em>EQT टाकीची पातळी जास्त आहे (90% गाठली)</em>.",
-          voice: "नकाशा प्रत्येक साइट तिच्या रीडिंगसह दाखवतो — इथे टर्बिडिटी. शेजारी मॅन्युअल तिकिटे प्रत्येक समस्या तिच्या प्लांटसह दाखवतात.",
+          body: "साइडबारमधून <strong>डॅशबोर्ड</strong> उघडा. <strong>मॅप विजेट आणि तिकिटे</strong> प्रत्येक Amazon साइट तिच्या रीडिंगसह नकाशावर दाखवतो — ड्रॉपडाउन <strong>टर्बिडिटी</strong>वर आहे, म्हणून पिन <strong>15.1</strong>, <strong>9.3</strong>, <strong>4.1</strong> आणि <strong>0.6</strong> दाखवतात. शेजारी <strong>मॅन्युअल तिकिटे</strong> प्रत्येक समस्या तिच्या प्लांट आणि प्रकारासह दाखवतात, उदा. Amazon DEL-5 वर <em>EQT टाकीची पातळी जास्त आहे (90% गाठली)</em>.",
+          voice: "साइडबारमधून डॅशबोर्ड उघडा. नकाशा प्रत्येक साइट तिच्या रीडिंगसह दाखवतो — इथे टर्बिडिटी. शेजारी मॅन्युअल तिकिटे प्रत्येक समस्या तिच्या प्लांटसह दाखवतात.",
         },
         {
           label: 'कार्यक्षमता', title: 'साइटनिहाय प्लांट कार्यक्षमता',
@@ -722,13 +722,13 @@ const lesson: Lesson = {
         },
         {
           label: 'इन्व्हेंटरी', title: 'स्टोअरनिहाय साठा',
-          body: "<strong>इन्व्हेंटरी</strong>मध्ये प्रत्येक स्टोअर आणि साइटसाठी टॅब आहे — इथे <strong>Amazon DEL-4</strong>. प्रत्येक वस्तू — <strong>युरिया</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>पॉली</strong>, <strong>DAP</strong>, हायपो, HCL, कॉस्टिक, आणि pH व TDS किट — तिचे स्टोअर, श्रेणी, <strong>उपलब्ध साठा</strong>, <strong>शेवटचा वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष</strong> वापर दाखवते. इशारा आयकॉन लक्ष द्यायच्या वस्तू दाखवतो.",
-          voice: "इन्व्हेंटरीमध्ये प्रत्येक स्टोअर आणि साइटसाठी टॅब आहे. प्रत्येक वस्तू तिचा साठा आणि वापर दाखवते, आणि इशारा लक्ष द्यायच्या गोष्टी दाखवतो.",
+          body: "साइडबारमधून <strong>इन्व्हेंटरी</strong> उघडा. <strong>इन्व्हेंटरी</strong>मध्ये प्रत्येक स्टोअर आणि साइटसाठी टॅब आहे — इथे <strong>Amazon DEL-4</strong>. प्रत्येक वस्तू — <strong>युरिया</strong>, <strong>क्लोरीन बॅलन्स</strong>, <strong>पॉली</strong>, <strong>DAP</strong>, हायपो, HCL, कॉस्टिक, आणि pH व TDS किट — तिचे स्टोअर, श्रेणी, <strong>उपलब्ध साठा</strong>, <strong>शेवटचा वापर</strong>, आणि <strong>अपेक्षित</strong> विरुद्ध <strong>प्रत्यक्ष</strong> वापर दाखवते. इशारा आयकॉन लक्ष द्यायच्या वस्तू दाखवतो.",
+          voice: "साइडबारमधून इन्व्हेंटरी उघडा. इन्व्हेंटरीमध्ये प्रत्येक स्टोअर आणि साइटसाठी टॅब आहे. प्रत्येक वस्तू तिचा साठा आणि वापर दाखवते, आणि इशारा लक्ष द्यायच्या गोष्टी दाखवतो.",
         },
         {
           label: 'तिकिटे', title: 'मोजलेली आणि वर्गीकृत तिकिटे',
-          body: "<strong>तिकिटे</strong> <strong>47 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 40 एस्कलेटेड) आणि <strong>192 बंद</strong> मोजतात, आणि दोन्ही श्रेणीनुसार विभागतात — 14 उघडी <strong>प्रोसेस</strong> आणि 4 <strong>इलेक्ट्रिकल</strong>. प्रत्येक तिकीट त्याचे टॅग (<em>ऑटोमॅटिक</em>, <em>ओव्हरड्यू</em>, <em>एस्कलेशन लेव्हल</em>), तयार झाल्याची वेळ, श्रेणी आणि प्लांट दाखवते. <strong>नवीन तिकीट तयार करा</strong> वर उजवीकडे आहे.",
-          voice: "तिकिटे प्रत्येक साइटच्या उघड्या आणि बंद समस्या श्रेणीनुसार मोजतात. प्रत्येक तिकीट त्याचे टॅग, प्लांट आणि एस्कलेशन दाखवते.",
+          body: "साइडबारमधून <strong>तिकिटे</strong> उघडा. <strong>तिकिटे</strong> <strong>47 उघडी</strong> (2 क्रिटिकल, 41 ओव्हरड्यू, 40 एस्कलेटेड) आणि <strong>192 बंद</strong> मोजतात, आणि दोन्ही श्रेणीनुसार विभागतात — 14 उघडी <strong>प्रोसेस</strong> आणि 4 <strong>इलेक्ट्रिकल</strong>. प्रत्येक तिकीट त्याचे टॅग (<em>ऑटोमॅटिक</em>, <em>ओव्हरड्यू</em>, <em>एस्कलेशन लेव्हल</em>), तयार झाल्याची वेळ, श्रेणी आणि प्लांट दाखवते. <strong>नवीन तिकीट तयार करा</strong> वर उजवीकडे आहे.",
+          voice: "साइडबारमधून तिकिटे उघडा. तिकिटे प्रत्येक साइटच्या उघड्या आणि बंद समस्या श्रेणीनुसार मोजतात. प्रत्येक तिकीट त्याचे टॅग, प्लांट आणि एस्कलेशन दाखवते.",
         },
         {
           label: 'तिकीट', title: 'एक तिकीट, सुरुवातीपासून शेवटपर्यंत',
@@ -737,8 +737,8 @@ const lesson: Lesson = {
         },
         {
           label: 'ॲनालिटिक्स', title: 'Amazon ISK 3 ॲनालिटिक्स',
-          body: "<strong>Amazon ISK 3 ॲनालिटिक्स</strong> <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong>वर उघडते: <strong>टाकी पातळी (%)</strong> — इक्वलायझेशन <strong>39.28</strong>, क्लोरीन कॉन्टॅक्ट <strong>51.76</strong>, स्लज होल्डिंग <strong>86.29</strong>, ट्रीटेड वॉटर <strong>68.19</strong> — मग <strong>60 KLD</strong> क्षमतेसमोर <strong>इनलेट फ्लो</strong> (<strong>1.21 KL</strong>), <strong>इनलेट फ्लो KL/तास</strong> आणि <strong>आउटलेट फ्लो मीटर</strong> (<strong>2.56 KL</strong>). खाली तासाचा आउटलेट फ्लो आणि <strong>टाक्यांमधील पाण्याचे प्रमाण</strong>.",
-          voice: "आय एस के 3 चे ॲनालिटिक्स पेज टाकी पातळी, 60 के एल डी क्षमतेसमोर इनलेट फ्लो, आणि आउटलेट फ्लोवर उघडते.",
+          body: "साइडबारमध्ये <strong>Amazon ISK 3</strong> उघडून <strong>Amazon ISK 3 ॲनालिटिक्स</strong> निवडा. <strong>Amazon ISK 3 ॲनालिटिक्स</strong> <strong>वॉटर क्वांटिटी अँड अव्हेलेबिलिटी</strong>वर उघडते: <strong>टाकी पातळी (%)</strong> — इक्वलायझेशन <strong>39.28</strong>, क्लोरीन कॉन्टॅक्ट <strong>51.76</strong>, स्लज होल्डिंग <strong>86.29</strong>, ट्रीटेड वॉटर <strong>68.19</strong> — मग <strong>60 KLD</strong> क्षमतेसमोर <strong>इनलेट फ्लो</strong> (<strong>1.21 KL</strong>), <strong>इनलेट फ्लो KL/तास</strong> आणि <strong>आउटलेट फ्लो मीटर</strong> (<strong>2.56 KL</strong>). खाली तासाचा आउटलेट फ्लो आणि <strong>टाक्यांमधील पाण्याचे प्रमाण</strong>.",
+          voice: "साइडबारमध्ये आय एस के 3 उघडून त्याचे ॲनालिटिक्स निवडा. आय एस के 3 चे ॲनालिटिक्स पेज टाकी पातळी, 60 के एल डी क्षमतेसमोर इनलेट फ्लो, आणि आउटलेट फ्लोवर उघडते.",
         },
         {
           label: 'टाक्या', title: 'एका वेळी एक टाकी वाचा',
@@ -782,8 +782,8 @@ const lesson: Lesson = {
         },
         {
           label: 'सारांश', title: 'कोणते पेज कोणत्या कामासाठी',
-          body: "प्रत्येक Amazon साइटच्या झलकेसाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. साठ्यासाठी <strong>इन्व्हेंटरी</strong>. लाइव्ह वर्कस्पेससाठी <strong>स्काडाव्ह्यू</strong>. प्लांटचा फ्लो, गुणवत्ता, उपकरणे आणि स्थिती, कोणत्याही कालावधीत — <strong>Amazon ISK 3 ॲनालिटिक्स</strong>.",
-          voice: "प्रत्येक साइटच्या झलकेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, साठ्यासाठी इन्व्हेंटरी, लाइव्हसाठी स्काडाव्ह्यू, आणि तपशीलासाठी आय एस के 3 ॲनालिटिक्स.",
+          body: "प्रत्येक Amazon साइटच्या झलकेसाठी <strong>डॅशबोर्ड</strong>. लक्ष देण्याच्या गोष्टींसाठी <strong>तिकिटे</strong>. साठ्यासाठी <strong>इन्व्हेंटरी</strong>. लाइव्ह वर्कस्पेससाठी <strong>स्काडाव्ह्यू</strong>. प्लांटचा फ्लो, गुणवत्ता, उपकरणे आणि स्थिती, कोणत्याही कालावधीत — <strong>Amazon ISK 3 ॲनालिटिक्स</strong>. ही सगळी पेजेस साइडबारमधून उघडतात: <strong>डॅशबोर्ड</strong>, <strong>तिकिटे</strong>, <strong>इन्व्हेंटरी</strong>, <strong>स्काडाव्ह्यू – Amazon वर्कस्पेस</strong>, आणि <strong>Amazon ISK 3</strong> → <strong>Amazon ISK 3 ॲनालिटिक्स</strong> किंवा <strong>मेंटेनन्स</strong>.",
+          voice: "प्रत्येक साइटच्या झलकेसाठी डॅशबोर्ड, महत्त्वाच्या गोष्टींसाठी तिकिटे, साठ्यासाठी इन्व्हेंटरी, लाइव्हसाठी स्काडाव्ह्यू, आणि तपशीलासाठी आय एस के 3 ॲनालिटिक्स. ही सगळी पेजेस साइडबारमधून उघडतात.",
         },
       ],
     },
