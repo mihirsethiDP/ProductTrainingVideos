@@ -59,6 +59,11 @@ import demoAmazonLucknowDashboard from './lessons/module-demos/demo-amazon-luckn
 import demoHondaManesarDashboard from './lessons/module-demos/demo-honda-manesar-dashboard';
 import demoLodhaDashboard from './lessons/module-demos/demo-lodha-dashboard';
 import demoEmsDashboard from './lessons/module-demos/demo-ems-dashboard';
+import demoAmazonIsk3Dashboard from './lessons/module-demos/demo-amazon-isk-3-dashboard';
+import demoAdaniAirportNaviMumbaiDashboard from './lessons/module-demos/demo-adani-airport-navi-mumbai-dashboard';
+import demoAmazonDel2Dashboard from './lessons/module-demos/demo-amazon-del-2-dashboard';
+import demoAmazonDel4Dashboard from './lessons/module-demos/demo-amazon-del-4-dashboard';
+import demoAmazonAmd2Dashboard from './lessons/module-demos/demo-amazon-amd-2-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
 
@@ -124,6 +129,11 @@ export const LESSONS: Record<string, Lesson> = {
   [demoHondaManesarDashboard.id]: demoHondaManesarDashboard,
   [demoLodhaDashboard.id]: demoLodhaDashboard,
   [demoEmsDashboard.id]: demoEmsDashboard,
+  [demoAmazonIsk3Dashboard.id]: demoAmazonIsk3Dashboard,
+  [demoAdaniAirportNaviMumbaiDashboard.id]: demoAdaniAirportNaviMumbaiDashboard,
+  [demoAmazonDel2Dashboard.id]: demoAmazonDel2Dashboard,
+  [demoAmazonDel4Dashboard.id]: demoAmazonDel4Dashboard,
+  [demoAmazonAmd2Dashboard.id]: demoAmazonAmd2Dashboard,
 };
 
 /**
@@ -511,6 +521,11 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-honda-manesar-dashboard' },
       { id: 'demo-lodha-dashboard' },
       { id: 'demo-ems-dashboard' },
+      { id: 'demo-amazon-isk-3-dashboard' },
+      { id: 'demo-adani-airport-navi-mumbai-dashboard' },
+      { id: 'demo-amazon-del-2-dashboard' },
+      { id: 'demo-amazon-del-4-dashboard' },
+      { id: 'demo-amazon-amd-2-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
