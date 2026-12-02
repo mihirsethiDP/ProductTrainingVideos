@@ -64,6 +64,16 @@ import demoAdaniAirportNaviMumbaiDashboard from './lessons/module-demos/demo-ada
 import demoAmazonDel2Dashboard from './lessons/module-demos/demo-amazon-del-2-dashboard';
 import demoAmazonDel4Dashboard from './lessons/module-demos/demo-amazon-del-4-dashboard';
 import demoAmazonAmd2Dashboard from './lessons/module-demos/demo-amazon-amd-2-dashboard';
+import demoAdaniAirportAhmedabadDashboard from './lessons/module-demos/demo-adani-airport-ahmedabad-dashboard';
+import demoUptownDashboard from './lessons/module-demos/demo-uptown-dashboard';
+import demoAdaniAirportMumbaiDashboard from './lessons/module-demos/demo-adani-airport-mumbai-dashboard';
+import demoGmrDelhiDashboard from './lessons/module-demos/demo-gmr-delhi-dashboard';
+import demoBritanniaSikandarpurDashboard from './lessons/module-demos/demo-britannia-sikandarpur-dashboard';
+import demoGitamBorewell from './lessons/module-demos/demo-gitam-borewell';
+import demoTataSteel50kldDashboard from './lessons/module-demos/demo-tata-steel-50kld-dashboard';
+import demoTataSteel150kldDashboard from './lessons/module-demos/demo-tata-steel-150kld-dashboard';
+import demoWelspunDashboard from './lessons/module-demos/demo-welspun-dashboard';
+import demoAmityNoidaDashboard from './lessons/module-demos/demo-amity-noida-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
 
@@ -134,6 +144,16 @@ export const LESSONS: Record<string, Lesson> = {
   [demoAmazonDel2Dashboard.id]: demoAmazonDel2Dashboard,
   [demoAmazonDel4Dashboard.id]: demoAmazonDel4Dashboard,
   [demoAmazonAmd2Dashboard.id]: demoAmazonAmd2Dashboard,
+  [demoAdaniAirportAhmedabadDashboard.id]: demoAdaniAirportAhmedabadDashboard,
+  [demoUptownDashboard.id]: demoUptownDashboard,
+  [demoAdaniAirportMumbaiDashboard.id]: demoAdaniAirportMumbaiDashboard,
+  [demoGmrDelhiDashboard.id]: demoGmrDelhiDashboard,
+  [demoBritanniaSikandarpurDashboard.id]: demoBritanniaSikandarpurDashboard,
+  [demoGitamBorewell.id]: demoGitamBorewell,
+  [demoTataSteel50kldDashboard.id]: demoTataSteel50kldDashboard,
+  [demoTataSteel150kldDashboard.id]: demoTataSteel150kldDashboard,
+  [demoWelspunDashboard.id]: demoWelspunDashboard,
+  [demoAmityNoidaDashboard.id]: demoAmityNoidaDashboard,
 };
 
 /**
@@ -526,6 +546,16 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-amazon-del-2-dashboard' },
       { id: 'demo-amazon-del-4-dashboard' },
       { id: 'demo-amazon-amd-2-dashboard' },
+      { id: 'demo-adani-airport-ahmedabad-dashboard' },
+      { id: 'demo-uptown-dashboard' },
+      { id: 'demo-adani-airport-mumbai-dashboard' },
+      { id: 'demo-gmr-delhi-dashboard' },
+      { id: 'demo-britannia-sikandarpur-dashboard' },
+      { id: 'demo-gitam-borewell' },
+      { id: 'demo-tata-steel-50kld-dashboard' },
+      { id: 'demo-tata-steel-150kld-dashboard' },
+      { id: 'demo-welspun-dashboard' },
+      { id: 'demo-amity-noida-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
