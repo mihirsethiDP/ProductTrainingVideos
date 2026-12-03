@@ -74,6 +74,7 @@ import demoTataSteel50kldDashboard from './lessons/module-demos/demo-tata-steel-
 import demoTataSteel150kldDashboard from './lessons/module-demos/demo-tata-steel-150kld-dashboard';
 import demoWelspunDashboard from './lessons/module-demos/demo-welspun-dashboard';
 import demoAmityNoidaDashboard from './lessons/module-demos/demo-amity-noida-dashboard';
+import demoGitamDashboard from './lessons/module-demos/demo-gitam-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
 
@@ -154,6 +155,7 @@ export const LESSONS: Record<string, Lesson> = {
   [demoTataSteel150kldDashboard.id]: demoTataSteel150kldDashboard,
   [demoWelspunDashboard.id]: demoWelspunDashboard,
   [demoAmityNoidaDashboard.id]: demoAmityNoidaDashboard,
+  [demoGitamDashboard.id]: demoGitamDashboard,
 };
 
 /**
@@ -556,6 +558,7 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-tata-steel-150kld-dashboard' },
       { id: 'demo-welspun-dashboard' },
       { id: 'demo-amity-noida-dashboard' },
+      { id: 'demo-gitam-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
