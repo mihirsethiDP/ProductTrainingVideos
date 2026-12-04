@@ -12,7 +12,7 @@
  * Or drop it in scripts/service.local (matches .gitignore's *.local).
  *
  * Commands:
- *   node scripts/studio.mjs list                 # jobs ready to generate
+ *   node scripts/studio.mjs list                 # jobs ready to generate (+ stalled "processing" ones)
  *   node scripts/studio.mjs pickup <jobId>       # download + extract frames, mark processing
  *   node scripts/studio.mjs done   <jobId> <routePath>   # mark ready, e.g. internal/module-demos/demo-acme
  *   node scripts/studio.mjs fail   <jobId> "<reason>"
@@ -38,11 +38,18 @@ const db = createClient(SUPABASE_URL, SERVICE_ROLE, { auth: { persistSession: fa
 const WORK = path.resolve('.studio-work');
 const [cmd, arg1, arg2] = process.argv.slice(2);
 
+/** A job left in "processing" longer than this is treated as abandoned (the run
+ *  that picked it up died before done/fail) and is offered again. `pickup`
+ *  refreshes updated_at, so a live run's job never looks stalled until it has
+ *  sat untouched this long. A normal multi-demo run finishes in ~1–2 h. */
+const STALE_HOURS = 6;
+
 async function list() {
+  const staleBefore = new Date(Date.now() - STALE_HOURS * 3600_000).toISOString();
   const { data, error } = await db
     .from('generation_jobs')
-    .select('id,kind,title,storage_path,demo_style,content_mode,target_module,status,approval_status,notes,created_at')
-    .eq('status', 'queued')
+    .select('id,kind,title,storage_path,demo_style,content_mode,target_module,status,approval_status,notes,created_at,updated_at')
+    .or(`status.eq.queued,and(status.eq.processing,updated_at.lt.${staleBefore})`)
     .order('created_at', { ascending: true });
   if (error) throw error;
   const ready = (data ?? []).filter(
@@ -54,7 +61,10 @@ async function list() {
     const shape = j.kind === 'demo'
       ? `style: ${j.demo_style ?? 'overview'}`
       : `mode: ${j.content_mode ?? 'enhance'}${j.target_module ? ` → ${j.target_module}` : ''}`;
-    console.log(`\n• ${j.id}\n  ${j.kind.toUpperCase()} — ${j.title}\n  ${shape}\n  file: ${j.storage_path}${j.notes ? `\n  notes: ${j.notes}` : ''}`);
+    const stalled = j.status === 'processing'
+      ? `\n  STALLED: picked up ${j.updated_at.slice(0, 16).replace('T', ' ')} UTC but never finished — re-pick it up (check git log first: it may be committed but not marked done)`
+      : '';
+    console.log(`\n• ${j.id}\n  ${j.kind.toUpperCase()} — ${j.title}\n  ${shape}\n  file: ${j.storage_path}${j.notes ? `\n  notes: ${j.notes}` : ''}${stalled}`);
   }
   console.log(`\n${ready.length} ready. Next: node scripts/studio.mjs pickup <jobId>`);
 }

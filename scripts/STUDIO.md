@@ -17,6 +17,12 @@ for the mechanical glue and authoring the lesson by hand (high quality).
 node scripts/studio.mjs list                 # what's ready (approved content + all demos)
 node scripts/studio.mjs pickup <jobId>        # downloads the file + extracts frames, marks "processing"
 ```
+**Stalled jobs:** `list` also re-offers a job stuck in `processing` for more
+than 6 h (a run picked it up, then died before `done`/`fail` — the Studio shows
+it as "Generating…" forever). It's tagged `STALLED`; before re-picking it up,
+check `git log` for a commit already adding that demo — if it's there, only
+finish the missing tail (`done`, the MP4) instead of re-authoring.
+
 `pickup` writes to `.studio-work/<jobId>/` (gitignored). A job can carry ANY mix
 of context files — screen recordings, PDFs, Word docs, text notes, spreadsheets,
 images (`job.files` manifest; legacy single-file jobs still work). Every file is
