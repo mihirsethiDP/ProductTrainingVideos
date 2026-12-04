@@ -75,6 +75,10 @@ import demoTataSteel150kldDashboard from './lessons/module-demos/demo-tata-steel
 import demoWelspunDashboard from './lessons/module-demos/demo-welspun-dashboard';
 import demoAmityNoidaDashboard from './lessons/module-demos/demo-amity-noida-dashboard';
 import demoGitamDashboard from './lessons/module-demos/demo-gitam-dashboard';
+import demoVatikaTowerDashboard from './lessons/module-demos/demo-vatika-tower-dashboard';
+import demoAmazonMboxDashboard from './lessons/module-demos/demo-amazon-mbox-dashboard';
+import demoVatikaAtriumDashboard from './lessons/module-demos/demo-vatika-atrium-dashboard';
+import demoAmazonDel5Dashboard from './lessons/module-demos/demo-amazon-del-5-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
 
@@ -156,6 +160,10 @@ export const LESSONS: Record<string, Lesson> = {
   [demoWelspunDashboard.id]: demoWelspunDashboard,
   [demoAmityNoidaDashboard.id]: demoAmityNoidaDashboard,
   [demoGitamDashboard.id]: demoGitamDashboard,
+  [demoVatikaTowerDashboard.id]: demoVatikaTowerDashboard,
+  [demoAmazonMboxDashboard.id]: demoAmazonMboxDashboard,
+  [demoVatikaAtriumDashboard.id]: demoVatikaAtriumDashboard,
+  [demoAmazonDel5Dashboard.id]: demoAmazonDel5Dashboard,
 };
 
 /**
@@ -559,6 +567,10 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-welspun-dashboard' },
       { id: 'demo-amity-noida-dashboard' },
       { id: 'demo-gitam-dashboard' },
+      { id: 'demo-vatika-tower-dashboard' },
+      { id: 'demo-amazon-mbox-dashboard' },
+      { id: 'demo-vatika-atrium-dashboard' },
+      { id: 'demo-amazon-del-5-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
