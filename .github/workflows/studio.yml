@@ -29,8 +29,21 @@ on:
 
 # LIMITS
 #
-#  1. Kill switch      repository variable STUDIO_AUTOMATION must be "on".
-#                      Flip it to anything else to stop every run, no code edit.
+#  1. Kill switches    TWO repository variables, both of which must read "on";
+#                      either one flipped to anything else stops what it gates,
+#                      with no code edit and no deploy.
+#
+#                        STUDIO_AUTOMATION  master - gates all three duties
+#                        STUDIO_GENERATION  gates the agent-driven generation
+#                                           job only, so it can be stopped
+#                                           without also stopping the invite
+#                                           mail queue or the retention purge
+#
+#                      Both fail CLOSED: a variable that does not exist reads
+#                      empty, so nothing runs until each is deliberately set.
+#                      Generation is the one duty that spends the subscription
+#                      and the one whose output reaches clients, so it gets the
+#                      switch you are most likely to reach for in a hurry.
 #  2. One at a time    each duty has its OWN concurrency group, so runs of the
 #                      same duty queue instead of overlapping (removing the
 #                      concurrent-run collision that has bitten this pipeline)
@@ -63,7 +76,8 @@ jobs:
     if: >-
       (github.event.schedule == '17 * * * *' ||
        github.event_name == 'workflow_dispatch') &&
-      vars.STUDIO_AUTOMATION == 'on'
+      vars.STUDIO_AUTOMATION == 'on' &&
+      vars.STUDIO_GENERATION == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     concurrency:
