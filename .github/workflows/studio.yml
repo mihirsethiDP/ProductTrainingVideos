@@ -10,16 +10,21 @@
 name: Content Studio
 
 on:
+  # Supabase fires this the moment a job row is inserted, so an upload is
+  # picked up in seconds rather than waiting for the next tick. The cron below
+  # stays as the safety net for a webhook that never arrives -- it is the
+  # backstop, not the mechanism.
+  repository_dispatch:
+    types: [studio-job]
   schedule:
-    # Hourly, at :17. Off-the-hour on purpose: GitHub queues scheduled runs
-    # heavily at :00 and they can be delayed by many minutes.
-    - cron: '17 * * * *'
+    # Every 15 minutes: the generation safety net AND the invite mail queue.
+    # 15 rather than 5 because GitHub delays scheduled runs under load, often
+    # by 10-20 minutes, so a tighter cron buys noise rather than latency.
+    # Invites want frequent passes anyway: Supabase's mailer throttles at a few
+    # an hour and send-invites.mjs leaves throttled sends for the next run.
+    - cron: '*/15 * * * *'
     # Retention purge, once a day.
     - cron: '40 3 * * *'
-    # Pending invite emails. Often, because Supabase's built-in mailer throttles
-    # at a few an hour and send-invites.mjs leaves throttled sends for the next
-    # run -- so frequent passes are how the backlog drains, not waste.
-    - cron: '*/15 * * * *'
   workflow_dispatch:
     inputs:
       job_id:
@@ -74,7 +79,8 @@ jobs:
   generate:
     # skip the daily retention firing, and honour the kill switch
     if: >-
-      (github.event.schedule == '17 * * * *' ||
+      (github.event_name == 'repository_dispatch' ||
+       github.event.schedule == '*/15 * * * *' ||
        github.event_name == 'workflow_dispatch') &&
       vars.STUDIO_AUTOMATION == 'on' &&
       vars.STUDIO_GENERATION == 'on'
