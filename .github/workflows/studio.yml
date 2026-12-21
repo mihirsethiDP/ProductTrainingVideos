@@ -1,0 +1,258 @@
+## Content Studio — unattended generation.
+##
+## Replaces the hourly Claude Code task on Mihir's laptop, so a CSM's upload is
+## picked up whether or not anyone is online. Authenticates with a Claude
+## subscription (CLAUDE_CODE_OAUTH_TOKEN), never an API key, so runs bill to the
+## subscription and there is no spend to run away.
+##
+## The limits are deliberate and layered — see LIMITS below.
+
+name: Content Studio
+
+on:
+  schedule:
+    # Hourly, at :17. Off-the-hour on purpose: GitHub queues scheduled runs
+    # heavily at :00 and they can be delayed by many minutes.
+    - cron: '17 * * * *'
+    # Retention purge, once a day.
+    - cron: '40 3 * * *'
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: 'Process this job id (blank = take the oldest ready one)'
+        required: false
+        type: string
+
+# LIMITS
+#
+#  1. Kill switch      repository variable STUDIO_AUTOMATION must be "on".
+#                      Flip it to anything else to stop every run, no code edit.
+#  2. One at a time    the concurrency group queues runs instead of overlapping,
+#                      which also removes the concurrent-run collision that has
+#                      bitten this pipeline before.
+#  3. One job per run  the pre-check hands the agent exactly one job id, so a
+#                      backlog drains one per hour rather than all at once.
+#  4. Zero-cost idles  the pre-check is plain Node. When nothing is ready the
+#                      Claude step never starts, so an idle hour costs nothing
+#                      against the subscription.
+#  5. Turn cap         --max-turns bounds a single job's agent loop.
+#  6. Wall clock       timeout-minutes kills a wedged run.
+#
+# Together these cap the worst case at 24 model-invoking runs a day, one at a
+# time, each turn- and time-bounded.
+
+concurrency:
+  group: content-studio
+  # never cancel: a half-authored, half-pushed job is worse than a slow queue
+  cancel-in-progress: false
+
+permissions:
+  contents: write # the agent commits the lesson and pushes
+  actions: write # to trigger the Pages deploy (see below)
+  id-token: write # required by claude-code-action's GitHub App auth
+
+env:
+  MAX_TURNS: 60
+  NODE_VERSION: 22
+
+jobs:
+  # ---------------------------------------------------------------- generate
+  generate:
+    # skip the daily retention firing, and honour the kill switch
+    if: >-
+      github.event.schedule != '40 3 * * *' &&
+      vars.STUDIO_AUTOMATION == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # cleanup-demos and the agent both read git history
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - run: npm ci
+
+      # Cheap gate. studio.mjs owns the definition of "ready" (demos publish
+      # straight through, lesson content only once an admin has approved it), so
+      # ask it rather than re-implementing that filter here and letting the two
+      # drift apart.
+      - name: Find one job to process
+        id: pick
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+          # via env, never interpolated into the script body: a `${{ }}` input
+          # spliced into bash is the classic Actions script-injection hole
+          REQUESTED_JOB: ${{ inputs.job_id }}
+        run: |
+          set -euo pipefail
+          if [ -n "${REQUESTED_JOB:-}" ]; then
+            echo "job_id=$REQUESTED_JOB" >> "$GITHUB_OUTPUT"
+            echo "Manual run: job $REQUESTED_JOB"
+            exit 0
+          fi
+          node scripts/studio.mjs list > list.txt 2>&1 || {
+            echo "::error::studio.mjs list failed"; cat list.txt; exit 1;
+          }
+          # deliberately not echoing list.txt wholesale — job titles and notes
+          # are client content and these logs are public
+          if grep -q 'No jobs ready to generate' list.txt; then
+            echo "Nothing ready. Skipping the agent entirely."
+            echo "job_id=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          id="$(grep -oE '^• [^ ]+' list.txt | head -1 | cut -d' ' -f2 || true)"
+          if [ -z "$id" ]; then
+            echo "::error::jobs are ready but no id could be parsed — studio.mjs list output format may have changed"
+            exit 1
+          fi
+          echo "job_id=$id" >> "$GITHUB_OUTPUT"
+          echo "Picked job $id ($(grep -c '^• ' list.txt) ready in total; taking one)"
+
+      # Everything past here only runs when there is real work.
+      - name: Install Chrome
+        if: steps.pick.outputs.job_id != ''
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Configure git identity, and record where master was
+        if: steps.pick.outputs.job_id != ''
+        id: base
+        run: |
+          git config user.name  "digitalpaani-studio[bot]"
+          git config user.email "studio@digitalpaani.com"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Generate
+        if: steps.pick.outputs.job_id != ''
+        uses: anthropics/claude-code-action@v1
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_args: |
+            --max-turns ${{ env.MAX_TURNS }}
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,Skill"
+          prompt: |
+            Process exactly one Content Studio job: ${{ steps.pick.outputs.job_id }}
+
+            Follow scripts/STUDIO.md exactly — it is the playbook for this task
+            and it is authoritative. In particular: pick the job up, read every
+            piece of context it carries, author the lesson to the standard that
+            file describes, generate its audio, build, commit and push, and then
+            finalize the job.
+
+            Rules for this unattended run:
+
+            - Do ONLY this job. Do not pick up any other job, even if
+              `studio.mjs list` shows more waiting. Another run will take those.
+            - If `studio.mjs list` flags this job as STALLED, a previous run
+              picked it up and died partway. Check `git log` BEFORE authoring
+              anything: the lesson may already be committed and merely never
+              marked done, in which case call `studio.mjs done` with its route
+              and stop. Re-authoring it would publish a duplicate.
+            - You are running in CI with no human watching. If anything is
+              genuinely ambiguous or the context is unusable, do NOT guess and do
+              NOT publish something half-right. Run
+              `node scripts/studio.mjs fail ${{ steps.pick.outputs.job_id }} "<a
+              specific, actionable reason the uploader can act on>"` and stop.
+              A clear failure is a good outcome; a bad demo on a client's share
+              link is not.
+            - `npm run build` must pass before you commit. If it does not, fix
+              the cause; never commit around it.
+            - After authoring, verify the spotlights with the spotlight-audit
+              skill in .claude/skills. Misplaced highlights are this pipeline's
+              most common defect and they are invisible without compositing the
+              box onto the real screenshot.
+            - For a demo, remember the 30-day `expiresAt` stamp, and render the
+              MP4 with `node scripts/record-demo.mjs <lessonId>` after the push.
+            - Finish by calling `studio.mjs done` (or `fail`) so the Studio stops
+              showing the job as queued. A job left in `processing` blocks the
+              queue and looks broken to the CSM who uploaded it.
+
+            SECRETS — this repository is public and these logs are world
+            readable. Never echo, cat, or print the value of
+            SUPABASE_SERVICE_ROLE, any signed URL, or the contents of
+            scripts/service.local. Do not paste tokens into commit messages. The
+            scripts read the key from the environment on their own; you never
+            need to handle it.
+
+      # A push made with the default GITHUB_TOKEN does NOT trigger other
+      # workflows, so deploy.yml would never fire and the demo would sit
+      # committed but unpublished. Kick the deploy explicitly instead.
+      - name: Deploy the pushed commit
+        # always(): a run that pushed and then failed still left a commit that
+        # needs publishing. The SHA check below decides, not the exit status.
+        if: always() && steps.pick.outputs.job_id != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git fetch origin master
+          if [ "$(git rev-parse origin/master)" = "${{ steps.base.outputs.sha }}" ]; then
+            echo "The agent pushed nothing — skipping deploy."
+            exit 0
+          fi
+          gh workflow run "Deploy to GitHub Pages" --ref master
+          echo "Deploy triggered."
+
+  # ---------------------------------------------------------------- retention
+  # Demos are purged 31 days after their job was created. Deterministic, so it
+  # needs no agent — and it runs on its own cron so a busy generation hour never
+  # delays it.
+  retention:
+    if: >-
+      github.event.schedule == '40 3 * * *' &&
+      vars.STUDIO_AUTOMATION == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - run: npm ci
+
+      - name: Configure git identity, and record where master was
+        id: base
+        run: |
+          git config user.name  "digitalpaani-studio[bot]"
+          git config user.email "studio@digitalpaani.com"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Purge expired demos
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+        run: |
+          # cleanup-demos.mjs exits 127 with a libuv assertion AFTER finishing
+          # its work, so its exit code is not a verdict. Capture the output and
+          # judge on that instead.
+          set +e
+          node scripts/cleanup-demos.mjs | tee purge.txt
+          set -e
+          if grep -qiE 'abort|tsc gate failed' purge.txt; then
+            echo "::error::cleanup aborted — see output above"
+            exit 1
+          fi
+
+      - name: Deploy if anything was purged
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git fetch origin master
+          if [ "$(git rev-parse origin/master)" = "${{ steps.base.outputs.sha }}" ]; then
+            echo "Nothing purged — skipping deploy."
+            exit 0
+          fi
+          gh workflow run "Deploy to GitHub Pages" --ref master
