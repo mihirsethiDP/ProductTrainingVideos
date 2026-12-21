@@ -65,6 +65,7 @@ import demoAmazonAmd2Dashboard from './lessons/module-demos/demo-amazon-amd-2-da
 import demoAdaniAirportAhmedabadDashboard from './lessons/module-demos/demo-adani-airport-ahmedabad-dashboard';
 import demoUptownDashboard from './lessons/module-demos/demo-uptown-dashboard';
 import demoAdaniAirportMumbaiDashboard from './lessons/module-demos/demo-adani-airport-mumbai-dashboard';
+import demoTestingAutomation from './lessons/module-demos/demo-testing-automation';
 import demoGmrDelhiDashboard from './lessons/module-demos/demo-gmr-delhi-dashboard';
 import demoBritanniaSikandarpurDashboard from './lessons/module-demos/demo-britannia-sikandarpur-dashboard';
 import demoGitamBorewell from './lessons/module-demos/demo-gitam-borewell';
@@ -160,6 +161,7 @@ export const LESSONS: Record<string, Lesson> = {
   [demoAmazonMboxDashboard.id]: demoAmazonMboxDashboard,
   [demoVatikaAtriumDashboard.id]: demoVatikaAtriumDashboard,
   [demoAmazonDel5Dashboard.id]: demoAmazonDel5Dashboard,
+  [demoTestingAutomation.id]: demoTestingAutomation,
 };
 
 /**
