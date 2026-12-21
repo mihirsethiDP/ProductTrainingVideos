@@ -16,6 +16,10 @@ on:
     - cron: '17 * * * *'
     # Retention purge, once a day.
     - cron: '40 3 * * *'
+    # Pending invite emails. Often, because Supabase's built-in mailer throttles
+    # at a few an hour and send-invites.mjs leaves throttled sends for the next
+    # run -- so frequent passes are how the backlog drains, not waste.
+    - cron: '*/15 * * * *'
   workflow_dispatch:
     inputs:
       job_id:
@@ -27,9 +31,10 @@ on:
 #
 #  1. Kill switch      repository variable STUDIO_AUTOMATION must be "on".
 #                      Flip it to anything else to stop every run, no code edit.
-#  2. One at a time    the concurrency group queues runs instead of overlapping,
-#                      which also removes the concurrent-run collision that has
-#                      bitten this pipeline before.
+#  2. One at a time    each duty has its OWN concurrency group, so runs of the
+#                      same duty queue instead of overlapping (removing the
+#                      concurrent-run collision that has bitten this pipeline)
+#                      while a 45-minute generation never parks the mail queue.
 #  3. One job per run  the pre-check hands the agent exactly one job id, so a
 #                      backlog drains one per hour rather than all at once.
 #  4. Zero-cost idles  the pre-check is plain Node. When nothing is ready the
@@ -39,12 +44,8 @@ on:
 #  6. Wall clock       timeout-minutes kills a wedged run.
 #
 # Together these cap the worst case at 24 model-invoking runs a day, one at a
-# time, each turn- and time-bounded.
-
-concurrency:
-  group: content-studio
-  # never cancel: a half-authored, half-pushed job is worse than a slow queue
-  cancel-in-progress: false
+# time, each turn- and time-bounded. The retention and invite duties are plain
+# Node -- no agent, so they cost runner minutes only.
 
 permissions:
   contents: write # the agent commits the lesson and pushes
@@ -60,10 +61,15 @@ jobs:
   generate:
     # skip the daily retention firing, and honour the kill switch
     if: >-
-      github.event.schedule != '40 3 * * *' &&
+      (github.event.schedule == '17 * * * *' ||
+       github.event_name == 'workflow_dispatch') &&
       vars.STUDIO_AUTOMATION == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    concurrency:
+      # never cancel: a half-authored, half-pushed job is worse than a slow queue
+      group: content-studio-generate
+      cancel-in-progress: false
 
     steps:
       - uses: actions/checkout@v4
@@ -211,6 +217,9 @@ jobs:
       vars.STUDIO_AUTOMATION == 'on'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    concurrency:
+      group: content-studio-retention
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -256,3 +265,38 @@ jobs:
             exit 0
           fi
           gh workflow run "Deploy to GitHub Pages" --ref master
+
+  # ---------------------------------------------------------------- invites
+  # Duty 1 of the old laptop task. Plain Node, no agent, so this costs nothing
+  # against the Claude subscription -- only runner minutes, which are free on a
+  # public repo.
+  invites:
+    if: >-
+      (github.event.schedule == '*/15 * * * *' ||
+       github.event_name == 'workflow_dispatch') &&
+      vars.STUDIO_AUTOMATION == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: content-studio-invites
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - run: npm ci
+
+      - name: Email pending invites
+        env:
+          SUPABASE_SERVICE_ROLE: ${{ secrets.SUPABASE_SERVICE_ROLE }}
+        run: |
+          set -euo pipefail
+          # send-invites.mjs is idempotent: it skips anyone who already has an
+          # account and leaves rate-limited sends for the next pass. Emails are
+          # printed by the script; that is the one place addresses appear, and
+          # these logs are public, so keep an eye on it if the repo stays public.
+          node scripts/send-invites.mjs
