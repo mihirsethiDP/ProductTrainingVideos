@@ -223,14 +223,38 @@ try {
   // ---- 4. assemble with ffmpeg ----
   // frame timing: concat list with per-frame durations (last frame repeated,
   // per the concat demuxer's final-duration quirk)
+  //
+  // Chrome's screencast emits bursts of near-simultaneous frames — on a typical
+  // demo 96% of the inter-frame gaps come in under 20ms. The original code gave
+  // every frame a `Math.max(0.02, dur)` floor, which inflated the concat
+  // timeline ~35s past real time. Two things broke as a result: the audio
+  // (placed on the REAL clock below) drifted steadily behind the picture, and
+  // the tail of the timeline fell past the -t cap, so every demo shipped
+  // 18-58s short with its last steps missing.
+  //
+  // The fix is to stop inflating: a frame that was on screen for less than the
+  // minimum is merged into the one before it rather than being stretched. The
+  // timeline stays true to the wall clock, every duration still clears
+  // ffmpeg's minimum, and -t now agrees with the list it is capping.
+  // 1ms, deliberately well under Chrome's real capture interval (~17.8ms, i.e.
+  // ~56fps). The original 0.02 floor sat ABOVE that interval, so it stretched
+  // essentially every frame by ~12% — that, not any burst, is what inflated the
+  // timeline. A floor under the capture rate leaves real motion untouched and
+  // merges only true duplicates.
+  const MIN_FRAME = 0.001;
   const t0 = frames[0].ts;
-  const videoDur = frames[frames.length - 1].ts - t0 + 1.0;
-  const lines = ['ffconcat version 1.0'];
+  const kept = [];
   for (let i = 0; i < frames.length; i++) {
-    const dur = i < frames.length - 1 ? frames[i + 1].ts - frames[i].ts : 1.0;
-    lines.push(`file 'frames/${path.basename(frames[i].file)}'`, `duration ${Math.max(0.02, dur).toFixed(4)}`);
+    const dur = (i < frames.length - 1 ? frames[i + 1].ts : frames[i].ts + 1.0) - frames[i].ts;
+    if (kept.length && dur < MIN_FRAME) kept[kept.length - 1].dur += dur;
+    else kept.push({ file: frames[i].file, dur: Math.max(MIN_FRAME, dur) });
   }
-  lines.push(`file 'frames/${path.basename(frames[frames.length - 1].file)}'`);
+  const videoDur = kept.reduce((s, k) => s + k.dur, 0);
+  const lines = ['ffconcat version 1.0'];
+  for (const k of kept) {
+    lines.push(`file 'frames/${path.basename(k.file)}'`, `duration ${k.dur.toFixed(4)}`);
+  }
+  lines.push(`file 'frames/${path.basename(kept[kept.length - 1].file)}'`);
   const listFile = path.join(WORK, 'frames.txt');
   fs.writeFileSync(listFile, lines.join('\n'));
 
@@ -259,7 +283,7 @@ try {
     inputs.push('-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo');
     filter = '[1:a]apad[aout]';
   }
-  console.log(`muxing ${frames.length} frames + ${clips.length} clips → ${path.basename(out)}…`);
+  console.log(`muxing ${kept.length} frames (${frames.length} captured, ${videoDur.toFixed(1)}s) + ${clips.length} clips → ${path.basename(out)}…`);
   execFileSync(ffmpegPath, [
     '-y', ...inputs,
     '-filter_complex', filter,
