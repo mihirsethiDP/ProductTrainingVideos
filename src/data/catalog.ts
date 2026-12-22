@@ -52,8 +52,6 @@ import lessonAnalyticalFormulas from './lessons/module-15-analytical-engine/less
 import lessonAnalyticalCreate from './lessons/module-15-analytical-engine/lesson-02-create';
 import lessonAnalyticalSettings from './lessons/module-15-analytical-engine/lesson-03-settings';
 import lessonAnalyticalNested from './lessons/module-15-analytical-engine/lesson-04-nested';
-import demoBackDatedEntry from './lessons/module-demos/demo-back-dated-entry';
-import demoAmazonLucknowDashboard from './lessons/module-demos/demo-amazon-lucknow-dashboard';
 import demoHondaManesarDashboard from './lessons/module-demos/demo-honda-manesar-dashboard';
 import demoLodhaDashboard from './lessons/module-demos/demo-lodha-dashboard';
 import demoEmsDashboard from './lessons/module-demos/demo-ems-dashboard';
@@ -136,8 +134,6 @@ export const LESSONS: Record<string, Lesson> = {
   [lessonAnalyticalCreate.id]: lessonAnalyticalCreate,
   [lessonAnalyticalSettings.id]: lessonAnalyticalSettings,
   [lessonAnalyticalNested.id]: lessonAnalyticalNested,
-  [demoBackDatedEntry.id]: demoBackDatedEntry,
-  [demoAmazonLucknowDashboard.id]: demoAmazonLucknowDashboard,
   [demoHondaManesarDashboard.id]: demoHondaManesarDashboard,
   [demoLodhaDashboard.id]: demoLodhaDashboard,
   [demoEmsDashboard.id]: demoEmsDashboard,
@@ -542,8 +538,6 @@ export const MODULES: ModuleDef[] = [
       mr: 'रेकॉर्डिंगमधून तयार केलेले क्लायंट-विशिष्ट डेमो — लिंकद्वारे उपलब्ध, सूचीबद्ध नाही.',
     },
     lessons: [
-      { id: 'demo-back-dated-entry' },
-      { id: 'demo-amazon-lucknow-dashboard' },
       { id: 'demo-honda-manesar-dashboard' },
       { id: 'demo-lodha-dashboard' },
       { id: 'demo-ems-dashboard' },
