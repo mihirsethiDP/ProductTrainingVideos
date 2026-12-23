@@ -77,6 +77,7 @@ import demoVatikaTowerDashboard from './lessons/module-demos/demo-vatika-tower-d
 import demoAmazonMboxDashboard from './lessons/module-demos/demo-amazon-mbox-dashboard';
 import demoVatikaAtriumDashboard from './lessons/module-demos/demo-vatika-atrium-dashboard';
 import demoAmazonDel5Dashboard from './lessons/module-demos/demo-amazon-del-5-dashboard';
+import demoMopaGoaDashboard from './lessons/module-demos/demo-mopa-goa-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
 
@@ -160,6 +161,7 @@ export const LESSONS: Record<string, Lesson> = {
   [demoAmazonDel5Dashboard.id]: demoAmazonDel5Dashboard,
   [demoTestingAutomation.id]: demoTestingAutomation,
   [demoParxLaureateDashboard.id]: demoParxLaureateDashboard,
+  [demoMopaGoaDashboard.id]: demoMopaGoaDashboard,
 };
 
 /**
@@ -564,6 +566,7 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-vatika-atrium-dashboard' },
       { id: 'demo-amazon-del-5-dashboard' },
       { id: 'demo-parx-laureate-dashboard' },
+      { id: 'demo-mopa-goa-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
