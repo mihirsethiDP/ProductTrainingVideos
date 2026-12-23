@@ -64,6 +64,7 @@ import demoAdaniAirportAhmedabadDashboard from './lessons/module-demos/demo-adan
 import demoUptownDashboard from './lessons/module-demos/demo-uptown-dashboard';
 import demoAdaniAirportMumbaiDashboard from './lessons/module-demos/demo-adani-airport-mumbai-dashboard';
 import demoTestingAutomation from './lessons/module-demos/demo-testing-automation';
+import demoParxLaureateDashboard from './lessons/module-demos/demo-parx-laureate-dashboard';
 import demoGmrDelhiDashboard from './lessons/module-demos/demo-gmr-delhi-dashboard';
 import demoBritanniaSikandarpurDashboard from './lessons/module-demos/demo-britannia-sikandarpur-dashboard';
 import demoGitamBorewell from './lessons/module-demos/demo-gitam-borewell';
@@ -158,6 +159,7 @@ export const LESSONS: Record<string, Lesson> = {
   [demoVatikaAtriumDashboard.id]: demoVatikaAtriumDashboard,
   [demoAmazonDel5Dashboard.id]: demoAmazonDel5Dashboard,
   [demoTestingAutomation.id]: demoTestingAutomation,
+  [demoParxLaureateDashboard.id]: demoParxLaureateDashboard,
 };
 
 /**
@@ -561,6 +563,7 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-amazon-mbox-dashboard' },
       { id: 'demo-vatika-atrium-dashboard' },
       { id: 'demo-amazon-del-5-dashboard' },
+      { id: 'demo-parx-laureate-dashboard' },
     ],
   },
   // Hidden holder for the forwardable persona shorts. roles: [] keeps them out
