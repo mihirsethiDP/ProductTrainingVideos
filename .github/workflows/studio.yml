@@ -10,16 +10,25 @@
 name: Content Studio
 
 on:
-  # Supabase fires this the moment a job row is inserted, so an upload is
+  # Supabase wakes this the moment a job row is inserted, so an upload is
   # picked up in seconds rather than waiting for the next tick. The cron below
   # stays as the safety net for a webhook that never arrives -- it is the
   # backstop, not the mechanism.
+  #
+  # supabase/github-dispatch.sql calls the workflow_dispatch endpoint further
+  # down, not this one: /dispatches needs the PAT's Contents permission at
+  # write, which would let a token living in Supabase push code, while
+  # /actions/workflows/<file>/dispatches needs only Actions: write. This
+  # trigger is kept so the repository_dispatch route still works if that
+  # trade is ever made the other way.
   repository_dispatch:
     types: [studio-job]
   schedule:
     # Every 15 minutes: the generation safety net AND the invite mail queue.
-    # 15 rather than 5 because GitHub delays scheduled runs under load, often
-    # by 10-20 minutes, so a tighter cron buys noise rather than latency.
+    # Treat this as roughly hourly at best. Measured over the first 63 hours,
+    # GitHub delivered 9 of ~252 fires -- gaps of 2.5 to 6.4 hours, and the
+    # daily cron below landed ~7 hours late. Tightening it does not help;
+    # the dispatch above is what makes an upload prompt.
     # Invites want frequent passes anyway: Supabase's mailer throttles at a few
     # an hour and send-invites.mjs leaves throttled sends for the next run.
     - cron: '*/15 * * * *'
