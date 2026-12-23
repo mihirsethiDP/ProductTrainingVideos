@@ -54,16 +54,26 @@ on:
 #                      concurrent-run collision that has bitten this pipeline)
 #                      while a 45-minute generation never parks the mail queue.
 #  3. One job per run  the pre-check hands the agent exactly one job id, so a
-#                      backlog drains one per hour rather than all at once.
+#                      backlog drains one per tick rather than all at once.
 #  4. Zero-cost idles  the pre-check is plain Node. When nothing is ready the
 #                      Claude step never starts, so an idle hour costs nothing
 #                      against the subscription.
-#  5. Turn cap         --max-turns bounds a single job's agent loop.
-#  6. Wall clock       timeout-minutes kills a wedged run.
+#  5. Turn cap         --max-turns bounds a single job's agent loop. It is a
+#                      runaway-loop guard, NOT the cost control -- the wall
+#                      clock below is. Set it with real headroom: a demo that
+#                      finishes cleanly still spends ~61 turns (pickup, author,
+#                      screenshots, audio in four languages, build, spotlight
+#                      audit, commit, push, record-demo, done), and
+#                      claude-code-action FAILS the step when the agent reports
+#                      success past the cap -- so a cap set near the typical
+#                      cost turns a finished job red. See the 2026-12-23 runs.
+#  6. Wall clock       timeout-minutes kills a wedged run. This is the real
+#                      spend limit: 45 minutes, one run at a time.
 #
-# Together these cap the worst case at 24 model-invoking runs a day, one at a
-# time, each turn- and time-bounded. The retention and invite duties are plain
-# Node -- no agent, so they cost runner minutes only.
+# Together these bound the worst case: at most one model-invoking run at a
+# time, each capped at 45 minutes, and only when a job is actually waiting.
+# The retention and invite duties are plain Node -- no agent, so they cost
+# runner minutes only.
 
 permissions:
   contents: write # the agent commits the lesson and pushes
@@ -71,7 +81,7 @@ permissions:
   id-token: write # required by claude-code-action's GitHub App auth
 
 env:
-  MAX_TURNS: 60
+  MAX_TURNS: 200
   NODE_VERSION: 22
 
 jobs:
