@@ -52,9 +52,6 @@ import lessonAnalyticalFormulas from './lessons/module-15-analytical-engine/less
 import lessonAnalyticalCreate from './lessons/module-15-analytical-engine/lesson-02-create';
 import lessonAnalyticalSettings from './lessons/module-15-analytical-engine/lesson-03-settings';
 import lessonAnalyticalNested from './lessons/module-15-analytical-engine/lesson-04-nested';
-import demoHondaManesarDashboard from './lessons/module-demos/demo-honda-manesar-dashboard';
-import demoLodhaDashboard from './lessons/module-demos/demo-lodha-dashboard';
-import demoEmsDashboard from './lessons/module-demos/demo-ems-dashboard';
 import demoAmazonIsk3Dashboard from './lessons/module-demos/demo-amazon-isk-3-dashboard';
 import demoAdaniAirportNaviMumbaiDashboard from './lessons/module-demos/demo-adani-airport-navi-mumbai-dashboard';
 import demoAmazonDel2Dashboard from './lessons/module-demos/demo-amazon-del-2-dashboard';
@@ -137,9 +134,6 @@ export const LESSONS: Record<string, Lesson> = {
   [lessonAnalyticalCreate.id]: lessonAnalyticalCreate,
   [lessonAnalyticalSettings.id]: lessonAnalyticalSettings,
   [lessonAnalyticalNested.id]: lessonAnalyticalNested,
-  [demoHondaManesarDashboard.id]: demoHondaManesarDashboard,
-  [demoLodhaDashboard.id]: demoLodhaDashboard,
-  [demoEmsDashboard.id]: demoEmsDashboard,
   [demoAmazonIsk3Dashboard.id]: demoAmazonIsk3Dashboard,
   [demoAdaniAirportNaviMumbaiDashboard.id]: demoAdaniAirportNaviMumbaiDashboard,
   [demoAmazonDel2Dashboard.id]: demoAmazonDel2Dashboard,
@@ -544,9 +538,6 @@ export const MODULES: ModuleDef[] = [
       mr: 'रेकॉर्डिंगमधून तयार केलेले क्लायंट-विशिष्ट डेमो — लिंकद्वारे उपलब्ध, सूचीबद्ध नाही.',
     },
     lessons: [
-      { id: 'demo-honda-manesar-dashboard' },
-      { id: 'demo-lodha-dashboard' },
-      { id: 'demo-ems-dashboard' },
       { id: 'demo-amazon-isk-3-dashboard' },
       { id: 'demo-adani-airport-navi-mumbai-dashboard' },
       { id: 'demo-amazon-del-2-dashboard' },
