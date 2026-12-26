@@ -71,10 +71,8 @@ import demoWelspunDashboard from './lessons/module-demos/demo-welspun-dashboard'
 import demoAmityNoidaDashboard from './lessons/module-demos/demo-amity-noida-dashboard';
 import demoGitamDashboard from './lessons/module-demos/demo-gitam-dashboard';
 import demoVatikaTowerDashboard from './lessons/module-demos/demo-vatika-tower-dashboard';
-import demoAmazonMboxDashboard from './lessons/module-demos/demo-amazon-mbox-dashboard';
 import demoVatikaAtriumDashboard from './lessons/module-demos/demo-vatika-atrium-dashboard';
 import demoRmzDashboard from './lessons/module-demos/demo-rmz-dashboard';
-import demoAmazonDel5Dashboard from './lessons/module-demos/demo-amazon-del-5-dashboard';
 import demoMopaGoaDashboard from './lessons/module-demos/demo-mopa-goa-dashboard';
 
 export const ROLES: RoleId[] = ['operator', 'supervisor', 'internal'];
@@ -151,10 +149,8 @@ export const LESSONS: Record<string, Lesson> = {
   [demoAmityNoidaDashboard.id]: demoAmityNoidaDashboard,
   [demoGitamDashboard.id]: demoGitamDashboard,
   [demoVatikaTowerDashboard.id]: demoVatikaTowerDashboard,
-  [demoAmazonMboxDashboard.id]: demoAmazonMboxDashboard,
   [demoVatikaAtriumDashboard.id]: demoVatikaAtriumDashboard,
   [demoRmzDashboard.id]: demoRmzDashboard,
-  [demoAmazonDel5Dashboard.id]: demoAmazonDel5Dashboard,
   [demoTestingAutomation.id]: demoTestingAutomation,
   [demoParxLaureateDashboard.id]: demoParxLaureateDashboard,
   [demoMopaGoaDashboard.id]: demoMopaGoaDashboard,
@@ -555,9 +551,7 @@ export const MODULES: ModuleDef[] = [
       { id: 'demo-amity-noida-dashboard' },
       { id: 'demo-gitam-dashboard' },
       { id: 'demo-vatika-tower-dashboard' },
-      { id: 'demo-amazon-mbox-dashboard' },
       { id: 'demo-vatika-atrium-dashboard' },
-      { id: 'demo-amazon-del-5-dashboard' },
       { id: 'demo-parx-laureate-dashboard' },
       { id: 'demo-mopa-goa-dashboard' },
       { id: 'demo-rmz-dashboard' },
